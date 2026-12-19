@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>904BATH 욕실 리모델링</title>
-<meta name="claude:search" content="대구 욕실 리모델링·타일 시공팀 904BATH(90.4 BATH)의 회사 홈페이지 시안. 홈, 904BATH 소개, 3D 견적과 시공 현황 공유, 시공사례, 공정, 금액, 자주 묻는 질문, 견적요청이 메뉴마다 따로 열리는 페이지로 나뉘고, 현장별 비포·애프터, 철거부터 마감까지 공정, 욕실·현관·베란다·주방 금액 범위, 3D 견적요청서, 남은 타일 1년 보관 서비스를 스크롤 전환 효과와 함께 보여준다. 밝은 베이지와 검정 바탕에 형광 초록 포인트를 쓴 인테리어 업체 웹사이트.">
+<meta name="claude:search" content="대구 욕실 리모델링·타일 시공팀 904BATH(90.4 BATH)의 회사 홈페이지 시안. 홈, 904BATH 소개, 3D 견적과 시공 현황 공유, 시공사례, 공정, 금액, 자주 묻는 질문, 견적요청이 메뉴마다 따로 열리는 페이지로 나뉘고, 현장별 비포·애프터, 철거부터 마감까지 공정, 욕실·현관·베란다·주방 금액 범위, 3D 견적요청서, 남은 타일 2년 보관 서비스를 스크롤 전환 효과와 함께 보여준다. 밝은 베이지와 검정 바탕에 형광 초록 포인트를 쓴 인테리어 업체 웹사이트.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<script src="js/lenis.min.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
 <style>
 :root{color-scheme:light;--bg:#f2ede5;--bg2:#e8e1d6;--ink:#121212;--mute:#5f5a52;--dk:#121212;--dk2:#1c1b19;--g:#4dff3a}
@@ -26,13 +27,14 @@ a{color:inherit}
 .lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:34em}
 .ey{font-size:26px;margin:0 0 14px}
 section{padding:clamp(80px,11vw,150px) 0}
-.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .55s cubic-bezier(.2,.7,.2,1),transform .55s cubic-bezier(.2,.7,.2,1)}
 .rv.on{opacity:1;transform:none}
-.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.d1{transition-delay:.06s}.d2{transition-delay:.12s}.d3{transition-delay:.18s}
 .view{display:none}
 .view.cur{display:block;animation:vin .7s cubic-bezier(.2,.7,.2,1)}
 @keyframes vin{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 :focus-visible{outline:3px solid var(--g);outline-offset:3px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -41,7 +43,7 @@ section{padding:clamp(80px,11vw,150px) 0}
 <style>
 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--g);z-index:60}
 nav{position:fixed;inset:0 0 auto;z-index:50;color:#fff;transition:background .35s,color .35s,box-shadow .35s}
-nav.solid{background:rgba(242,237,229,.95);backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.08)}
+nav.solid{background:#f2ede5;color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.08)}
 nav .w{display:flex;align-items:center;gap:28px;height:70px}
 .logo{text-decoration:none;font-weight:900;font-size:21px;letter-spacing:-.03em;line-height:1}
 .logo small{display:block;font-size:9px;font-weight:600;letter-spacing:.04em;margin-top:4px;opacity:.75}
@@ -111,7 +113,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .wh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}
 .big{font-size:clamp(46px,9vw,120px);font-weight:900;line-height:.92;letter-spacing:-.06em}
 .big .sf{color:var(--g)}
-.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 26px;scrollbar-width:none;max-width:1240px;margin:0 auto}
+.track{display:flex;gap:18px;overflow-x:auto;padding:6px 20px 26px;scrollbar-width:none;max-width:1240px;margin:0 auto}
 .track::-webkit-scrollbar{display:none}
 .card{scroll-snap-align:start;cursor:pointer;background:none;border:0;padding:0;color:inherit;text-align:left;font:inherit;display:block;width:100%}
 .track .card{flex:0 0 min(78vw,380px)}
@@ -119,7 +121,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .card img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 .card:hover img{transform:scale(1.06)}
 .card .tg{position:absolute;left:14px;top:14px;display:flex;gap:6px;flex-wrap:wrap}
-.card .tg span{background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(6px);font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px}
+.card .tg span{background:rgba(0,0,0,.62);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px}
 .card h3{font-size:24px;font-weight:800;margin:16px 0 4px}
 .card p{margin:0;opacity:.62;font-size:15px}
 .ctl{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -194,12 +196,14 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
     <span class="chip">대구 욕실 리모델링 · 90년대생의 요즘 공사</span>
     <h1><span><i>904BATH</i></span></h1>
     <p>말이 통하는 젊은 시공팀. 상담하러 오는 대표가 직접 시공합니다.</p>
-    <div class="row"><a class="btn g" href="#quote">3D로 내 욕실 견적 보기</a><a class="btn" href="#works">시공사례 보기</a></div>
+    <div class="row"><a class="btn g" href="#quote">3D로 내 욕실 견적 보기</a><a class="btn" href="#anshim" data-go="anshim">904 고객 안심 서비스 보기 ↓</a></div>
     <div class="dots" id="dots" style="display:none"></div>
   </div>
   <div class="cap" id="cap" hidden></div>
 </header>
-<section class="h2o" aria-label="인테리어 카페에 올라온 실제 고민 글">
+<section class="tm" id="hd-team" aria-label="904 공동대표"><div class="imp"><img src="img/team-03.jpg" alt="90.4 작업복을 입은 904 공동대표 세 명이 장비 앞에서 팔짱을 끼고 선 사진"><div class="imp-t w"><span class="ib">904 · 90년대생 공동대표</span><h2><span class="ln"><span>상담하러 오는 대표가,</span></span><span class="ln"><span><em>현장도 직접</em> 맡습니다.</span></span></h2><p class="is"><span class="ln"><span>90년대생 공동대표 3명과 904 시공팀 · 하청 없이</span></span></p></div></div></section>
+
+<section class="h2o" id="hd-q" aria-label="인테리어 카페에 올라온 실제 고민 글">
   <div class="w">
     <div>
       <div class="k rv">인테리어 카페, 오늘도</div>
@@ -211,13 +215,17 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
     <div class="nt rv" id="nt"></div>
   </div>
 </section>
-<section class="ans"><div class="w">
-  <h2 class="rv">그래서 904는,<br>이 네 가지가 달라요</h2>
+<section class="ans an" id="anshim"><div class="w">
+  <div class="an-h">
+    <span class="stamp" aria-hidden="true"><b>904</b>고객 안심<br>서비스</span>
+    <div><h2><span class="ln"><span>그래서 904는,</span></span><span class="ln"><span>불안한 순간마다</span></span><span class="ln"><span><em>안심 장치</em>를 걸었어요.</span></span></h2>
+    <p class="ap">시공 전부터 시공 후까지, 고객이 제일 불안한 네 곳.</p></div>
+  </div>
   <div class="g">
-    <a href="#hd-price" data-go="hd-price" class="rv"><small>01 · 계약 전</small><s>"견적보다 300만 원 더 나왔어요"</s><b>금액이<br>처음부터 보여요</b><em>↓</em></a>
-    <a href="#hd-boss" data-go="hd-boss" class="rv d1"><small>02 · 공사 시작</small><s>"시공 당일에야 하청인 걸 알았어요"</s><b>상담한 대표가<br>직접 시공해요</b><em>↓</em></a>
-    <a href="#hd-live" data-go="hd-live" class="rv d2"><small>03 · 공사 중</small><s>"업체랑 연락이 안 돼요"</s><b>공사 중에도<br>폰으로 다 보여요</b><em>↓</em></a>
-    <a href="#hd-tile" data-go="hd-tile" class="rv d3"><small>04 · 공사 후</small><s>"같은 타일이 없어서 티가 나요"</s><b>남은 타일,<br>1년 보관해요</b><em>↓</em></a>
+    <a href="#hd-price" data-go="hd-price"><small>01 · 시공 전</small><s>"견적보다 300만 원 더 나왔어요"</s><strong><i class="cn" data-n="-3000000">0원</i></strong><b>2차 견적 확정 후 추가금 0원</b><p>예상 견적부터 먼저 보여드려요.</p></a>
+    <a href="#hd-live" data-go="hd-live"><small>02 · 시공 중</small><s>"업체랑 연락이 안 돼요"</s><strong><i class="cn" data-n="3">하루 3번</i></strong><b>아침 · 점심 · 저녁 현장 공유</b><p>진행 상황과 현장 사진을 폰으로.</p></a>
+    <a href="#hd-boss" data-go="hd-boss"><small>03 · 시공 중</small><s>"시공 당일에야 하청인 걸 알았어요"</s><strong><i class="cn" data-n="3">대표 3명</i></strong><b>대표가 현장에 직접 + 904 시공팀</b><p>하청 없이, 상담한 대표가 현장을 맡아요.</p></a>
+    <a href="#hd-tile" data-go="hd-tile"><small>04 · 시공 후</small><s>"같은 타일이 없어서 벽 전체를 다시?"</s><strong><i class="cn" data-n="2">2년</i></strong><b>남은 타일 2년 보관 + 무상 A/S 1년</b><p>보수할 땐 그 타일 그대로, 티 안 나게.</p></a>
   </div>
 </div></section>
 <div id="hd"></div>
@@ -246,14 +254,10 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 
 
 
-<section class="dark" style="overflow:hidden">
-  <div class="w"><div class="wh"><h2 class="big rv">selected<br><span class="sf">works ..</span></h2><p class="rv d1" style="margin:0;max-width:22em;opacity:.7">대구 · 경북에서 직접 시공한 현장들이에요. 사진을 누르면 비포부터 애프터까지 모두 볼 수 있어요.</p></div></div>
-  <div class="track" id="track" tabindex="0" aria-label="시공사례, 좌우로 넘겨 보기"></div>
-  <div class="w ctl"><a class="btn" href="#works">전체 시공사례 보기 →</a><div class="ar"><button id="pv" aria-label="이전 사례">←</button><button id="nx" aria-label="다음 사례">→</button></div></div>
-</section>
+
 
 <style>
-#ba{background:var(--dk2);color:#fff}
+#ba{background:var(--dk2);color:#fff}#ba .lead,#ba .bai small{color:rgba(255,255,255,.66)}
 .bag{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,70px);align-items:center}
 .bag .h2{margin:14px 0 18px}
 .bag .lead{color:rgba(255,255,255,.65)}
@@ -269,22 +273,29 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
 @media(max-width:860px){.bag{grid-template-columns:1fr}.cmp{margin:0 auto}}
 </style>
-<section id="ba"><div class="w bag">
-  <div class="rv"><span class="chip">before / after</span><h2 class="h2">같은 욕실,<br>다른 공간</h2><p class="lead">가운데 초록 선을 좌우로 밀어 보세요. 904가 시공한 현장의 시공 전과 후예요.</p><div class="tabs" id="batabs"></div></div>
-  <div class="cmp rv d1" id="cmp"><img id="bb" alt="시공 전"><img id="aa" class="af" alt="시공 후"><span class="lb sf" style="left:18px">before ..</span><span class="lb sf" style="right:18px">after ..</span><div class="ln"></div><input type="range" min="0" max="100" value="50" id="rng" aria-label="시공 전후 비교 위치"></div>
-</div></section>
+<style>
+.bax{overflow:hidden}
+.batr{overflow:hidden}
+.batr .run{display:flex;width:max-content;animation:mq 160s linear infinite;will-change:transform}
+.batr:active .run{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.batr{overflow-x:auto}}
+.bai{flex:0 0 min(80vw,560px);margin-right:18px;text-decoration:none;color:inherit}
+.bai .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;border-radius:22px;overflow:hidden}
+.bai figure{margin:0;position:relative;aspect-ratio:3/4;background:#ddd}
+.bai figure img{width:100%;height:100%;object-fit:cover}
+.bai figure span{position:absolute;left:12px;top:12px;font-size:13px;font-weight:800;padding:4px 11px;border-radius:99px;background:rgba(0,0,0,.62);color:#fff}
+.bai figure span.a{background:var(--g);color:#111}
+.bai b{display:block;font-size:20px;letter-spacing:-.03em;margin:14px 0 2px}
+.bai small{font-size:14px;color:var(--mute)}
+</style>
 
 
 
 
 
-<section style="padding-top:0"><div class="w">
-  <div class="go">
-    <a href="#about" class="rv"><img src="img/about-904.jpg" alt="904 이름의 뜻을 설명하는 그래픽" loading="lazy"><em>→</em><div><b>904BATH</b><span>상담하는 대표가 시공하는 대표</span></div></a>
-    <a href="#craft" class="rv d1"><img src="img/dongil-07.jpg" alt="레이저 기준선이 켜진 방수 마친 욕실" loading="lazy"><em>→</em><div><b>공정</b><span>철거부터 마감까지 여섯 단계</span></div></a>
-    <a href="#price" class="rv d2"><img src="img/sangju-26.jpg" alt="밝은 톤으로 완성된 욕실" loading="lazy"><em>→</em><div><b>금액</b><span>욕실·현관·베란다·주방 금액 범위 공개</span></div></a>
-  </div>
-</div></section>
+
+
 </main>
 
 <!-- ============ ABOUT ============ -->
@@ -356,7 +367,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .tk .list img{width:100%;display:block}
 .tk .list .rv{transform:translateY(40px)}.tk .list .rv.on{transform:none}
 
-.jn{position:sticky;top:70px;z-index:20;background:rgba(242,237,229,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
+.jn{position:sticky;top:70px;z-index:20;background:#f2ede5;border-bottom:1px solid rgba(0,0,0,.08)}
 .jn .w{display:flex;gap:6px;padding-top:10px;padding-bottom:10px}
 .jn a{flex:1;text-decoration:none;text-align:center;font-weight:700;font-size:15px;padding:8px 4px;border-radius:99px;color:var(--mute);position:relative}
 .jn a i{display:block;height:4px;border-radius:4px;background:rgba(0,0,0,.1);margin-top:6px;overflow:hidden}
@@ -435,7 +446,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
     <ul class="tl"><li>동식 · 희태 · 성욱<span>공동대표 3명</span></li><li>셋 다 현장 시공<span>상담 온 대표가 타일까지 직접</span></li><li>정해진 협력사<span>외주 공정도 손발 맞춘 팀만</span></li></ul>
     <div class="pt"><b>타일은 실물 보고 고르세요.</b> 대구 중구 폴세라믹, 함께 가도 되고 가격 혜택도 있어요.</div>
   </div>
-  <div class="pic rv d1" style="border-radius:24px;overflow:hidden;aspect-ratio:4/5"><img src="img/card-08.jpg" alt="대표가 직접 오고 끝까지 책임진다는 904 카드 — 팀원들이 욕실 벽을 함께 확인하는 사진" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="pic rv d1" style="border-radius:24px;overflow:hidden;aspect-ratio:4/5"><img src="img/team-01.jpg" alt="904 공동대표 세 명이 완성된 욕실 안에서 함께 찍은 사진" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
 </div></section>
 </main>
 
@@ -561,14 +572,10 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 @media(max-width:760px){.qw{grid-template-columns:1fr}}
 </style>
 <main class="view" data-v="quote">
-<header class="ph"><img src="img/q3d-render.jpg" alt="3D 견적요청서로 만든 욕실 미리보기"><div class="w"><span class="crumb"><a href="#home">홈</a> / 견적요청</span><h1><span><i>견적요청</i></span></h1><p>우리 집 욕실을 3D로 골라 보고, 예상 금액까지 바로 확인하세요.</p></div></header>
-<section style="padding-top:clamp(50px,7vw,90px)"><div class="w">
-  <div class="qw rv">
-    <div class="on"><b>① 3D로 골라 보내기</b><span>아래 견적요청서 · 대충 골라도 괜찮아요</span></div>
-    <a href="http://pf.kakao.com/_xlxeVxmX/chat"><b>② 카톡으로 사진 보내기</b><span>욕실 사진 몇 장이면 충분해요</span></a>
-    <a href="tel:050714209904"><b>③ 전화로 바로 상담</b><span>0507-1420-9904</span></a>
-  </div>
-  <div class="qf rv d1"><iframe id="qframe" title="904 3D 견적요청서" data-src="quote/index.html?from=home"></iframe></div>
+<section style="padding-top:96px;padding-bottom:clamp(60px,8vw,100px)"><div class="w">
+  <div class="qtop"><div><span class="crumb" style="color:var(--mute)"><a href="#home">홈</a> / 견적요청</span><h1>3D 견적요청서</h1><p>우리 집 욕실을 3D로 골라 보고, 예상 금액까지 바로 확인하세요. 대충 골라도 괜찮아요.</p></div>
+  <div class="qalt"><a class="k" href="http://pf.kakao.com/_xlxeVxmX/chat">카톡으로 사진 보내기</a><a href="tel:050714209904">전화 0507-1420-9904</a></div></div>
+  <div class="qf"><iframe id="qframe" title="904 3D 견적요청서" data-src="quote/index.html?from=home"></iframe></div>
   <p class="qn">보내 주시면 1시간 안에 연락드려요 → 1차 견적서 → 대표 현장 미팅 → 2차 견적서 금액 그대로 공사. 미리보기에서는 보내기 버튼이 실제로 전송되지 않아요.</p>
 </div></section>
 </main>
@@ -589,6 +596,240 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 </style>
 <main class="view" data-v="detail" id="detail"></main>
 
+<style>
+/* strengths: steps that swap the picture while scrolling */
+.sx{padding:clamp(20px,3vw,36px) 0 clamp(30px,4vw,50px);border-top:1px solid rgba(0,0,0,.12)}
+.ch.dk .sx{border-color:rgba(255,255,255,.14)}
+.sx+.sx{margin-top:clamp(20px,3vw,40px)}
+.sxh{max-width:760px}
+.sxh .no{font-size:15px;font-weight:800;color:var(--mute)}.ch.dk .sxh .no{color:#9a9a9a}
+.sxh h3{font-size:clamp(32px,4.4vw,56px);font-weight:900;letter-spacing:-.05em;line-height:1.1;margin:10px 0 14px}
+.sxh .lead{margin:0 0 16px}.ch.dk .sxh .lead{color:rgba(255,255,255,.72)}
+.xs{display:flex;flex-wrap:wrap;gap:8px}
+.xs span{font-size:14px;font-weight:700;padding:6px 13px;border-radius:99px;background:var(--ink);color:var(--g)}
+.ch.dk .xs span{background:var(--g);color:#111}
+.sxg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,5vw,70px);margin-top:clamp(10px,2vw,20px)}
+.st{min-height:44vh;display:flex;align-items:center;opacity:.3;transition:opacity .5s}
+.st.on{opacity:1}
+.st .th{display:none}
+.st small{display:block;font-size:14px;font-weight:800;color:var(--g);background:#111;border-radius:99px;padding:3px 11px;width:max-content;margin-bottom:12px}
+.ch.dk .st small{background:var(--g);color:#111}
+.st b{display:block;font-size:clamp(22px,2.4vw,30px);font-weight:900;letter-spacing:-.04em;line-height:1.25}
+.st p{margin:10px 0 0;font-size:17px;color:var(--mute);max-width:26em}.ch.dk .st p{color:rgba(255,255,255,.7)}
+.sxv{position:sticky;top:calc(50vh - min(36vh,300px));height:min(72vh,600px);align-self:start;margin-top:8vh}
+.sxv .fr{position:relative;height:calc(100% - 26px);border-radius:24px;overflow:hidden;background:#141414}
+.sxv .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:scale(1.04);transition:opacity .6s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.sxv .fr img.on{opacity:1;transform:none}
+.sxv .pg{display:flex;gap:6px;justify-content:center;margin-top:14px}
+.sxv .pg i{width:26px;height:4px;border-radius:4px;background:rgba(127,127,127,.35);transition:background .3s}
+.sxv .pg i.on{background:var(--g)}
+.sx .more{display:inline-block;margin-top:18px;font-size:14px;font-weight:700;color:var(--mute);text-decoration:none;border-bottom:1px solid currentColor}
+.ch.dk .sx .more{color:#9a9a9a}
+.basic.lt{background:var(--bg2)}.basic.lt span{color:var(--mute)}.basic.lt a{color:var(--ink);text-decoration:underline}
+@media(max-width:860px){.sxg{grid-template-columns:1fr}.sxv{display:none}
+ .sxs{display:grid;gap:12px}
+ .st{min-height:0;opacity:1;display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;padding:12px;border-radius:18px;background:rgba(0,0,0,.05)}
+ .ch.dk .st{background:rgba(255,255,255,.06)}
+ .st .th{display:block;width:96px;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;background:#141414}
+ .st small{margin-bottom:6px;font-size:12px}.st b{font-size:18px}.st p{font-size:14px;margin-top:4px}}
+/* chapter rail */
+#rail{position:fixed;right:18px;top:50%;transform:translate(16px,-50%);z-index:45;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s}
+#rail.show{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
+#rlist{display:flex;flex-direction:column;gap:2px;padding:10px;border-radius:20px;background:rgba(18,18,18,.92);color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#rlist a{display:grid;grid-template-columns:minmax(40px,auto) auto;align-items:center;gap:0 8px;padding:7px 10px;border-radius:12px;text-decoration:none;color:rgba(255,255,255,.5);min-height:40px}
+#rlist a em{font-style:normal;font-weight:800;font-size:13px;text-align:center;white-space:nowrap}
+#rlist a span{font-size:14px;font-weight:700;white-space:nowrap;max-width:0;overflow:hidden;opacity:0;transition:max-width .35s,opacity .3s}
+#rlist a i{grid-column:1/-1;height:3px;border-radius:3px;background:rgba(255,255,255,.12);margin-top:6px;overflow:hidden;display:none}
+#rlist a i b{display:block;height:100%;width:0;background:var(--g)}
+#rlist a.dn{color:rgba(255,255,255,.75)}
+#rlist a.on{color:#fff;background:rgba(255,255,255,.08)}
+#rlist a.on em{color:var(--g)}
+@media(min-width:1560px){#rlist a.on span{max-width:12em;opacity:1}}
+#rlist a.on i{display:block}
+#rlist:hover a span{max-width:12em;opacity:1}
+#rlist a:hover{color:#fff}
+#rpill{display:none}
+@media(max-width:900px){
+ #rail{right:auto;left:12px;top:auto;bottom:16px;transform:translateY(16px);max-width:calc(100% - 100px)}
+ #rail.show{transform:none}
+ #rlist{display:none;position:absolute;bottom:58px;left:0;min-width:240px}
+ #rail.op #rlist{display:flex}
+ #rlist a span{max-width:none;opacity:1}
+ #rpill{display:block;position:relative;border:0;font:inherit;text-align:left;cursor:pointer;min-height:48px;padding:0 18px;border-radius:99px;background:rgba(18,18,18,.94);color:#fff;font-size:14px;font-weight:700;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:100%}
+ #rpill span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:48px}
+ #rpill i{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.12)}
+ #rpill i b{display:block;height:100%;width:0;background:var(--g)}}
+/* quote: form first */
+.qtop{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 24px;margin-bottom:18px}
+.qtop h1{font-size:clamp(30px,4vw,44px);font-weight:900;letter-spacing:-.05em}
+.qtop p{margin:6px 0 0;color:var(--mute)}
+.qalt{display:flex;flex-wrap:wrap;gap:8px}
+.qalt a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:#fff;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.qalt a.k{background:#fee500;color:#191919}
+</style>
+
+<style>
+/* strengths: full card story, title stays while cards scroll */
+.wx{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);padding:clamp(24px,3vw,40px) 0;border-top:1px solid rgba(0,0,0,.12)}
+.ch.dk .wx{border-color:rgba(255,255,255,.14)}
+.wx+.wx{margin-top:clamp(30px,5vw,60px)}
+.wxs{position:sticky;top:110px}
+.wxs .no{font-size:15px;font-weight:800;color:var(--mute)}.ch.dk .wxs .no{color:#9a9a9a}
+.wxs h3{font-size:clamp(34px,4.4vw,58px);font-weight:900;letter-spacing:-.05em;line-height:1.08;margin:10px 0 14px}
+.wxs .lead{margin:0 0 16px}.ch.dk .wxs .lead{color:rgba(255,255,255,.72)}
+.cnt{display:flex;align-items:center;gap:14px;margin-top:26px;font-size:14px;font-weight:700;color:var(--mute)}
+.ch.dk .cnt{color:#9a9a9a}
+.cnt b{font-size:30px;font-weight:900;color:var(--ink);letter-spacing:-.04em}.ch.dk .cnt b{color:#fff}
+.cnt i{flex:1;max-width:220px;height:4px;border-radius:4px;background:rgba(127,127,127,.25);overflow:hidden}
+.cnt em{display:block;height:100%;width:0;background:var(--g);transition:width .3s}
+.wxr{width:100%;max-width:560px;justify-self:end;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#141414}
+.wxr .wc{display:block;width:100%;height:auto;margin:0}.tp img{height:auto}
+.wxr .rv{transform:translateY(30px)}.wxr .rv.on{transform:none}
+.tp img{width:100%;display:block}
+.tp figcaption{padding:14px 20px 22px;color:#fff;font-weight:700;font-size:15px;background:#141414}
+@media(max-width:860px){.wx{grid-template-columns:1fr}.wxs{position:static}.wxr{max-width:none;justify-self:stretch}.cnt{display:none}}
+</style>
+<style>
+/* team photos the same size as the cards */
+.wxr .tp{position:relative;aspect-ratio:1080/1350;overflow:hidden}
+.wxr .tp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.wxr .tp figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 28px 28px;background:linear-gradient(transparent,rgba(0,0,0,.78));font-size:clamp(16px,1.6vw,20px)}
+/* slim chapter rail that stays out of the content */
+@media(min-width:901px){
+ #rail{right:10px}
+ #rlist{background:none;box-shadow:none;padding:0;gap:6px;align-items:flex-end}
+ #rlist a{display:flex;align-items:center;justify-content:flex-end;position:relative;padding:0;min-height:0;background:none!important}
+ #rlist a em{min-width:38px;height:30px;padding:0 8px;border-radius:99px;display:grid;place-items:center;background:rgba(18,18,18,.82);color:rgba(255,255,255,.7);font-size:12px;transition:background .25s,color .25s}
+ #rlist a.dn em{color:#fff}
+ #rlist a.on em{background:var(--g);color:#111}
+ #rlist a span{position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);max-width:none!important;padding:6px 12px;border-radius:99px;background:rgba(18,18,18,.92);color:#fff;font-size:13px;opacity:0!important;pointer-events:none;transition:opacity .2s}
+ #rlist a:hover span{opacity:1!important}
+ #rlist a i{display:none!important}}
+@media(min-width:901px){#rail{display:none!important}}
+.chs{display:flex;flex-direction:column;margin-top:28px;border-top:1px solid rgba(0,0,0,.12)}
+.ch.dk .chs{border-color:rgba(255,255,255,.14)}
+.chs a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:4px 10px;padding:12px 4px;border-bottom:1px solid rgba(0,0,0,.08);text-decoration:none;color:var(--mute);font-weight:700;font-size:15px;transition:color .2s}
+.ch.dk .chs a{border-color:rgba(255,255,255,.08);color:#8a8a8a}
+.chs a:hover{color:var(--ink)}.ch.dk .chs a:hover{color:#fff}
+.chs em{font-style:normal;font-weight:800;font-size:13px}
+.chs a.on{color:var(--ink);font-size:17px}.ch.dk .chs a.on{color:#fff}
+.chs a.on em{display:inline-grid;place-items:center;width:30px;height:24px;border-radius:99px;background:var(--g);color:#111}
+.chs small{font-size:13px;color:var(--mute);font-weight:700}.ch.dk .chs small{color:#9a9a9a}
+.chs small b{font-size:20px;font-weight:900;color:var(--ink)}.ch.dk .chs small b{color:#fff}
+.chs i{grid-column:2/-1;height:4px;border-radius:4px;background:rgba(127,127,127,.25);overflow:hidden}
+.chs u{display:block;height:100%;width:0;background:var(--g);transition:width .3s}
+@media(max-width:860px){.chs{display:none}}
+</style>
+<style>
+.wxr .ql{position:relative;display:block;text-decoration:none}
+.wxr .ql img{display:block;width:100%;height:auto}
+.wxr .ql span{position:absolute;right:16px;bottom:16px;background:var(--g);color:#111;font-weight:800;font-size:14px;padding:8px 14px;border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.wxr .qbtn{display:flex;justify-content:space-between;align-items:center;margin:18px;min-height:58px;padding:0 22px;border-radius:16px;background:var(--g);color:#111;font-weight:800;font-size:18px;text-decoration:none}
+.wxr .qbtn:hover{filter:brightness(1.05)}
+</style>
+<style>
+/* motion: line reveal */
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln>span{display:block;transform:translateY(105%);transition:transform .7s cubic-bezier(.2,.75,.15,1)}
+.in .ln>span{transform:none}
+.in .ln:nth-child(2)>span{transition-delay:.12s}.in .ln:nth-child(3)>span{transition-delay:.24s}
+/* 고객 안심 서비스 */
+.an{background:#0f0f0f;color:#fff;position:relative;overflow:hidden;padding:clamp(70px,10vw,140px) 0}
+.an::before{content:"";position:absolute;inset:-30% -10% auto auto;width:70vw;height:70vw;background:radial-gradient(circle,rgba(61,255,141,.18),transparent 60%);pointer-events:none}
+.an-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-bottom:clamp(36px,5vw,64px)}
+.an h2{font-size:clamp(38px,6.4vw,88px);font-weight:900;letter-spacing:-.055em;line-height:1.02;margin:0}
+.an h2 em{font-style:normal;color:var(--g)}
+.an .ap{color:rgba(255,255,255,.66);font-size:clamp(16px,1.6vw,19px);margin:18px 0 0}
+.stamp{width:clamp(130px,15vw,200px);aspect-ratio:1;border-radius:50%;border:3px solid var(--g);color:var(--g);display:grid;place-content:center;text-align:center;font-weight:800;font-size:clamp(14px,1.4vw,18px);line-height:1.25;transform:scale(2.4) rotate(-30deg);opacity:0;transition:transform .55s cubic-bezier(.3,1.6,.5,1) .15s,opacity .25s .15s;box-shadow:inset 0 0 0 8px #0f0f0f,inset 0 0 0 10px rgba(61,255,141,.5)}
+.stamp b{display:block;font-size:clamp(34px,4vw,52px);font-weight:900;letter-spacing:-.04em;line-height:1}
+.an.in .stamp{transform:rotate(-12deg);opacity:1}
+.an .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.an .g a{display:flex;flex-direction:column;background:#1a1a1a;border:1px solid rgba(255,255,255,.08);color:#fff;border-radius:24px;padding:26px 22px;text-decoration:none;opacity:0;transform:translateY(60px);transition:opacity .5s,transform .6s cubic-bezier(.2,.75,.15,1),background .4s,border-color .4s}
+.an.in .g a{opacity:1;transform:none}
+.an.in .g a:nth-child(2){transition-delay:.07s,.07s,0s,0s}.an.in .g a:nth-child(3){transition-delay:.14s,.14s,0s,0s}.an.in .g a:nth-child(4){transition-delay:.21s,.21s,0s,0s}
+.an .g a small{font-size:13px;color:var(--g);font-weight:800}
+.an .g a s{text-decoration:line-through;text-decoration-color:rgba(255,80,80,.8);color:#9a9a9a;font-size:14px;margin:12px 0 18px}
+.an .g a strong{font-size:clamp(40px,4.2vw,60px);font-weight:900;letter-spacing:-.05em;line-height:1;color:#fff;transition:color .4s}
+.an .g a strong i{font-style:normal;white-space:nowrap}.cn.ct{font-size:.5em;color:#ff6b6b}
+.an .g a b{font-size:18px;margin-top:14px;letter-spacing:-.03em;line-height:1.3}
+.an .g a p{font-size:14px;color:#9a9a9a;margin:8px 0 0}
+.an .g a.hot{background:#1f2a22;border-color:rgba(61,255,141,.55)}
+.an .g a.hot strong{color:var(--g)}
+.an .g a:hover{border-color:var(--g)}
+@media(max-width:900px){.an .g{grid-template-columns:1fr 1fr}.an-h{grid-template-columns:1fr}.stamp{width:120px}}
+@media(max-width:520px){.an .g{grid-template-columns:1fr}}
+/* impact photo at the top of each 안심 서비스 */
+.ch:has(.imp){padding-top:0}
+.imp{position:relative;height:min(92svh,860px);overflow:hidden;clip-path:inset(8% 6% 8% 6% round 32px);transition:clip-path .9s cubic-bezier(.2,.7,.1,1);margin-bottom:clamp(40px,6vw,80px);background:#111;color:#fff}
+.imp.in{clip-path:inset(0 0 0 0 round 0)}
+.imp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 1.6s cubic-bezier(.2,.7,.1,1)}
+.imp.in>img{transform:scale(1.04);animation:kb 18s 1.6s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+.imp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 30%,rgba(0,0,0,.82))}
+.imp-t{position:absolute;left:0;right:0;bottom:clamp(30px,6vw,80px);z-index:1;margin:0 auto}
+.ib{display:inline-block;font-size:14px;font-weight:800;color:#111;background:var(--g);border-radius:99px;padding:7px 14px;opacity:0;transform:translateY(16px);transition:opacity .45s .2s,transform .45s .2s}
+.imp.in .ib{opacity:1;transform:none}
+.iq{font-size:clamp(20px,2.4vw,30px);font-weight:700;color:rgba(255,255,255,.82);margin:18px 0 6px;letter-spacing:-.03em;line-height:1.3}
+.iq .ln>span{transition-delay:.25s!important}
+.imp h2{font-size:clamp(46px,8vw,120px);font-weight:900;letter-spacing:-.06em;line-height:1;margin:0}
+.imp h2 .ln>span{transition-delay:.35s!important}.imp h2 .ln:nth-child(2)>span{transition-delay:.45s!important}
+.imp h2 em{font-style:normal;color:var(--g)}
+.is{font-size:clamp(16px,1.6vw,20px);color:rgba(255,255,255,.8);margin:16px 0 0;max-width:30em}
+.is .ln>span{transition-delay:.55s!important}
+@media (prefers-reduced-motion:reduce){.ln>span{transform:none}.imp{clip-path:none}.imp>img{transform:none;animation:none}.an .g a,.stamp,.ib{opacity:1;transform:none}}
+</style>
+<style>
+/* early before/after: wipes on its own */
+.bx{background:#0f0f0f;color:#fff;padding:clamp(50px,7vw,90px) 0}
+.bxh{margin-bottom:24px}
+.bxh h2{font-size:clamp(34px,5vw,68px);font-weight:900;letter-spacing:-.05em;line-height:1.05;margin:14px 0 0}
+.bxh h2 em{font-style:normal;color:var(--g)}
+.bxw{position:relative;display:block;aspect-ratio:16/9;border-radius:26px;overflow:hidden;background:#222}
+.bxw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bxw .bf{animation:wipe 7s cubic-bezier(.65,0,.35,1) infinite}
+.bxw .wl{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--g);box-shadow:0 0 18px rgba(61,255,141,.8);animation:wl 7s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes wipe{0%,16%{clip-path:inset(0 0 0 0)}46%,80%{clip-path:inset(0 0 0 100%)}100%{clip-path:inset(0 0 0 0)}}
+@keyframes wl{0%,16%{left:0;opacity:0}20%{opacity:1}46%{left:100%;opacity:1}50%,80%{left:100%;opacity:0}96%{opacity:1}100%{left:0;opacity:0}}
+.bxw .lb{position:absolute;top:16px;font-size:13px;font-weight:800;letter-spacing:.06em;padding:6px 12px;border-radius:99px;background:rgba(0,0,0,.62);color:#fff}
+.bxw .lb.b{left:16px}.bxw .lb.a{right:16px;background:var(--g);color:#111}
+.bxw .nm{position:absolute;left:16px;bottom:16px;font-size:clamp(15px,1.6vw,19px);font-weight:800;padding:8px 14px;border-radius:12px;background:rgba(0,0,0,.62);color:#fff}
+@media(max-width:700px){.bxw{aspect-ratio:4/5}}
+@media (prefers-reduced-motion:reduce){.bxw .bf,.bxw .wl{animation:none}.bxw .bf{clip-path:inset(0 0 0 50%)}}
+/* subway-style progress line on the left */
+#rail{display:none!important}
+#sub{position:fixed;left:10px;top:96px;bottom:110px;width:16px;z-index:44;pointer-events:none;opacity:0;transition:opacity .3s}
+#sub.show{opacity:1}
+#sub .tr{position:absolute;left:6px;top:0;bottom:0;width:4px;border-radius:4px;background:rgba(127,127,127,.35)}
+#sub .fl{position:absolute;left:6px;top:0;width:4px;border-radius:4px;background:var(--g);height:0}
+#sub a{position:absolute;left:0;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:#fff;border:3px solid #9a9a9a;pointer-events:auto;transition:transform .25s,border-color .25s,background .25s}
+#sub a.dn{border-color:var(--g)}
+#sub a.on{background:var(--g);border-color:#111;transform:scale(1.35)}
+#sub a span{position:absolute;left:24px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:13px;font-weight:800;padding:5px 11px;border-radius:99px;background:#111;color:#fff;opacity:0;transition:opacity .3s;pointer-events:none}
+#sub a.on span{opacity:var(--lb,0)}
+#sub a:hover span{opacity:1}
+#sub .pc{position:absolute;left:-2px;bottom:-34px;font-size:11px;font-weight:800;color:#fff;background:#111;border-radius:99px;padding:3px 7px}
+@media(min-width:901px){#sub{left:22px}}
+@media(max-width:900px){.view[data-v=home] .w,.view[data-v=about] .w{padding-left:36px}}
+</style>
+<style>
+.tm{background:#0f0f0f;padding:0}
+.tm .imp{margin:0;height:min(96svh,900px)}
+.tm .imp>img{object-position:50% 28%}
+.tm .imp h2{font-size:clamp(36px,6.2vw,96px)}
+.wxs .no{font-size:clamp(40px,4vw,60px);font-weight:900;color:var(--g);letter-spacing:-.04em;display:block;margin-bottom:10px}
+.ch.dk .wxs .no{color:var(--g)}
+.wxs .lead{font-size:clamp(18px,1.6vw,21px);font-weight:600;line-height:1.5}
+</style>
+<style>
+.nv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.nv a{display:flex;align-items:center;gap:16px;padding:20px 24px;border-radius:22px;background:#111;color:#fff;text-decoration:none;transition:transform .25s}
+.nv a:hover{transform:translateY(-4px)}
+.nv i{flex:none;width:44px;height:44px;border-radius:12px;background:#03c75a;color:#fff;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:24px}
+.nv span{flex:1;display:flex;flex-direction:column;gap:2px}
+.nv b{font-size:20px}.nv small{font-size:14px;opacity:.9}
+.nv em{font-style:normal;font-size:22px;font-weight:800}
+@media(max-width:760px){.nv{grid-template-columns:1fr}}
+</style>
 <!-- ============ FOOTER ============ -->
 <style>
 footer{background:var(--g);color:#111;padding:clamp(80px,10vw,140px) 0 36px}
@@ -612,13 +853,23 @@ footer .bg{font-size:clamp(44px,9vw,118px);font-weight:900;letter-spacing:-.065e
     <a href="http://pf.kakao.com/_xlxeVxmX/chat"><b>카카오톡 상담</b><small>채널 904BATH · 1시간 안에 연락</small></a>
     <a href="tel:050714209904"><b>전화 상담</b><small>0507-1420-9904</small></a>
   </div>
+  <div class="nv rv d2">
+    <a href="https://m.place.naver.com/place/2018592692" target="_blank" rel="noopener"><i>N</i><span><b>네이버 플레이스</b><small>리뷰 보기 · 방문 상담 예약</small></span><em>→</em></a>
+    <a href="https://blog.naver.com/904bath" target="_blank" rel="noopener"><i>b</i><span><b>네이버 블로그</b><small>현장마다 올리는 시공기</small></span><em>→</em></a>
+  </div>
   <div class="fm"><a href="#home">홈</a><a href="#about">904 소개</a><a href="#works">시공사례</a><a href="#craft">공정</a><a href="#price">금액</a><a href="#faq">자주 묻는 질문</a><a href="#quote">견적요청</a></div>
   <div class="biz"><span><b>90.4 BATH INTERIOR DESIGN WITH TILO X 楚越</b></span><span>상호 구공사(90.4BATH) · 공동사업자 · 대구</span><span>대구·경북 위주 · 먼 지역은 출장비 별도</span><span><a href="https://blog.naver.com/904bath">네이버 블로그</a> · <a href="https://m.place.naver.com/place/2018592692">네이버 플레이스</a></span></div>
 </div></footer>
 <div class="fab"><a class="t" href="tel:050714209904" aria-label="전화 상담 0507-1420-9904">전화<br>상담</a><a class="k" href="http://pf.kakao.com/_xlxeVxmX/chat" aria-label="카카오톡 상담">카톡<br>문의</a></div>
 
+<div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
+<div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
+
 <script>
 {
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const LN=(!RM&&window.Lenis)?new Lenis({lerp:.22,smoothWheel:true,wheelMultiplier:1.05}):null;
+if(LN){const raf=t=>{LN.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
 const I=n=>'img/'+n+'.jpg';
 const Q3='#quote';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -660,16 +911,11 @@ document.getElementById('nt').innerHTML=NT.map(([m,t,d,no],i)=>`<a href="https:/
 const PR=[['0','원','2차 견적 후 추가금','현장 미팅 후 확정, 특별한 경우 제외'],['3','명','대표가 직접 방문','상담·현장 방문 무료'],['10','%','계약금','나머지는 공사에 맞춰'],['1','년','시공 후 A/S','끝나도 책임지고']];
 const prom=PR.map(([n,u,a,b],i)=>`<div class="rv d${i}"><strong>${n}<small>${u}</small></strong><span>${a}</span><em>${b}</em></div>`).join('');
 const pm=document.getElementById('prom1');if(pm)pm.innerHTML=prom;
-const SV=[['card-03','하자 걱정','하자가 나면<br>그때 그 타일로 고쳐요','남은 새 타일은 904 창고에서 1년 보관. 그 타일로 고치니 티가 안 나요.',[]],['card-04','시공 후 1년 A/S','우리 집 시공 기록,<br>폰에 남겨 드려요','품번 · 로트 · 줄눈 색 · 방수 사진까지 기록. A/S는 카톡 사진 한 장이면 돼요.',[]]];
+const SV=[['card-03','하자 걱정','하자가 나면<br>그때 그 타일로 고쳐요','남은 새 타일은 904 창고에서 2년 보관. 그 타일로 고치니 티가 안 나요.',[]],['card-04','시공 후 1년 A/S','우리 집 시공 기록,<br>폰에 남겨 드려요','품번 · 로트 · 줄눈 색 · 방수 사진까지 기록. A/S는 카톡 사진 한 장이면 돼요.',[]]];
 const keep=`<p class="sf ey rv">after service ..</p><h2 class="h2 rv d1" style="margin-bottom:40px">공사가 끝나도,<br><span class="u">904는 남아요</span></h2><div style="display:grid;gap:18px">${SV.map(([im,c,h,p,l],i)=>`<div class="keep rv${i?' d1':''}"><div class="im"><img src="img/${im}.jpg" alt="${h.replace('<br>',' ')} 안내 카드" loading="lazy"></div><div><span class="chip">${c}</span><h2>${h}</h2><p class="lead">${p}</p>${l.length?`<ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></div>`).join('')}</div>`;
 ['keep1','keep3'].forEach(k=>{const e=document.getElementById(k);if(e)e.innerHTML=keep});
 
-/* home works track */
-const track=document.getElementById('track');
-track.innerHTML=P.map(card).join('');
-const step=d=>track.scrollBy({left:d*((track.querySelector('.card')?.offsetWidth||300)+18),behavior:'smooth'});
-document.getElementById('pv').onclick=()=>step(-1);document.getElementById('nx').onclick=()=>step(1);
-track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
 
 
 /* journey: 계약 전 → 공사 중 → 공사 후 */
@@ -679,25 +925,99 @@ const ST={
  boss:{t:'상담한 대표가 직접 시공해요',s:'영업 따로, 시공 따로가 아니에요',cards:[1,2,3,4,5,6,7].map(i=>'boss-'+N2(i))},
  live:{t:'공사 중에도 폰으로 다 보여요',s:'공사 현황 실시간 공유 링크',cards:[1,3,4,5,6,7,8,10,11].map(i=>'livec-'+N2(i))},
  basic:{t:'기본은 당연히 지켜요',s:'방수 세 번 · 레이저 기준선 · 졸리컷',cards:['why-10','why-11']},
- tile:{t:'끝나도 책임져요',s:'남은 새 타일 1년 보관 · 1년 A/S',cards:[1,2,3,4,5,6,7,8].map(i=>'tile-keep-'+N2(i))}};
+ tile:{t:'끝나도 책임져요',s:'남은 새 타일 2년 보관 · 1년 A/S',cards:[1,2,3,4,5,6,7,8].map(i=>'tile-keep-'+N2(i))}};
 const ORD=['price','boss','live','tile','basic'];
 const case_=id=>{const p=P.find(x=>x.id===id);return p?`<a class="proof rv" href="#p-${p.id}"><img src="${I(p.cover)}" alt="${p.t} 완성 사진" loading="lazy"><div><small>이 장의 실제 현장</small><b>${p.t}</b><span>${p.s}</span></div><em>→</em></a>`:''};
 const pt=(n,k,h,l,li,img,alt)=>`<div class="pt2"><div><span class="no rv">${n}</span><h3 class="rv d1">${h}</h3><p class="lead rv d1">${l}</p><ul class="rv d2">${li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="btns rv d2"><a class="btn g" href="#why-${k}">자세히 보기 →</a></div></div><div class="vis rv d1${/^(card|live|q3d|tile|price|boss|why)/.test(img)?' nc':''}"><img src="${I(img)}" alt="${alt}" loading="lazy"></div></div>`;
+const SX={
+ price:{no:'01',h:'금액이<br>처음부터 보여요',l:'공사 끝나고 금액이 늘어나는 게 제일 불안하죠. 904는 시작 전에 다 보여드려요.',x:['견적 · 현장 방문 무료','요청 후 1시간 안에 연락','계약금 10%'],pf:'wolbae',s:[
+  ['계약 전에 폰으로 먼저 보세요','3D로 욕실을 고르면 철거 · 방수 · 자재까지 포함한 예상 금액과 기간이 바로 나와요.','price-05'],
+  ['견적서는 한 줄 한 줄','공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.','price-06'],
+  ['현장 보고 정한 2차 견적 = 최종 금액*','대표가 현장에서 변수를 미리 확인하고, 2차 견적서 금액 그대로 공사해요.','price-07']]},
+ boss:{no:'03',h:'상담한 대표가<br>직접 시공해요',l:'영업하는 사람 따로, 시공하는 사람 따로가 아니에요.',x:['90년대생이 시공하는 요즘공사','30대 공동대표 3명'],pf:'',s:[
+  ['상담 온 대표가 직접 붙여요','동식 · 희태 · 성욱, 공동대표 셋이 지금도 현장에서 직접 시공해요.','boss-04'],
+  ['대부분 공정은 저희가 직접','철거 · 방수 · 타일은 직접 하고, 나머지도 오래 손발 맞춘 협력사만 들어와요.','boss-05'],
+  ['인테리어 업체들도 타일은 904에','업체 현장에서 손이 검증된 팀이 이제 고객님 집에 직접 가요.','boss-06']]},
+ live:{no:'02',h:'공사 중에도<br>폰으로 다 보여요',l:'"오늘 작업은 했나?" 물어볼 필요 없어요. 카톡으로 받은 링크 하나면 돼요.',x:['앱 설치 · 회원가입 없음'],pf:'browndot',s:[
+  ['지금 몇 % 왔는지 색으로 한눈에','시작은 주황, 본 공사는 파랑, 마무리는 초록. 끝나면 공사 완료로 바뀌어요.','livec-04'],
+  ['작업하는 날마다 아침 · 점심 · 저녁 사진','시간대별로 정리돼서, 멀리 계셔도 현장에 와 있는 것처럼 보여요.','livec-07'],
+  ['무슨 자재가 몇 개 들어갔는지까지','타일 박스 수, 접착제, 배수구까지 실제로 쓴 내역을 그대로 보여드려요.','livec-08']]},
+ tile:{no:'04',h:'남은 타일,<br>904가 2년 보관해요',l:'하자는 언제든 생길 수 있어요. 그때 같은 타일이 없으면 고쳐도 티가 나요.',x:['무상 A/S 1년','남은 타일 2년 보관'],pf:'donam',s:[
+  ['남은 새 타일, 2년 동안 보관해요','공사 끝나고 남은 새 타일을 버리지 않고, 우리 집 이름표를 붙여 904 창고에 보관해요.','tile-keep-06'],
+  ['문제가 생기면 그 타일로 고쳐요','카톡에 사진 한 장 보내면, 보관한 그 타일을 꺼내 와서 티 안 나게 보수해요.','tile-keep-07'],
+  ['품번 · 로트 · 줄눈 색까지 기록','방수 사진까지 남겨 두니, 시간이 지나도 같은 자재로 맞출 수 있어요.','card-03']]}};
+const CHL=[['price','01','추가금 0원'],['live','02','하루 3번 현장 공유'],['boss','03','대표가 현장에 직접'],['tile','04','타일 2년 보관']];
+const QC=[];const CTA=['price-08','boss-07','tile-keep-08'];
+const TEAM={boss:{3:[['team-card-01','동식 · 희태 · 성욱, 904 공동대표 셋이 직접 갑니다'],['team-card-02','904 공동대표들이 현장마다 싣고 다니는 장비',1000]]}};
+const sx=k=>{const d=SX[k],cs=ST[k].cards.filter(c=>!CTA.includes(c)),ex=TEAM[k]||{};let items=[];cs.forEach((c,i)=>{const im=`<img src="${I(c)}" alt="${ST[k].t} 카드 ${i+1}" width="1080" height="1350" loading="lazy">`;items.push(QC.includes(c)?`<a class="rv wc ql" href="#quote" aria-label="3D 견적요청서 열기">${im}<span>3D 견적요청서 열기 →</span></a>`:im.replace('<img ','<img class="rv wc" '));if(ex[i])ex[i].forEach(t=>items.push(`<img class="rv wc" src="${I(t[0])}" alt="${t[1]}" width="1080" height="${t[2]||1350}" loading="lazy">`))});
+ return `<div class="wx" data-k="${k}"><div class="wxl"><div class="wxs"><span class="no rv">${d.no}</span><p class="lead rv d1">${d.l}</p><div class="xs rv d2">${d.x.map(t=>`<span>${t}</span>`).join('')}</div><div class="chs rv d2" role="navigation" aria-label="904가 다른 점">${CHL.map(([kk,n,t])=>`<a href="#" data-k="${kk}"${kk===k?' class="on"':''}><em>${n}</em><span>${t}</span>${kk===k?`<small><b>1</b> / ${items.length}</small><i><u></u></i>`:''}</a>`).join('')}</div>${d.pf?case_(d.pf):''}</div></div><div class="wxr">${items.join('')}</div></div>`};
+const basicL=`<div class="basic rv"><b>기본은 당연히</b><span>방수 세 번(액방 · 도막 1차 · 도막 2차) · 레이저 기준선 · 600각 이상 졸리컷</span><a href="#why-basic">사진으로 보기 →</a></div>`;
 const CH=[
- {id:'before',dk:0,tag:'계약 전',h:'금액부터 다 보여드려요',body:pt('01','price','금액이<br>처음부터 보여요','공사 끝나고 금액이 늘어나는 게 제일 불안하죠. 904는 시작 전에 다 보여드려요.',['폰에서 3D로 고르면 예상 금액이 바로','공정별 · 욕실마다 한 줄씩 쓴 견적서','현장 미팅 후 2차 견적 = 최종 금액*'],'q3d-phone','3D 견적요청서 휴대폰 화면')+case_('wolbae')},
- {id:'during',dk:1,tag:'공사 중',h:'대표가 오고, 폰으로 보여요',body:pt('02','boss','상담한 대표가<br>직접 시공해요','영업하는 사람 따로, 시공하는 사람 따로가 아니에요. 공동대표 셋이 직접 오고 직접 붙여요.',['동식 · 희태 · 성욱, 30대 공동대표','중간 단계 없이 시공팀에 바로','인테리어 업체들도 타일은 904에 맡겨요'],'chilgok-12','904 대표들이 레이저 기준선을 보며 타일 위치를 잡는 모습')+pt('03','live','공사 중에도<br>폰으로 다 보여요','"오늘 작업은 했나?" 물어볼 필요 없어요. 전용 링크 하나로 다 보여요.',['지금 몇 % 했는지 한눈에','작업하는 날마다 점심 · 저녁 현장 사진','날짜별 일정과 들어간 자재까지'],'live-01','휴대폰으로 보는 공사 현황 공유 화면')+`<div class="basic rv"><b>기본은 당연히</b><span>방수 세 번(액방 · 도막 1 · 도막 2) · 레이저 기준선 · 600각 이상 졸리컷</span><a href="#why-basic">자세히 →</a></div>`+case_('browndot')},
- {id:'after',dk:0,tag:'공사 후',h:'끝나도 904는 남아요',body:pt('04','tile','끝나도<br>책임져요','보수할 때 제일 큰 문제는 같은 타일이 없다는 거예요. 904는 남은 새 타일을 버리지 않아요.',['남은 새 타일 904 창고에 1년 보관','문제 생기면 카톡 사진 한 장 → 그 타일로 보수','시공 후 1년 A/S · 품번 · 줄눈 색 기록'],'card-03','남은 새 타일 1년 보관 안내 카드')+case_('donam')}];
-document.getElementById('jrny').innerHTML=`<nav class="jn" id="jn"><div class="w">${CH.map(c=>`<a href="#ch-${c.id}" data-c="${c.id}">${c.tag}<i><b></b></i></a>`).join('')}</div></nav>`+CH.map(c=>`<section class="ch${c.dk?' dk':''}" id="ch-${c.id}"><div class="w"><div class="chh"><small class="rv">${c.tag}</small><h2 class="rv d1">${c.h}</h2></div>${c.body}</div></section>`).join('')+'<p class="w" style="font-size:13px;color:var(--mute);padding-top:14px;padding-bottom:14px;margin:0 auto">* 현장에서 특별한 변수가 생긴 경우는 예외</p>';
-const HD=[
- ['price',0,'01 · 계약 전',pt('01','price','금액이<br>처음부터 보여요','공사 끝나고 금액이 늘어나는 게 제일 불안하죠. 904는 시작 전에 다 보여드려요.',['폰에서 3D로 고르면 예상 금액이 바로','공정별 · 욕실마다 한 줄씩 쓴 견적서','현장 미팅 후 2차 견적 = 최종 금액*'],'q3d-phone','3D 견적요청서 휴대폰 화면')+case_('wolbae')],
- ['boss',1,'02 · 공사 시작',pt('02','boss','상담한 대표가<br>직접 시공해요','영업하는 사람 따로, 시공하는 사람 따로가 아니에요. 공동대표 셋이 직접 오고 직접 붙여요.',['동식 · 희태 · 성욱, 30대 공동대표','중간 단계 없이 시공팀에 바로','인테리어 업체들도 타일은 904에 맡겨요'],'chilgok-12','904 대표들이 레이저 기준선을 보며 타일 위치를 잡는 모습')],
- ['live',0,'03 · 공사 중',pt('03','live','공사 중에도<br>폰으로 다 보여요','"오늘 작업은 했나?" 물어볼 필요 없어요. 전용 링크 하나로 다 보여요.',['지금 몇 % 했는지 한눈에','작업하는 날마다 점심 · 저녁 현장 사진','날짜별 일정과 들어간 자재까지'],'live-04','공사 진행률을 15%·47%·78%·100% 색으로 보여주는 현황 공유 카드')+case_('browndot')],
- ['tile',1,'04 · 공사 후',pt('04','tile','남은 타일,<br>904가 1년 보관해요','하자는 언제든 생길 수 있어요. 그때 같은 타일이 없으면 고쳐도 티가 나요. 그래서 904는 공사가 끝나면 남은 새 타일을 1년 동안 창고에 보관해요.',['우리 집 이름표 붙여 904 창고에 1년 보관','A/S 때 그 타일 그대로 꺼내 와서 티 안 나게','품번 · 로트 · 줄눈 색 · 방수 사진까지 기록','시공 후 1년 A/S, 카톡 사진 한 장이면 대표가 직접'],'card-03','남은 새 타일 1년 보관 안내 카드')+case_('donam')]];
-document.getElementById('hd').innerHTML=HD.map(([k,dk,tag,body])=>`<section class="ch${dk?' dk':''}" id="hd-${k}"><div class="w"><div class="chh"><small class="rv">${tag}</small></div>${body}</div></section>`).join('')+`<section style="padding:clamp(40px,6vw,70px) 0"><div class="w"><div class="basic rv"><b>기본은 당연히</b><span>방수 세 번(액방 · 도막 1 · 도막 2) · 레이저 기준선 · 600각 이상 졸리컷</span><a href="#why-basic">자세히 →</a></div><p style="font-size:13px;color:var(--mute);margin:14px 0 0">* 현장에서 특별한 변수가 생긴 경우는 예외</p></div></section>`;
-document.querySelector('.ans').addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.go);if(t)scrollTo({top:t.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})});
-document.getElementById('jn').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const t=document.getElementById('ch-'+a.dataset.c);if(t)scrollTo({top:t.getBoundingClientRect().top+scrollY-120,behavior:'smooth'})});
-const jprog=()=>{const jn=document.getElementById('jn');if(!jn||!jn.offsetParent)return;CH.forEach(c=>{const el=document.getElementById('ch-'+c.id),r=el.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.5-r.top)/r.height));const a=jn.querySelector(`[data-c="${c.id}"]`);a.querySelector('b').style.width=(p*100)+'%';a.classList.toggle('on',p>0&&p<1)})};
-addEventListener('scroll',jprog,{passive:true});
+ {id:'before',dk:0,tag:'계약 전',short:'금액부터 다 보여요',h:'금액부터 다 보여드려요',body:sx('price')},
+ {id:'during',dk:1,tag:'공사 중',short:'대표가 오고, 폰으로',h:'대표가 오고, 폰으로 보여요',body:sx('live')+sx('boss')+basicL},
+ {id:'after',dk:0,tag:'공사 후',short:'끝나도 904는 남아요',h:'끝나도 904는 남아요',body:sx('tile')}];
+document.getElementById('jrny').innerHTML=CH.map(c=>`<section class="ch${c.dk?' dk':''}" id="ch-${c.id}"><div class="w"><div class="chh"><small class="rv">${c.tag}</small><h2 class="rv d1">${c.h}</h2></div>${c.body}</div></section>`).join('')+'<p class="w" style="font-size:13px;color:var(--mute);padding-top:14px;padding-bottom:14px;margin:0 auto">* 현장에서 특별한 변수가 생긴 경우는 예외</p>';
+const HD=[['price',0,'고객 안심 01 · 시공 전'],['live',1,'고객 안심 02 · 시공 중'],['boss',0,'고객 안심 03 · 시공 중'],['tile',1,'고객 안심 04 · 시공 후']];
+const IMP={price:['q3d-render','시공 전','"견적보다 300만 원<br>더 나왔다고요?"','904는 추가금','0원','예상 견적부터 보여드리고, 2차 견적 확정 후엔 추가금이 없어요.','-3000000'],
+ live:['dongil-13','시공 중','"오늘 작업은 했나,<br>전화해야 알 수 있나요?"','현장 사진은','하루 3번','아침 · 점심 · 저녁, 현장 사진이 먼저 갑니다.','3'],
+ boss:['team-02','시공 중','"계약은 사장님,<br>시공은 처음 보는 사람?"','904 현장엔','대표가 직접','상담한 대표 3명이 현장을 직접 맡고, 904 시공팀이 함께 붙입니다. 하청 없이요.',''],
+ tile:['sangju-27','시공 후','"같은 타일이 없어서<br>벽 전체를 다시?"','남은 타일은','2년 보관','무상 A/S는 1년, 남은 타일은 904 창고에 2년. 보수할 땐 그 타일 그대로 씁니다.','2']};
+const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;return `<div class="imp" data-k="${k}"><img src="${I(im)}" alt="" loading="lazy"><div class="imp-t w"><span class="ib">904 고객 안심 서비스 ${N2(no)} · ${ph}</span><p class="iq"><span class="ln"><span>${q}</span></span></p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
+document.getElementById('hd').innerHTML=HD.map(([k,dk,tag])=>`<section class="ch${dk?' dk':''}" id="hd-${k}">${imp(k)}<div class="w">${sx(k)}</div></section>`).join('')+`<section id="hd-basic" style="padding:clamp(40px,6vw,70px) 0"><div class="w">${basicL.replace('class="basic rv"','class="basic rv lt"')}<p style="font-size:13px;color:var(--mute);margin:14px 0 0">* 현장에서 특별한 변수가 생긴 경우는 예외</p></div></section>`;
+
+
+/* motion: play when in view (time-based, not tied to scroll) */
+const fmt=v=>Math.round(v).toLocaleString('ko-KR');
+const count=el=>{const n=+el.dataset.n,txt=el.textContent;if(RM||el.dataset.done)return;el.dataset.done=1;
+ const unit=txt.replace(/[0-9,\-+]+/,'#');const t0=performance.now(),D=1500;
+ if(n<0){const st=-n;const f=t=>{const p=Math.min(1,(t-t0)/D),e=1-Math.pow(1-p,3),v=st*(1-e);el.textContent=p<1?'+'+fmt(v)+'원':txt;el.classList.toggle('ct',p<1);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+ else{const f=t=>{const p=Math.min(1,(t-t0)/(D*.7)),v=Math.max(0,Math.ceil(n*p));el.textContent=unit.replace('#',v);if(p<1)requestAnimationFrame(f);else el.textContent=txt};requestAnimationFrame(f)}};
+const ioIn=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');ioIn.unobserve(e.target);setTimeout(()=>e.target.querySelectorAll('.cn').forEach(count),e.target.classList.contains('imp')?450:250)}),{threshold:.12});
+document.querySelectorAll('.imp,.an').forEach(el=>ioIn.observe(el));
+/* spotlight walks through the four services on its own */
+{const cards=[...document.querySelectorAll('.an .g a')];let i=0,stop=false;const g=document.querySelector('.an .g');
+ g.addEventListener('pointerenter',()=>{stop=true;cards.forEach(c=>c.classList.remove('hot'))});g.addEventListener('pointerleave',()=>{stop=false});
+ setInterval(()=>{if(stop||document.hidden||!document.querySelector('.an.in'))return;cards.forEach((c,j)=>c.classList.toggle('hot',j===i));i=(i+1)%cards.length},1800)}
+
+/* subway line: whole-page progress with a stop for each chapter */
+const SUBL={home:[['top','시작'],['hd-team','대표'],['hd-q','고민'],['anshim','고객 안심 서비스'],['hd-price','01 추가금 0원'],['hd-live','02 하루 3번 현장 공유'],['hd-boss','03 대표가 현장에 직접'],['hd-tile','04 타일 2년 보관'],['foot','상담 · 견적']],
+ about:[['top','시작'],...CH.map(c=>['ch-'+c.id,c.tag+' · '+c.short]),['foot','상담 · 견적']]};
+const sub=document.getElementById('sub');let SC=null,spos=[],scur=-1,lbT=0;
+const subEl=id=>id==='top'?document.querySelector('.view.cur'):id==='foot'?document.querySelector('footer'):document.getElementById(id);
+const setSub=v=>{SC=SUBL[v]||null;sub.querySelectorAll('a').forEach(a=>a.remove());sub.classList.remove('show');scur=-1;if(!SC)return;
+ SC.forEach(([id,t],i)=>{const a=document.createElement('a');a.href='#';a.dataset.i=i;a.setAttribute('aria-label',t);a.innerHTML=`<span>${t}</span>`;sub.appendChild(a)});subPos()};
+const subPos=()=>{if(!SC)return;spos=SC.map(([id])=>{const e=subEl(id);return e?(id==='top'?0:e.getBoundingClientRect().top+scrollY):0});const n=SC.length-1;
+ sub.querySelectorAll('a').forEach((a,i)=>a.style.top=(i/n*100)+'%');subS()};
+const subS=()=>{if(!SC||!spos.length)return;sub.classList.toggle('show',scrollY>innerHeight*.6&&document.querySelector('footer').getBoundingClientRect().top>innerHeight*.55);const H=Math.max(1,document.documentElement.scrollHeight-innerHeight),y=scrollY+innerHeight*.35,n=SC.length-1;
+ let c=0;spos.forEach((v,i)=>{if(y>=v)c=i});if(scrollY>=H-2)c=n;
+ const a0=spos[c],a1=c<n?spos[c+1]:a0,f=c<n?Math.min(1,Math.max(0,(y-a0)/Math.max(1,a1-a0))):0;
+ sub.querySelector('.fl').style.height=((c+f)/n*100)+'%';sub.querySelector('.pc').textContent=Math.round(Math.min(1,scrollY/H)*100)+'%';
+ sub.querySelectorAll('a').forEach((a,i)=>{a.classList.toggle('on',i===c);a.classList.toggle('dn',i<c)});
+ if(c!==scur){scur=c;sub.style.setProperty('--lb',1);clearTimeout(lbT);lbT=setTimeout(()=>sub.style.setProperty('--lb',0),1800)}};
+sub.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const id=SC[+a.dataset.i][0];if(id==='top'){LN?LN.scrollTo(0):scrollTo({top:0,behavior:'smooth'});return}const t=subEl(id);const y=t.getBoundingClientRect().top+scrollY-70;LN?LN.scrollTo(y,{duration:1.2}):scrollTo({top:y,behavior:RM?'auto':'smooth'})});
+addEventListener('resize',subPos);addEventListener('load',subPos);new ResizeObserver(()=>subPos()).observe(document.body);
+const jump=id=>{const t=document.getElementById(id);if(!t)return;const y=t.getBoundingClientRect().top+scrollY-70;if(LN)LN.scrollTo(y,{duration:1.2});else scrollTo({top:y,behavior:RM?'auto':'smooth'})};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();jump(a.dataset.go)});
+/* chapter rail (right side on PC, bottom pill on phone) */
+const RL={home:[['hd-q','고민','이런 글, 오늘도'],['anshim','안심','고객 안심 서비스'],['hd-price','01','추가금 0원'],['hd-live','02','하루 3번 현장 공유'],['hd-boss','03','대표가 현장에 직접'],['hd-tile','04','타일 2년 보관'],['hd-basic','기본','기본은 당연히']],
+ about:CH.map(c=>['ch-'+c.id,c.tag,c.short])};
+const rail=document.getElementById('rail'),rlist=document.getElementById('rlist'),rpill=document.getElementById('rpill');
+let RC=null,rcur=-1;
+const setRail=v=>{RC=RL[v]||null;rcur=-1;rail.classList.remove('show','op');if(!RC)return;
+ rlist.innerHTML=RC.map(([id,n,t],i)=>`<a href="#${id}" data-i="${i}" title="${t}"><em>${n}</em><span>${t}</span><i><b></b></i></a>`).join('');railS()};
+const railS=()=>{if(!RC)return;const els=RC.map(r=>document.getElementById(r[0]));if(!els[0]||!els[0].offsetParent)return;const y=innerHeight*.4;
+ const first=els[0].getBoundingClientRect(),lastEl=els[els.length-1].getBoundingClientRect();
+ const vis=first.top<innerHeight*.6&&lastEl.bottom>y;rail.classList.toggle('show',vis);if(!vis){rail.classList.remove('op');return}
+ let c=0;els.forEach((e,i)=>{if(e.getBoundingClientRect().top<=y)c=i});
+ const nx=els[c+1],top=els[c].getBoundingClientRect().top,end=nx?nx.getBoundingClientRect().top:els[c].getBoundingClientRect().bottom;
+ const p=Math.min(1,Math.max(0,(y-top)/Math.max(1,end-top)));
+ const as=[...rlist.children];as.forEach((a,i)=>{a.classList.toggle('on',i===c);a.classList.toggle('dn',i<c);a.querySelector('b').style.width=(i<c?100:i===c?p*100:0)+'%'});
+ if(c!==rcur){rcur=c;const [,n,t]=RC[c],nums=RC.filter(r=>/^\d+$/.test(r[1])),isN=/^\d+$/.test(n);rpill.querySelector('span').textContent=(isN?`${n} / ${N2(nums.length)} · `:n+' · ')+t}
+ rpill.querySelector('b').style.width=((c+p)/RC.length*100)+'%'};
+addEventListener('resize',railS);
+document.addEventListener('click',e=>{const a=e.target.closest('.chs a');if(!a)return;e.preventDefault();const t=document.querySelector(`.view.cur .wx[data-k="${a.dataset.k}"]`);if(!t)return;const y=t.getBoundingClientRect().top+scrollY-90;if(LN)LN.scrollTo(y,{duration:1.2});else scrollTo({top:y,behavior:RM?'auto':'smooth'})});
+rlist.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();rail.classList.remove('op');rpill.setAttribute('aria-expanded','false');jump(a.getAttribute('href').slice(1))});
+rpill.addEventListener('click',()=>{const o=rail.classList.toggle('op');rpill.setAttribute('aria-expanded',o)});
 const drawStory=k=>{const st=ST[k],i=ORD.indexOf(k),nk=ORD[(i+1)%ORD.length],n=ST[nk];document.getElementById('storyv').innerHTML=`<div class="sv"><div class="svh"><span class="crumb"><a href="#home">홈</a> / <a href="#about">904 소개</a> / ${st.t}</span><h1>${st.t}</h1><p>${st.s}</p></div><div class="list">${st.cards.map((f,j)=>`<img class="rv" src="${I(f)}" alt="${st.t} 카드 ${j+1}/${st.cards.length}" loading="lazy">`).join('')}</div><div class="nx"><a class="g" href="#quote"><span>3D로 견적 받아 보기<small>예상 금액 바로 확인</small></span>→</a><a href="#why-${nk}"><span><small>다음 이유</small>${n.t}</span>→</a><a href="#about"><span><small>처음으로</small>904 소개로 돌아가기</span>↩</a></div></div>`};
 const est=`<div class="es"><img class="rv" src="img/card-06.jpg" alt="공정별·욕실마다 따로 정리한 904 견적서 카드" loading="lazy"><div class="rv d1"><span class="chip">꼼꼼한 견적서</span><h2>견적서는<br><span class="u">한 줄 한 줄</span></h2><p class="lead">공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.</p></div></div>`;
 ['est2'].forEach(k=>document.getElementById(k).innerHTML=est);
@@ -705,12 +1025,7 @@ const est=`<div class="es"><img class="rv" src="img/card-06.jpg" alt="공정별�
 document.getElementById('grid').innerHTML=P.map((p,i)=>card(p).replace('class="card"',`class="card rv d${i%3}"`)).join('');
 document.getElementById('cnt').textContent='현장이 끝날 때마다 계속 추가돼요';
 
-/* before after */
-const BA=[['wolbae-01','wolbae-24','월배아이파크'],['gyeongju-02','gyeongju-10','경주 빌라'],['beommul-02','beommul-12','범물하이츠 (덧방)']];
-const bt=document.getElementById('batabs'),bb=document.getElementById('bb'),aa=document.getElementById('aa'),cmp=document.getElementById('cmp'),rng=document.getElementById('rng');
-let bi=0;const drawBA=()=>{bt.innerHTML=BA.map((x,i)=>`<button aria-pressed="${i===bi}" data-i="${i}">${esc(x[2])}</button>`).join('');bb.src=I(BA[bi][0]);aa.src=I(BA[bi][1]);rng.value=50;cmp.style.setProperty('--p','50%')};
-drawBA();bt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){bi=+b.dataset.i;drawBA()}});
-rng.addEventListener('input',()=>cmp.style.setProperty('--p',rng.value+'%'));
+
 
 /* craft */
 const C=[['철거','gyeongju-04','기존 타일과 바닥을 걷어내고 바탕·배관 상태를 직접 확인해요. 철거는 직접 하거나 손발 맞춘 협력사만 들어옵니다.','덧방이면 철거 없이 3~5일'],['방수','dongil-01','액방 → 도막 1차 → 도막 2차. 한 단계씩 굳힌 뒤 넘어가고, 물 닿는 벽 아래쪽까지 올려 바릅니다.','타일 붙이면 다시는 못 보는 곳'],['기준선','dongil-07','타일 붙이기 전 레이저로 수평·수직선을 먼저 잡아요. 수전 위치와 타일 나누는 자리도 이때 맞춰 둡니다.','줄눈이 끝까지 맞는 이유'],['타일','dongil-13','600각 이상 큰 타일은 에폭시로 단단히 붙이고, 모든 이음새에 평탄클립을 끼워 단차를 없애요.','600×1200은 줄눈이 덜 보이게 가로로'],['젠다이 · 파티션','dongil-18','블록을 쌓아 젠다이와 파티션을 만들고, 모서리는 졸리컷으로 칼같이 마감합니다. 600각 이상이면 졸리컷이 기본이에요.','줄눈 라인은 젠다이 윗면 기준'],['도기 · 마감','chilgok-16','돔천장 · 도기 · 수전 · 악세사리까지 달고, 줄눈과 실리콘으로 마무리해요. 사람이 사는 집이면 보양부터 꼼꼼히.','샤워 선반 빼고 악세사리 기본 포함']];
@@ -734,7 +1049,7 @@ document.getElementById('pbath').insertAdjacentHTML('beforeend',PB.map(row).join
 document.getElementById('pzone').insertAdjacentHTML('beforeend',PZ.map(row).join('')+`<p style="margin:18px 0 0;font-size:14px;color:var(--mute)">타일 크기(300각 · 600각 · 600×1200)에 따라 범위 안에서 달라져요.</p>`);
 
 /* faq */
-const FQ=[['상담이나 현장 방문에 비용이 드나요?','아니요, 견적 상담과 현장 방문은 완전 무료예요. 공동대표 중 한 명이 직접 갑니다.'],['견적보다 금액이 늘어나진 않나요?','현장 미팅 후 2차 견적서를 드리고, 특별한 경우가 아니면 2차 견적대로 진행해요. 금액이 달라지는 가장 큰 이유는 고르시는 타일·세면대 같은 제품 가격이에요.'],['덧방과 철거 후 시공은 뭐가 달라요?','덧방은 기존 타일 위에 새 타일을 붙여 3~5일이면 끝나요. 철거 후 시공은 바닥까지 걷어내고 방수부터 새로 해서 기간이 더 걸리지만 오래된 욕실이나 누수가 있는 곳에 맞아요. 어느 쪽이 맞는지는 현장을 보고 말씀드려요.'],['남은 타일은 어떻게 하나요?','시공 후 남은 새 타일은 904 창고에서 1년 동안 보관해 드려요. 나중에 한 장이 깨지거나 보수가 필요할 때 같은 타일로 바로 고칠 수 있어요.'],['사는 집인데 공사할 수 있나요?','가능해요. 생활 공간 보양을 하고 기간은 하루 정도 더 잡아요. 욕실이 두 개면 한 칸씩 나눠서도 할 수 있어요(기간·금액은 늘 수 있어요).'],['관리사무소 신고는요?','현장 미팅 때 필요한 절차를 함께 안내해 드려요.'],['대구 말고 다른 지역도 되나요?','경주 · 상주 · 김천 등 대구 밖에서도 시공했어요. 먼 곳은 출장비가 붙어요.'],['계약금과 A/S는 어떻게 되나요?','계약금은 10%이고, 시공 후 1년 동안 A/S를 해 드려요.']];
+const FQ=[['상담이나 현장 방문에 비용이 드나요?','아니요, 견적 상담과 현장 방문은 완전 무료예요. 공동대표 중 한 명이 직접 갑니다.'],['견적보다 금액이 늘어나진 않나요?','현장 미팅 후 2차 견적서를 드리고, 특별한 경우가 아니면 2차 견적대로 진행해요. 금액이 달라지는 가장 큰 이유는 고르시는 타일·세면대 같은 제품 가격이에요.'],['덧방과 철거 후 시공은 뭐가 달라요?','덧방은 기존 타일 위에 새 타일을 붙여 3~5일이면 끝나요. 철거 후 시공은 바닥까지 걷어내고 방수부터 새로 해서 기간이 더 걸리지만 오래된 욕실이나 누수가 있는 곳에 맞아요. 어느 쪽이 맞는지는 현장을 보고 말씀드려요.'],['남은 타일은 어떻게 하나요?','시공 후 남은 새 타일은 904 창고에서 2년 동안 보관해 드려요. 나중에 한 장이 깨지거나 보수가 필요할 때 같은 타일로 바로 고칠 수 있어요.'],['사는 집인데 공사할 수 있나요?','가능해요. 생활 공간 보양을 하고 기간은 하루 정도 더 잡아요. 욕실이 두 개면 한 칸씩 나눠서도 할 수 있어요(기간·금액은 늘 수 있어요).'],['관리사무소 신고는요?','현장 미팅 때 필요한 절차를 함께 안내해 드려요.'],['대구 말고 다른 지역도 되나요?','경주 · 상주 · 김천 등 대구 밖에서도 시공했어요. 먼 곳은 출장비가 붙어요.'],['계약금과 A/S는 어떻게 되나요?','계약금은 10%이고, 시공 후 1년 동안 A/S를 해 드려요.']];
 document.getElementById('faqL').innerHTML=FQ.map(([q,a],i)=>`<details${i?'':' open'}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
 
 /* statement words */
@@ -744,13 +1059,14 @@ const wds=[...st.querySelectorAll('.wd')];
 const words=()=>{if(!st.offsetParent)return;const r=st.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const n=Math.round(p*wds.length);wds.forEach((w,i)=>w.classList.toggle('on',i<n))};
 
 /* reveal */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -6% 0px'});
 const obs=()=>document.querySelectorAll('.view.cur .rv:not(.on),footer .rv:not(.on)').forEach(e=>io.observe(e));
 
 /* nav */
 const nav=document.getElementById('nav'),bar=document.getElementById('bar'),menu=document.getElementById('menu'),mb=document.getElementById('mb');
 const onS=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;const hd=document.querySelector('.view.cur .hero,.view.cur .ph,.view.cur .h2o');nav.classList.toggle('solid',!hd||y>hd.offsetHeight-80);bar.style.width=(h>0?y/h*100:0)+'%';words()};
-addEventListener('scroll',onS,{passive:true});
+const wxS=()=>{const y=innerHeight*.6;document.querySelectorAll('.view.cur .wx').forEach(w=>{const r=w.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const it=w.querySelectorAll('.wxr>.wc');let c=0;it.forEach((e,i)=>{if(e.getBoundingClientRect().top<y)c=i});const b=w.querySelector('.chs .on b');if(b.textContent!=c+1)b.textContent=c+1;w.querySelector('.chs .on u').style.width=((c+1)/it.length*100)+'%'})};
+let tk=0;addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(()=>{tk=0;onS();railS();wxS();subS()})},{passive:true});
 mb.onclick=()=>{const o=menu.classList.toggle('op');mb.setAttribute('aria-expanded',o)};
 
 /* detail page */
@@ -767,7 +1083,7 @@ function route(){let h=location.hash.slice(1)||'home',v=h,m=h.match(/^p-(\w+)$/)
  const act=p?'works':v==='story'?'about':v;
  menu.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+act)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  menu.classList.remove('op');mb.setAttribute('aria-expanded','false');
- window.scrollTo(0,0);requestAnimationFrame(()=>{obs();onS()});
+ if(LN)LN.scrollTo(0,{immediate:true,force:true});window.scrollTo(0,0);requestAnimationFrame(()=>{obs();onS();setRail(v);setSub(v)});
  if(v==='quote'){const fr=document.getElementById('qframe');if(!fr.getAttribute('src')){fr.onload=()=>{try{const doc=fr.contentDocument;const fit=()=>{fr.style.height=Math.max(900,doc.documentElement.scrollHeight)+'px'};fit();new ResizeObserver(fit).observe(doc.body);doc.querySelectorAll('a[href^="http"]').forEach(a=>a.target='_blank')}catch(e){}};fr.src=fr.dataset.src}}
  document.title=(v==='story'?ST[wm[1]].t+' · ':p?p.t+' 시공사례 · ':v==='home'?'':({about:'904 소개',works:'시공사례',craft:'공정',price:'금액',faq:'자주 묻는 질문',quote:'견적요청'}[v])+' · ')+'904BATH 욕실 리모델링';}
 addEventListener('hashchange',route);route();
