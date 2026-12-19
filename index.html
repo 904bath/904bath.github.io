@@ -201,7 +201,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
   </div>
   <div class="cap" id="cap" hidden></div>
 </header>
-<section class="tm" id="hd-team" aria-label="904 공동대표"><div class="imp"><img src="img/team-03.jpg" alt="90.4 작업복을 입은 904 공동대표 세 명이 장비 앞에서 팔짱을 끼고 선 사진"><div class="imp-t w"><span class="ib">904 · 90년대생 공동대표</span><h2><span class="ln"><span>상담하러 오는 대표가,</span></span><span class="ln"><span><em>현장도 직접</em> 맡습니다.</span></span></h2><p class="is"><span class="ln"><span>90년대생 공동대표 3명과 904 시공팀 · 하청 없이</span></span></p></div></div></section>
+<section class="tm" id="hd-team" aria-label="904 공동대표"><div class="imp" style="--hd:.35s"><img src="img/team-03.jpg" alt="90.4 작업복을 입은 904 공동대표 세 명이 장비 앞에서 팔짱을 끼고 선 사진"><div class="imp-t w"><span class="ib">904 · 90년대생 공동대표</span><h2><span class="ln"><span>상담하러 오는 대표가,</span></span><span class="ln"><span><em>현장도 직접</em> 맡습니다.</span></span></h2><p class="is"><span class="ln"><span>90년대생 공동대표 3명과 904 시공팀 · 하청 없이</span></span></p></div></div></section>
 
 <section class="h2o" id="hd-q" aria-label="인테리어 카페에 올라온 실제 고민 글">
   <div class="w">
@@ -850,6 +850,28 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 .imp.in>video{transform:scale(1.02)}
 .wxr video.wc{display:block;width:100%;height:auto;background:#141414}
 </style>
+<style>
+/* cards: rise, unscale and unclip as they arrive */
+.wxr .rv{opacity:0;transform:translateY(70px) scale(.93);clip-path:inset(14% 0 0 0);transition:opacity .45s,transform .75s cubic-bezier(.2,.75,.15,1),clip-path .75s cubic-bezier(.2,.75,.15,1)}
+.wxr .rv.on{opacity:1;transform:none;clip-path:inset(0)}
+@media (prefers-reduced-motion:reduce){.wxs .lead .wd{opacity:1;transform:none}.wxr .rv{clip-path:none;transform:none}}
+</style>
+<style>
+/* typewriter */
+.ty .tc{opacity:0;transition:opacity 0s;transition-delay:calc(var(--i)*38ms + var(--d0,0ms))}
+.ty.on .tc,.in .ty .tc{opacity:1}
+.ty .cr{display:inline-block;width:3px;height:1em;margin-left:3px;vertical-align:-.12em;background:var(--g);opacity:0}
+.ty.on .cr,.in .ty .cr{animation:cr 1s steps(1) infinite;animation-delay:calc(var(--i)*38ms + var(--d0,0ms))}
+@keyframes cr{0%{opacity:1}50%{opacity:0}}
+.ty .hl{font-weight:800;background:linear-gradient(transparent 58%,rgba(61,255,141,.6) 58%) no-repeat 0 0/0% 100%;transition:background-size .5s ease;transition-delay:calc(var(--e)*38ms + var(--d0,0ms))}
+.ty.on .hl,.in .ty .hl{background-size:100% 100%}
+.wxs .lead .hl{color:var(--ink)}.ch.dk .wxs .lead .hl{color:#fff;background-image:linear-gradient(transparent 58%,rgba(61,255,141,.45) 58%)}
+.iq.ty{--d0:250ms}
+.imp h2 .ln>span{transition-delay:var(--hd,1.1s)!important}.imp h2 .ln:nth-child(2)>span{transition-delay:calc(var(--hd,1.1s) + .1s)!important}
+.is .ln>span{transition-delay:calc(var(--hd,1.1s) + .25s)!important}
+.ib{transition-delay:0s!important}
+@media (prefers-reduced-motion:reduce){.ty .tc{opacity:1}.ty .hl{background-size:100% 100%}}
+</style>
 <!-- ============ FOOTER ============ -->
 <style>
 footer{background:var(--g);color:#111;padding:clamp(80px,10vw,140px) 0 36px}
@@ -950,28 +972,33 @@ const ORD=['price','boss','live','tile','basic'];
 const case_=id=>{const p=P.find(x=>x.id===id);return p?`<a class="proof rv" href="#p-${p.id}"><img src="${I(p.cover)}" alt="${p.t} 완성 사진" loading="lazy"><div><small>이 장의 실제 현장</small><b>${p.t}</b><span>${p.s}</span></div><em>→</em></a>`:''};
 const pt=(n,k,h,l,li,img,alt)=>`<div class="pt2"><div><span class="no rv">${n}</span><h3 class="rv d1">${h}</h3><p class="lead rv d1">${l}</p><ul class="rv d2">${li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="btns rv d2"><a class="btn g" href="#why-${k}">자세히 보기 →</a></div></div><div class="vis rv d1${/^(card|live|q3d|tile|price|boss|why)/.test(img)?' nc':''}"><img src="${I(img)}" alt="${alt}" loading="lazy"></div></div>`;
 const SX={
- price:{no:'01',h:'금액이<br>처음부터 보여요',l:'공사 끝나고 금액이 늘어나는 게 제일 불안하죠. 904는 시작 전에 다 보여드려요.',x:['견적 · 현장 방문 무료','요청 후 1시간 안에 연락','계약금 10%'],pf:'wolbae',s:[
+ price:{no:'01',h:'금액이<br>처음부터 보여요',l:'공사 끝나고 금액이 늘어나는 게 제일 불안하죠. *904는 시작 전에 다 보여드려요.*',x:['견적 · 현장 방문 무료','요청 후 1시간 안에 연락','계약금 10%'],pf:'wolbae',s:[
   ['계약 전에 폰으로 먼저 보세요','3D로 욕실을 고르면 철거 · 방수 · 자재까지 포함한 예상 금액과 기간이 바로 나와요.','price-05'],
   ['견적서는 한 줄 한 줄','공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.','price-06'],
   ['현장 보고 정한 2차 견적 = 최종 금액*','대표가 현장에서 변수를 미리 확인하고, 2차 견적서 금액 그대로 공사해요.','price-07']]},
- boss:{no:'03',h:'상담한 대표가<br>직접 시공해요',l:'영업하는 사람 따로, 시공하는 사람 따로가 아니에요.',x:['90년대생이 시공하는 요즘공사','30대 공동대표 3명'],pf:'',s:[
+ boss:{no:'03',h:'상담한 대표가<br>직접 시공해요',l:'영업하는 사람 따로, 시공하는 사람 따로? *904는 상담한 대표가 현장까지 맡아요.*',x:['90년대생이 시공하는 요즘공사','30대 공동대표 3명'],pf:'',s:[
   ['상담 온 대표가 직접 붙여요','동식 · 희태 · 성욱, 공동대표 셋이 지금도 현장에서 직접 시공해요.','boss-04'],
   ['대부분 공정은 저희가 직접','철거 · 방수 · 타일은 직접 하고, 나머지도 오래 손발 맞춘 협력사만 들어와요.','boss-05'],
   ['인테리어 업체들도 타일은 904에','업체 현장에서 손이 검증된 팀이 이제 고객님 집에 직접 가요.','boss-06']]},
- live:{no:'02',h:'공사 중에도<br>폰으로 다 보여요',l:'"오늘 작업은 했나?" 물어볼 필요 없어요. 카톡으로 받은 링크 하나면 돼요.',x:['앱 설치 · 회원가입 없음'],pf:'browndot',s:[
+ live:{no:'02',h:'공사 중에도<br>폰으로 다 보여요',l:'"오늘 작업은 했나?" 물어볼 필요 없어요. *카톡으로 받은 링크 하나면 돼요.*',x:['앱 설치 · 회원가입 없음'],pf:'browndot',s:[
   ['지금 몇 % 왔는지 색으로 한눈에','시작은 주황, 본 공사는 파랑, 마무리는 초록. 끝나면 공사 완료로 바뀌어요.','livec-04'],
   ['작업하는 날마다 아침 · 점심 · 저녁 사진','시간대별로 정리돼서, 멀리 계셔도 현장에 와 있는 것처럼 보여요.','livec-07'],
   ['무슨 자재가 몇 개 들어갔는지까지','타일 박스 수, 접착제, 배수구까지 실제로 쓴 내역을 그대로 보여드려요.','livec-08']]},
- tile:{no:'04',h:'남은 타일,<br>904가 2년 보관해요',l:'하자는 언제든 생길 수 있어요. 그때 같은 타일이 없으면 고쳐도 티가 나요.',x:['무상 A/S 1년','남은 타일 2년 보관'],pf:'donam',s:[
+ tile:{no:'04',h:'남은 타일,<br>904가 2년 보관해요',l:'하자는 언제든 생길 수 있어요. *그때 같은 타일이 없으면 고쳐도 티가 나요.*',x:['무상 A/S 1년','남은 타일 2년 보관'],pf:'donam',s:[
   ['남은 새 타일, 2년 동안 보관해요','공사 끝나고 남은 새 타일을 버리지 않고, 우리 집 이름표를 붙여 904 창고에 보관해요.','tile-keep-06'],
   ['문제가 생기면 그 타일로 고쳐요','카톡에 사진 한 장 보내면, 보관한 그 타일을 꺼내 와서 티 안 나게 보수해요.','tile-keep-07'],
   ['품번 · 로트 · 줄눈 색까지 기록','방수 사진까지 남겨 두니, 시간이 지나도 같은 자재로 맞출 수 있어요.','card-03']]}};
 const CHL=[['price','01','추가금 0원'],['live','02','하루 3번 현장 공유'],['boss','03','대표가 현장에 직접'],['tile','04','타일 2년 보관']];
 const QC=[];const CTA=['price-08','boss-07','tile-keep-08'];
 const TEAM={boss:{3:[['team-card-01','동식 · 희태 · 성욱, 904 공동대표 셋이 직접 갑니다'],['team-card-02','904 공동대표들이 현장마다 싣고 다니는 장비',1000]]}};
+const wordz=t=>{let n=0;const ch=x=>x.split('<br>').map(l=>[...l].map(c=>`<span class="tc" style="--i:${n++}">${c}</span>`).join('')).join('<br>');
+ const out=t.split('*').map((part,k)=>{if(k%2){const a=n,body=ch(part);return `<span class="hl" style="--e:${n}">${body}</span>`}return ch(part)}).join('');
+ return out+`<span class="cr" style="--i:${n}"></span>`};
+const MQ={price:['추가금 0원','2차 견적 = 최종 금액'],live:['아침 · 점심 · 저녁','폰으로 다 보여요'],boss:['대표가 직접','하청 없이'],tile:['남은 타일 2년 보관','무상 A/S 1년']};
+const mq=k=>{const [a,b]=MQ[k],r=t=>Array(6).fill(`<span>${t}</span><i>✦</i>`).join('');return `<div class="mq" aria-hidden="true"><div class="mr" data-d="-1">${r(a)}</div><div class="mr o" data-d="1">${r(b)}</div></div>`};
 const sx=k=>{const d=SX[k],cs=ST[k].cards.filter(c=>!CTA.includes(c)),ex=TEAM[k]||{};let items=[];const CV={'price-05':'폰으로 3D 견적요청서를 쓰는 화면','livec-01':'폰으로 공사 진행 현황 링크를 내려 보는 화면'};
  cs.forEach((c,i)=>{if(CV[c]){items.push(`<video class="rv wc" src="img/${c}.mp4" poster="img/${c}-poster.jpg" muted loop playsinline preload="metadata" width="1080" height="1350" aria-label="${CV[c]}"></video>`);return}const im=`<img src="${I(c)}" alt="${ST[k].t} 카드 ${i+1}" width="1080" height="1350" loading="lazy">`;items.push(QC.includes(c)?`<a class="rv wc ql" href="#quote" aria-label="3D 견적요청서 열기">${im}<span>3D 견적요청서 열기 →</span></a>`:im.replace('<img ','<img class="rv wc" '));if(ex[i])ex[i].forEach(t=>items.push(`<img class="rv wc" src="${I(t[0])}" alt="${t[1]}" width="1080" height="${t[2]||1350}" loading="lazy">`))});
- return `<div class="wx" data-k="${k}"><div class="wxl"><div class="wxs"><span class="no rv">${d.no}</span><p class="lead rv d1">${d.l}</p><div class="xs rv d2">${d.x.map(t=>`<span>${t}</span>`).join('')}</div><div class="chs rv d2" role="navigation" aria-label="904가 다른 점">${CHL.map(([kk,n,t])=>`<a href="#" data-k="${kk}"${kk===k?' class="on"':''}><em>${n}</em><span>${t}</span>${kk===k?`<small><b>1</b> / ${items.length}</small><i><u></u></i>`:''}</a>`).join('')}</div>${d.pf?case_(d.pf):''}</div></div><div class="wxr">${items.join('')}</div></div>`};
+ return `<div class="wx" data-k="${k}"><div class="wxl"><div class="wxs"><span class="no rv">${d.no}</span><p class="lead ty rv d1">${wordz(d.l)}</p><div class="xs rv d2">${d.x.map(t=>`<span>${t}</span>`).join('')}</div><div class="chs rv d2" role="navigation" aria-label="904가 다른 점">${CHL.map(([kk,n,t])=>`<a href="#" data-k="${kk}"${kk===k?' class="on"':''}><em>${n}</em><span>${t}</span>${kk===k?`<small><b>1</b> / ${items.length}</small><i><u></u></i>`:''}</a>`).join('')}</div>${d.pf?case_(d.pf):''}</div></div><div class="wxr">${items.join('')}</div></div>`};
 const basicL=`<div class="basic rv"><b>기본은 당연히</b><span>방수 세 번(액방 · 도막 1차 · 도막 2차) · 레이저 기준선 · 600각 이상 졸리컷</span><a href="#why-basic">사진으로 보기 →</a></div>`;
 const CH=[
  {id:'before',dk:0,tag:'계약 전',short:'금액부터 다 보여요',h:'금액부터 다 보여드려요',body:sx('price')},
@@ -984,7 +1011,7 @@ const IMP={price:['wolbae-16','시공 전','"견적보다 300만 원<br>더 나�
  boss:['team-02','시공 중','"계약은 사장님,<br>시공은 처음 보는 사람?"','904 현장엔','대표가 직접','상담한 대표 3명이 현장을 직접 맡고, 904 시공팀이 함께 붙입니다. 하청 없이요.',''],
  tile:['sangju-27','시공 후','"같은 타일이 없어서<br>벽 전체를 다시?"','남은 타일은','2년 보관','무상 A/S는 1년, 남은 타일은 904 창고에 2년. 보수할 땐 그 타일 그대로 씁니다.','2']};
 const VID={};
-const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;return `<div class="imp" data-k="${k}">${VID[k]?`<video src="img/${VID[k]}.mp4" poster="img/${VID[k]}-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>`:`<img src="${I(im)}" alt="" loading="lazy">`}<div class="imp-t w"><span class="ib">904 고객 안심 서비스 ${N2(no)} · ${ph}</span><p class="iq"><span class="ln"><span>${q}</span></span></p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
+const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;const qn=[...q.replace(/<br>/g,'')].length;return `<div class="imp" data-k="${k}" style="--hd:${(250+qn*38+150)}ms">${VID[k]?`<video src="img/${VID[k]}.mp4" poster="img/${VID[k]}-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>`:`<img src="${I(im)}" alt="" loading="lazy">`}<div class="imp-t w"><span class="ib">904 고객 안심 서비스 ${N2(no)} · ${ph}</span><p class="iq ty">${wordz(q)}</p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
 document.getElementById('hd').innerHTML=HD.map(([k,dk,tag])=>`<section class="ch${dk?' dk':''}" id="hd-${k}">${imp(k)}<div class="w">${sx(k)}</div></section>`).join('')+`<section id="hd-basic" style="padding:clamp(40px,6vw,70px) 0"><div class="w">${basicL.replace('class="basic rv"','class="basic rv lt"')}<p style="font-size:13px;color:var(--mute);margin:14px 0 0">* 현장에서 특별한 변수가 생긴 경우는 예외</p></div></section>`;
 
 
@@ -1099,6 +1126,7 @@ const obs=()=>document.querySelectorAll('.view.cur .rv:not(.on),footer .rv:not(.
 const nav=document.getElementById('nav'),bar=document.getElementById('bar'),menu=document.getElementById('menu'),mb=document.getElementById('mb');
 const onS=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;const hd=document.querySelector('.view.cur .hero,.view.cur .ph,.view.cur .h2o');nav.classList.toggle('solid',!hd||y>hd.offsetHeight-80);bar.style.width=(h>0?y/h*100:0)+'%';words()};
 const wxS=()=>{const y=innerHeight*.6;document.querySelectorAll('.view.cur .wx').forEach(w=>{const r=w.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const it=w.querySelectorAll('.wxr>.wc');let c=0;it.forEach((e,i)=>{if(e.getBoundingClientRect().top<y)c=i});const b=w.querySelector('.chs .on b');if(b.textContent!=c+1)b.textContent=c+1;w.querySelector('.chs .on u').style.width=((c+1)/it.length*100)+'%'})};
+const mqS=()=>{document.querySelectorAll('.view.cur .mr').forEach(r=>{const b=r.getBoundingClientRect();if(b.bottom<-200||b.top>innerHeight+200)return;const d=+r.dataset.d,x=(b.top-innerHeight)*.45*d-(d>0?r.scrollWidth*.25:0);r.style.transform=`translate3d(${x}px,0,0)`})};
 let tk=0;addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(()=>{tk=0;onS();railS();wxS();subS()})},{passive:true});
 mb.onclick=()=>{const o=menu.classList.toggle('op');mb.setAttribute('aria-expanded',o)};
 
