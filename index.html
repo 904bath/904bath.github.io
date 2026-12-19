@@ -378,7 +378,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .jn a i b{display:block;height:100%;width:0;background:var(--ink);transition:width .2s}
 .jn a.on{color:var(--ink)}
 .ch{padding:clamp(70px,9vw,120px) 0 clamp(40px,6vw,70px)}
-.ch.dk{background:#141414;color:#fff}
+.ch.dk{background:#121212;color:#fff}
 .ch .chh{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:clamp(30px,5vw,56px)}
 .ch .chh small{font-size:15px;font-weight:800;color:var(--g);-webkit-text-stroke:0;background:#111;padding:6px 14px;border-radius:99px}
 .ch.dk .chh small{background:var(--g);color:#111}
@@ -738,7 +738,7 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 .in .ln>span{transform:none}
 .in .ln:nth-child(2)>span{transition-delay:.12s}.in .ln:nth-child(3)>span{transition-delay:.24s}
 /* 고객 안심 서비스 */
-.an{background:#0f0f0f;color:#fff;position:relative;overflow:hidden;padding:clamp(70px,10vw,140px) 0}
+.an{background:#121212;color:#fff;position:relative;overflow:hidden;padding:clamp(70px,10vw,140px) 0}
 .an::before{content:"";position:absolute;inset:-30% -10% auto auto;width:70vw;height:70vw;background:radial-gradient(circle,rgba(61,255,141,.18),transparent 60%);pointer-events:none}
 .an-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-bottom:clamp(36px,5vw,64px)}
 .an h2{font-size:clamp(38px,6.4vw,88px);font-weight:900;letter-spacing:-.055em;line-height:1.02;margin:0}
@@ -764,10 +764,10 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 @media(max-width:520px){.an .g{grid-template-columns:1fr}}
 /* impact photo at the top of each 안심 서비스 */
 .ch:has(.imp){padding-top:0}
-.imp{position:relative;height:min(92svh,860px);overflow:hidden;clip-path:inset(8% 6% 8% 6% round 32px);transition:clip-path .9s cubic-bezier(.2,.7,.1,1);margin-bottom:clamp(40px,6vw,80px);background:#111;color:#fff}
-.imp.in{clip-path:inset(0 0 0 0 round 0)}
-.imp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 1.6s cubic-bezier(.2,.7,.1,1)}
-.imp.in>img{transform:scale(1.04);animation:kb 18s 1.6s ease-in-out infinite alternate}
+.imp{position:relative;height:min(92svh,860px);overflow:hidden;margin-bottom:clamp(40px,6vw,80px);background:#111;color:#fff;contain:paint}
+
+.imp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity .8s ease,transform 2.2s cubic-bezier(.2,.7,.1,1);will-change:transform}
+.imp.in>img{opacity:1;transform:scale(1.03)}
 @keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
 .imp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 30%,rgba(0,0,0,.82))}
 .imp-t{position:absolute;left:0;right:0;bottom:clamp(30px,6vw,80px);z-index:1;margin:0 auto}
@@ -816,7 +816,7 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 @media(max-width:900px){.view[data-v=home] .w,.view[data-v=about] .w{padding-left:36px}}
 </style>
 <style>
-.tm{background:#0f0f0f;padding:0}
+.tm{background:#121212;padding:0}
 .tm .imp{margin:0;height:min(96svh,900px)}
 .tm .imp>img{object-position:50% 28%}
 .tm .imp h2{font-size:clamp(36px,6.2vw,96px)}
@@ -852,8 +852,8 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 </style>
 <style>
 /* cards: rise, unscale and unclip as they arrive */
-.wxr .rv{opacity:0;transform:translateY(70px) scale(.93);clip-path:inset(14% 0 0 0);transition:opacity .45s,transform .75s cubic-bezier(.2,.75,.15,1),clip-path .75s cubic-bezier(.2,.75,.15,1)}
-.wxr .rv.on{opacity:1;transform:none;clip-path:inset(0)}
+.wxr .rv{opacity:0;transform:translateY(36px);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.75,.15,1)}
+.wxr .rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.wxs .lead .wd{opacity:1;transform:none}.wxr .rv{clip-path:none;transform:none}}
 </style>
 <style>
@@ -931,7 +931,7 @@ const P=[
  {id:'gimcheon',t:'김천 상가',s:'계단 밑 화장실 벽 · 다용도실 바닥 덧방',tags:['상가','덧방'],cover:'gimcheon-08',info:[['공사','화장실 벽 · 다용도실 바닥'],['방식','덧방'],['지역','김천 (출장)'],['특징','경사 천장 재단']],d:'계단 밑이라 천장이 비스듬히 내려오는 화장실이었어요. 경사 라인에 맞춰 한 장씩 재단해 화이트 타일로 덧방했고, 갈색이던 다용도실 바닥은 다크 그레이로 바꿨습니다.',b:['gimcheon-01','gimcheon-02'],p:['gimcheon-03','gimcheon-06'],a:['gimcheon-08','gimcheon-09','gimcheon-10','gimcheon-11']},
  {id:'donam',t:'대구 도남 힐스테이트',s:'욕실 벽 타일 부분 보수 · 하루 2집',tags:['부분 보수'],cover:'donam-04',info:[['공사','욕실 벽 부분 보수'],['기간','하루에 두 집'],['방식','들뜬 구간만 교체'],['특징','기존 줄눈 라인 맞춤']],d:'떨어지거나 금 간 벽 타일만 걷어내고 새로 붙인 부분 보수 현장이에요. 주변에 들뜬 타일까지 같이 정리하고, 기존 줄눈 라인에 맞춰 티 나지 않게 채웠습니다.',b:['donam-01','donam-02','donam-07'],p:[],a:['donam-04','donam-03','donam-08','donam-10']}
 ];
-const card=p=>`<a class="card" href="#p-${p.id}"><div class="im"><img src="${I(p.cover)}" alt="${esc(p.t)} 완성 사진" loading="lazy"><div class="tg">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div><h3>${esc(p.t)}</h3><p>${esc(p.s)}</p></a>`;
+const card=p=>`<a class="card" href="#p-${p.id}"><div class="im"><img src="${I(p.cover)}" alt="${esc(p.t)} 완성 사진" loading="lazy" decoding="async"><div class="tg">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div><h3>${esc(p.t)}</h3><p>${esc(p.s)}</p></a>`;
 
 /* hero */
 const H=[['chilgok-01','칠곡 부영E그린타운'],['wolbae-16','대구 월배아이파크'],['marble-13','대구 아파트 마블 욕실'],['sangju-27','상주 냉림동']];
@@ -954,7 +954,7 @@ const PR=[['0','원','2차 견적 후 추가금','현장 미팅 후 확정, 특�
 const prom=PR.map(([n,u,a,b],i)=>`<div class="rv d${i}"><strong>${n}<small>${u}</small></strong><span>${a}</span><em>${b}</em></div>`).join('');
 const pm=document.getElementById('prom1');if(pm)pm.innerHTML=prom;
 const SV=[['card-03','하자 걱정','하자가 나면<br>그때 그 타일로 고쳐요','남은 새 타일은 904 창고에서 2년 보관. 그 타일로 고치니 티가 안 나요.',[]],['card-04','시공 후 1년 A/S','우리 집 시공 기록,<br>폰에 남겨 드려요','품번 · 로트 · 줄눈 색 · 방수 사진까지 기록. A/S는 카톡 사진 한 장이면 돼요.',[]]];
-const keep=`<p class="sf ey rv">after service ..</p><h2 class="h2 rv d1" style="margin-bottom:40px">공사가 끝나도,<br><span class="u">904는 남아요</span></h2><div style="display:grid;gap:18px">${SV.map(([im,c,h,p,l],i)=>`<div class="keep rv${i?' d1':''}"><div class="im"><img src="img/${im}.jpg" alt="${h.replace('<br>',' ')} 안내 카드" loading="lazy"></div><div><span class="chip">${c}</span><h2>${h}</h2><p class="lead">${p}</p>${l.length?`<ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></div>`).join('')}</div>`;
+const keep=`<p class="sf ey rv">after service ..</p><h2 class="h2 rv d1" style="margin-bottom:40px">공사가 끝나도,<br><span class="u">904는 남아요</span></h2><div style="display:grid;gap:18px">${SV.map(([im,c,h,p,l],i)=>`<div class="keep rv${i?' d1':''}"><div class="im"><img src="img/${im}.jpg" alt="${h.replace('<br>',' ')} 안내 카드" loading="lazy" decoding="async"></div><div><span class="chip">${c}</span><h2>${h}</h2><p class="lead">${p}</p>${l.length?`<ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></div>`).join('')}</div>`;
 ['keep1','keep3'].forEach(k=>{const e=document.getElementById(k);if(e)e.innerHTML=keep});
 
 
@@ -969,8 +969,8 @@ const ST={
  basic:{t:'기본은 당연히 지켜요',s:'방수 세 번 · 레이저 기준선 · 졸리컷',cards:['why-10','why-11']},
  tile:{t:'끝나도 책임져요',s:'남은 새 타일 2년 보관 · 1년 A/S',cards:[1,2,3,4,5,6,7,8].map(i=>'tile-keep-'+N2(i))}};
 const ORD=['price','boss','live','tile','basic'];
-const case_=id=>{const p=P.find(x=>x.id===id);return p?`<a class="proof rv" href="#p-${p.id}"><img src="${I(p.cover)}" alt="${p.t} 완성 사진" loading="lazy"><div><small>이 장의 실제 현장</small><b>${p.t}</b><span>${p.s}</span></div><em>→</em></a>`:''};
-const pt=(n,k,h,l,li,img,alt)=>`<div class="pt2"><div><span class="no rv">${n}</span><h3 class="rv d1">${h}</h3><p class="lead rv d1">${l}</p><ul class="rv d2">${li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="btns rv d2"><a class="btn g" href="#why-${k}">자세히 보기 →</a></div></div><div class="vis rv d1${/^(card|live|q3d|tile|price|boss|why)/.test(img)?' nc':''}"><img src="${I(img)}" alt="${alt}" loading="lazy"></div></div>`;
+const case_=id=>{const p=P.find(x=>x.id===id);return p?`<a class="proof rv" href="#p-${p.id}"><img src="${I(p.cover)}" alt="${p.t} 완성 사진" loading="lazy" decoding="async"><div><small>이 장의 실제 현장</small><b>${p.t}</b><span>${p.s}</span></div><em>→</em></a>`:''};
+const pt=(n,k,h,l,li,img,alt)=>`<div class="pt2"><div><span class="no rv">${n}</span><h3 class="rv d1">${h}</h3><p class="lead rv d1">${l}</p><ul class="rv d2">${li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="btns rv d2"><a class="btn g" href="#why-${k}">자세히 보기 →</a></div></div><div class="vis rv d1${/^(card|live|q3d|tile|price|boss|why)/.test(img)?' nc':''}"><img src="${I(img)}" alt="${alt}" loading="lazy" decoding="async"></div></div>`;
 const SX={
  price:{no:'01',h:'금액이<br>처음부터 보여요',l:'공사 끝나고 금액이 늘어나는 게 제일 불안하죠. *904는 시작 전에 다 보여드려요.*',x:['견적 · 현장 방문 무료','요청 후 1시간 안에 연락','계약금 10%'],pf:'wolbae',s:[
   ['계약 전에 폰으로 먼저 보세요','3D로 욕실을 고르면 철거 · 방수 · 자재까지 포함한 예상 금액과 기간이 바로 나와요.','price-05'],
@@ -997,7 +997,7 @@ const wordz=t=>{let n=0;const ch=x=>x.split('<br>').map(l=>[...l].map(c=>`<span 
 const MQ={price:['추가금 0원','2차 견적 = 최종 금액'],live:['아침 · 점심 · 저녁','폰으로 다 보여요'],boss:['대표가 직접','하청 없이'],tile:['남은 타일 2년 보관','무상 A/S 1년']};
 const mq=k=>{const [a,b]=MQ[k],r=t=>Array(6).fill(`<span>${t}</span><i>✦</i>`).join('');return `<div class="mq" aria-hidden="true"><div class="mr" data-d="-1">${r(a)}</div><div class="mr o" data-d="1">${r(b)}</div></div>`};
 const sx=k=>{const d=SX[k],cs=ST[k].cards.filter(c=>!CTA.includes(c)),ex=TEAM[k]||{};let items=[];const CV={'price-05':'폰으로 3D 견적요청서를 쓰는 화면','livec-01':'폰으로 공사 진행 현황 링크를 내려 보는 화면'};
- cs.forEach((c,i)=>{if(CV[c]){items.push(`<video class="rv wc" src="img/${c}.mp4" poster="img/${c}-poster.jpg" muted loop playsinline preload="metadata" width="1080" height="1350" aria-label="${CV[c]}"></video>`);return}const im=`<img src="${I(c)}" alt="${ST[k].t} 카드 ${i+1}" width="1080" height="1350" loading="lazy">`;items.push(QC.includes(c)?`<a class="rv wc ql" href="#quote" aria-label="3D 견적요청서 열기">${im}<span>3D 견적요청서 열기 →</span></a>`:im.replace('<img ','<img class="rv wc" '));if(ex[i])ex[i].forEach(t=>items.push(`<img class="rv wc" src="${I(t[0])}" alt="${t[1]}" width="1080" height="${t[2]||1350}" loading="lazy">`))});
+ cs.forEach((c,i)=>{if(CV[c]){items.push(`<video class="rv wc" src="img/${c}.mp4" poster="img/${c}-poster.jpg" muted loop playsinline preload="metadata" width="1080" height="1350" aria-label="${CV[c]}"></video>`);return}const im=`<img src="${I(c)}" alt="${ST[k].t} 카드 ${i+1}" width="1080" height="1350" loading="lazy" decoding="async">`;items.push(QC.includes(c)?`<a class="rv wc ql" href="#quote" aria-label="3D 견적요청서 열기">${im}<span>3D 견적요청서 열기 →</span></a>`:im.replace('<img ','<img class="rv wc" '));if(ex[i])ex[i].forEach(t=>items.push(`<img class="rv wc" src="${I(t[0])}" alt="${t[1]}" width="1080" height="${t[2]||1350}" loading="lazy" decoding="async">`))});
  return `<div class="wx" data-k="${k}"><div class="wxl"><div class="wxs"><span class="no rv">${d.no}</span><p class="lead ty rv d1">${wordz(d.l)}</p><div class="xs rv d2">${d.x.map(t=>`<span>${t}</span>`).join('')}</div><div class="chs rv d2" role="navigation" aria-label="904가 다른 점">${CHL.map(([kk,n,t])=>`<a href="#" data-k="${kk}"${kk===k?' class="on"':''}><em>${n}</em><span>${t}</span>${kk===k?`<small><b>1</b> / ${items.length}</small><i><u></u></i>`:''}</a>`).join('')}</div>${d.pf?case_(d.pf):''}</div></div><div class="wxr">${items.join('')}</div></div>`};
 const basicL=`<div class="basic rv"><b>기본은 당연히</b><span>방수 세 번(액방 · 도막 1차 · 도막 2차) · 레이저 기준선 · 600각 이상 졸리컷</span><a href="#why-basic">사진으로 보기 →</a></div>`;
 const CH=[
@@ -1005,13 +1005,13 @@ const CH=[
  {id:'during',dk:1,tag:'공사 중',short:'대표가 오고, 폰으로',h:'대표가 오고, 폰으로 보여요',body:sx('live')+sx('boss')+basicL},
  {id:'after',dk:0,tag:'공사 후',short:'끝나도 904는 남아요',h:'끝나도 904는 남아요',body:sx('tile')}];
 document.getElementById('jrny').innerHTML=CH.map(c=>`<section class="ch${c.dk?' dk':''}" id="ch-${c.id}"><div class="w"><div class="chh"><small class="rv">${c.tag}</small><h2 class="rv d1">${c.h}</h2></div>${c.body}</div></section>`).join('')+'<p class="w" style="font-size:13px;color:var(--mute);padding-top:14px;padding-bottom:14px;margin:0 auto">* 현장에서 특별한 변수가 생긴 경우는 예외</p>';
-const HD=[['price',0,'고객 안심 01 · 시공 전'],['live',1,'고객 안심 02 · 시공 중'],['boss',0,'고객 안심 03 · 시공 중'],['tile',1,'고객 안심 04 · 시공 후']];
+const HD=[['price',1,'고객 안심 01 · 시공 전'],['live',1,'고객 안심 02 · 시공 중'],['boss',1,'고객 안심 03 · 시공 중'],['tile',1,'고객 안심 04 · 시공 후']];
 const IMP={price:['wolbae-16','시공 전','"견적보다 300만 원<br>더 나왔다고요?"','904는 추가금','0원','예상 견적부터 보여드리고, 2차 견적 확정 후엔 추가금이 없어요.','-3000000'],
  live:['dongil-13','시공 중','"오늘 작업은 했나,<br>전화해야 알 수 있나요?"','현장 사진은','하루 3번','아침 · 점심 · 저녁, 현장 사진이 먼저 갑니다.','3'],
  boss:['team-02','시공 중','"계약은 사장님,<br>시공은 처음 보는 사람?"','904 현장엔','대표가 직접','상담한 대표 3명이 현장을 직접 맡고, 904 시공팀이 함께 붙입니다. 하청 없이요.',''],
  tile:['sangju-27','시공 후','"같은 타일이 없어서<br>벽 전체를 다시?"','남은 타일은','2년 보관','무상 A/S는 1년, 남은 타일은 904 창고에 2년. 보수할 땐 그 타일 그대로 씁니다.','2']};
 const VID={};
-const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;const qn=[...q.replace(/<br>/g,'')].length;return `<div class="imp" data-k="${k}" style="--hd:${(250+qn*38+150)}ms">${VID[k]?`<video src="img/${VID[k]}.mp4" poster="img/${VID[k]}-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>`:`<img src="${I(im)}" alt="" loading="lazy">`}<div class="imp-t w"><span class="ib">904 고객 안심 서비스 ${N2(no)} · ${ph}</span><p class="iq ty">${wordz(q)}</p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
+const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;const qn=[...q.replace(/<br>/g,'')].length;return `<div class="imp" data-k="${k}" style="--hd:${(250+qn*38+150)}ms">${VID[k]?`<video src="img/${VID[k]}.mp4" poster="img/${VID[k]}-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>`:`<img src="${I(im)}" alt="" loading="lazy" decoding="async">`}<div class="imp-t w"><span class="ib">904 고객 안심 서비스 ${N2(no)} · ${ph}</span><p class="iq ty">${wordz(q)}</p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
 document.getElementById('hd').innerHTML=HD.map(([k,dk,tag])=>`<section class="ch${dk?' dk':''}" id="hd-${k}">${imp(k)}<div class="w">${sx(k)}</div></section>`).join('')+`<section id="hd-basic" style="padding:clamp(40px,6vw,70px) 0"><div class="w">${basicL.replace('class="basic rv"','class="basic rv lt"')}<p style="font-size:13px;color:var(--mute);margin:14px 0 0">* 현장에서 특별한 변수가 생긴 경우는 예외</p></div></section>`;
 
 
@@ -1031,7 +1031,7 @@ document.querySelectorAll('.cnd').forEach(el=>ioD.observe(el));
  setInterval(()=>{if(stop||document.hidden||!document.querySelector('.an.in'))return;cards.forEach((c,j)=>c.classList.toggle('hot',j===i));i=(i+1)%cards.length},1800)}
 
 /* before after strip */
-const bai=(p,h)=>`<a class="bai" href="#p-${p.id}"${h?' aria-hidden="true" tabindex="-1"':''}><div class="pair"><figure><img src="${I(p.b[0])}" alt="${esc(p.t)} 시공 전" loading="lazy"><span>before</span></figure><figure><img src="${I(p.cover)}" alt="${esc(p.t)} 시공 후" loading="lazy"><span class="a">after</span></figure></div><b>${esc(p.t)}</b><small>${esc(p.s)}</small></a>`;
+const bai=(p,h)=>`<a class="bai" href="#p-${p.id}"${h?' aria-hidden="true" tabindex="-1"':''}><div class="pair"><figure><img src="${I(p.b[0])}" alt="${esc(p.t)} 시공 전" loading="lazy" decoding="async"><span>before</span></figure><figure><img src="${I(p.cover)}" alt="${esc(p.t)} 시공 후" loading="lazy" decoding="async"><span class="a">after</span></figure></div><b>${esc(p.t)}</b><small>${esc(p.s)}</small></a>`;
 const BAP=P.filter(p=>p.b.length),batr=document.getElementById('batr');
 batr.innerHTML=BAP.map(p=>bai(p,0)).join('')+BAP.map(p=>bai(p,1)).join('');
 const baSp=()=>{batr.style.animationDuration=(BAP.length*(Math.min(innerWidth*.8,560)+18)/42)+'s'};baSp();addEventListener('resize',baSp);
@@ -1078,8 +1078,8 @@ addEventListener('resize',railS);
 document.addEventListener('click',e=>{const a=e.target.closest('.chs a');if(!a)return;e.preventDefault();const t=document.querySelector(`.view.cur .wx[data-k="${a.dataset.k}"]`);if(!t)return;const y=t.getBoundingClientRect().top+scrollY-90;if(LN)LN.scrollTo(y,{duration:1.2});else scrollTo({top:y,behavior:RM?'auto':'smooth'})});
 rlist.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();rail.classList.remove('op');rpill.setAttribute('aria-expanded','false');jump(a.getAttribute('href').slice(1))});
 rpill.addEventListener('click',()=>{const o=rail.classList.toggle('op');rpill.setAttribute('aria-expanded',o)});
-const drawStory=k=>{const st=ST[k],i=ORD.indexOf(k),nk=ORD[(i+1)%ORD.length],n=ST[nk];document.getElementById('storyv').innerHTML=`<div class="sv"><div class="svh"><span class="crumb"><a href="#home">홈</a> / <a href="#about">904 소개</a> / ${st.t}</span><h1>${st.t}</h1><p>${st.s}</p></div><div class="list">${st.cards.map((f,j)=>`<img class="rv" src="${I(f)}" alt="${st.t} 카드 ${j+1}/${st.cards.length}" loading="lazy">`).join('')}</div><div class="nx"><a class="g" href="#quote"><span>3D로 견적 받아 보기<small>예상 금액 바로 확인</small></span>→</a><a href="#why-${nk}"><span><small>다음 이유</small>${n.t}</span>→</a><a href="#about"><span><small>처음으로</small>904 소개로 돌아가기</span>↩</a></div></div>`};
-const est=`<div class="es"><img class="rv" src="img/card-06.jpg" alt="공정별·욕실마다 따로 정리한 904 견적서 카드" loading="lazy"><div class="rv d1"><span class="chip">꼼꼼한 견적서</span><h2>견적서는<br><span class="u">한 줄 한 줄</span></h2><p class="lead">공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.</p></div></div>`;
+const drawStory=k=>{const st=ST[k],i=ORD.indexOf(k),nk=ORD[(i+1)%ORD.length],n=ST[nk];document.getElementById('storyv').innerHTML=`<div class="sv"><div class="svh"><span class="crumb"><a href="#home">홈</a> / <a href="#about">904 소개</a> / ${st.t}</span><h1>${st.t}</h1><p>${st.s}</p></div><div class="list">${st.cards.map((f,j)=>`<img class="rv" src="${I(f)}" alt="${st.t} 카드 ${j+1}/${st.cards.length}" loading="lazy" decoding="async">`).join('')}</div><div class="nx"><a class="g" href="#quote"><span>3D로 견적 받아 보기<small>예상 금액 바로 확인</small></span>→</a><a href="#why-${nk}"><span><small>다음 이유</small>${n.t}</span>→</a><a href="#about"><span><small>처음으로</small>904 소개로 돌아가기</span>↩</a></div></div>`};
+const est=`<div class="es"><img class="rv" src="img/card-06.jpg" alt="공정별·욕실마다 따로 정리한 904 견적서 카드" loading="lazy" decoding="async"><div class="rv d1"><span class="chip">꼼꼼한 견적서</span><h2>견적서는<br><span class="u">한 줄 한 줄</span></h2><p class="lead">공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.</p></div></div>`;
 ['est2'].forEach(k=>document.getElementById(k).innerHTML=est);
 /* works grid */
 document.getElementById('grid').innerHTML=P.map((p,i)=>card(p).replace('class="card"',`class="card rv d${i%3}"`)).join('');
@@ -1090,7 +1090,7 @@ document.getElementById('cnt').textContent='현장이 끝날 때마다 계속 �
 /* craft */
 const C=[['철거','gyeongju-04','기존 타일과 바닥을 걷어내고 바탕·배관 상태를 직접 확인해요. 철거는 직접 하거나 손발 맞춘 협력사만 들어옵니다.','덧방이면 철거 없이 3~5일'],['방수','dongil-01','액방 → 도막 1차 → 도막 2차. 한 단계씩 굳힌 뒤 넘어가고, 물 닿는 벽 아래쪽까지 올려 바릅니다.','타일 붙이면 다시는 못 보는 곳'],['기준선','dongil-07','타일 붙이기 전 레이저로 수평·수직선을 먼저 잡아요. 수전 위치와 타일 나누는 자리도 이때 맞춰 둡니다.','줄눈이 끝까지 맞는 이유'],['타일','dongil-13','600각 이상 큰 타일은 에폭시로 단단히 붙이고, 모든 이음새에 평탄클립을 끼워 단차를 없애요.','600×1200은 줄눈이 덜 보이게 가로로'],['젠다이 · 파티션','dongil-18','블록을 쌓아 젠다이와 파티션을 만들고, 모서리는 졸리컷으로 칼같이 마감합니다. 600각 이상이면 졸리컷이 기본이에요.','줄눈 라인은 젠다이 윗면 기준'],['도기 · 마감','chilgok-16','돔천장 · 도기 · 수전 · 악세사리까지 달고, 줄눈과 실리콘으로 마무리해요. 사람이 사는 집이면 보양부터 꼼꼼히.','샤워 선반 빼고 악세사리 기본 포함']];
 const stk=document.getElementById('stk'),stn=document.getElementById('stn'),steps=document.getElementById('steps');
-stk.insertAdjacentHTML('afterbegin',C.map(([t,f],i)=>`<img src="${I(f)}" alt="${esc(t)} 공정 사진" class="${i?'':'on'}" loading="lazy">`).join(''));
+stk.insertAdjacentHTML('afterbegin',C.map(([t,f],i)=>`<img src="${I(f)}" alt="${esc(t)} 공정 사진" class="${i?'':'on'}" loading="lazy" decoding="async">`).join(''));
 steps.innerHTML=C.map(([t,,d,g],i)=>`<div class="sp${i?'':' on'}" data-i="${i}"><small class="sf">step ${String(i+1).padStart(2,'0')} ..</small><h3>${esc(t)}</h3><p>${esc(d)}</p><span class="tg">${esc(g)}</span></div>`).join('');
 const sims=[...stk.querySelectorAll('img')],sps=[...steps.children];
 const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=+e.target.dataset.i;sps.forEach((s,j)=>s.classList.toggle('on',j===i));sims.forEach((s,j)=>s.classList.toggle('on',j===i));stn.textContent=String(i+1).padStart(2,'0')}}),{rootMargin:'-45% 0px -45% 0px'});
@@ -1125,14 +1125,15 @@ const obs=()=>document.querySelectorAll('.view.cur .rv:not(.on),footer .rv:not(.
 /* nav */
 const nav=document.getElementById('nav'),bar=document.getElementById('bar'),menu=document.getElementById('menu'),mb=document.getElementById('mb');
 const onS=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;const hd=document.querySelector('.view.cur .hero,.view.cur .ph,.view.cur .h2o');nav.classList.toggle('solid',!hd||y>hd.offsetHeight-80);bar.style.width=(h>0?y/h*100:0)+'%';words()};
-const wxS=()=>{const y=innerHeight*.6;document.querySelectorAll('.view.cur .wx').forEach(w=>{const r=w.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const it=w.querySelectorAll('.wxr>.wc');let c=0;it.forEach((e,i)=>{if(e.getBoundingClientRect().top<y)c=i});const b=w.querySelector('.chs .on b');if(b.textContent!=c+1)b.textContent=c+1;w.querySelector('.chs .on u').style.width=((c+1)/it.length*100)+'%'})};
+const wxS=()=>{const y=innerHeight*.6,todo=[];document.querySelectorAll('.view.cur .wx').forEach(w=>{const r=w.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const it=w.querySelectorAll('.wxr>.wc');let c=0;for(let i=0;i<it.length;i++){if(it[i].getBoundingClientRect().top<y)c=i;else break}todo.push([w,c,it.length])});
+ todo.forEach(([w,c,n])=>{const b=w.querySelector('.chs .on b');if(b&&b.textContent!=c+1)b.textContent=c+1;const u=w.querySelector('.chs .on u');if(u)u.style.width=((c+1)/n*100)+'%'})};
 const mqS=()=>{document.querySelectorAll('.view.cur .mr').forEach(r=>{const b=r.getBoundingClientRect();if(b.bottom<-200||b.top>innerHeight+200)return;const d=+r.dataset.d,x=(b.top-innerHeight)*.45*d-(d>0?r.scrollWidth*.25:0);r.style.transform=`translate3d(${x}px,0,0)`})};
-let tk=0;addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(()=>{tk=0;onS();railS();wxS();subS()})},{passive:true});
+let tk=0;addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(()=>{tk=0;onS();wxS();subS()})},{passive:true});
 mb.onclick=()=>{const o=menu.classList.toggle('op');mb.setAttribute('aria-expanded',o)};
 
 /* detail page */
 const det=document.getElementById('detail');
-const gal=(h,arr)=>arr.length?`<div class="gs rv"><h3 class="sf">${h}</h3><div class="gr">${arr.map(f=>`<img src="${I(f)}" alt="${h.replace(' ..','')} 사진" loading="lazy">`).join('')}</div></div>`:'';
+const gal=(h,arr)=>arr.length?`<div class="gs rv"><h3 class="sf">${h}</h3><div class="gr">${arr.map(f=>`<img src="${I(f)}" alt="${h.replace(' ..','')} 사진" loading="lazy" decoding="async">`).join('')}</div></div>`:'';
 const drawDet=p=>{const k=P.indexOf(p),pv=P[(k+P.length-1)%P.length],nx=P[(k+1)%P.length];
  det.innerHTML=`<header class="ph" style="height:72svh"><img src="${I(p.cover)}" alt="${esc(p.t)} 대표 사진"><div class="w"><span class="crumb"><a href="#home">홈</a> / <a href="#works">시공사례</a> / ${esc(p.t)}</span><h1><span><i>${esc(p.t)}</i></span></h1><p>${esc(p.s)}</p></div></header><div class="w"><div class="inf rv">${p.info.map(([k,v])=>`<div><small>${esc(k)}</small><b>${esc(v)}</b></div>`).join('')}</div><p class="ovd rv">${esc(p.d)}</p>${gal('before ..',p.b)}${gal('process ..',p.p)}${gal('after ..',p.a)}<div class="ovc rv"><b>이런 욕실, 우리 집에도 가능할까요?</b><a class="btn g" href="#quote">3D로 견적 보기</a></div><div class="pn2"><a class="btn" href="#p-${pv.id}">← ${esc(pv.t)}</a><a class="btn k" href="#p-${nx.id}">${esc(nx.t)} →</a></div></div>`};
 
