@@ -296,6 +296,10 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 
 
 
+<section id="ba" class="bax"><div class="w"><div class="wh"><div><span class="chip rv">before / after</span><h2 class="h2 rv d1" style="margin-top:14px">같은 욕실,<br>다른 공간</h2></div><p class="lead rv d1" style="margin:0">904가 시공한 현장의 시공 전과 후예요. 사진을 누르면 그 현장을 처음부터 끝까지 볼 수 있어요.</p></div></div>
+  <div class="batr" aria-label="시공 전후 사진, 옆으로 흘러가요"><div class="run" id="batr"></div></div>
+  <div class="w" style="margin-top:28px"><a class="btn" href="#works" style="color:#fff">전체 시공사례 보기 →</a></div>
+</section>
 </main>
 
 <!-- ============ ABOUT ============ -->
@@ -979,8 +983,13 @@ document.querySelectorAll('.imp,.an').forEach(el=>ioIn.observe(el));
  g.addEventListener('pointerenter',()=>{stop=true;cards.forEach(c=>c.classList.remove('hot'))});g.addEventListener('pointerleave',()=>{stop=false});
  setInterval(()=>{if(stop||document.hidden||!document.querySelector('.an.in'))return;cards.forEach((c,j)=>c.classList.toggle('hot',j===i));i=(i+1)%cards.length},1800)}
 
+/* before after strip */
+const bai=(p,h)=>`<a class="bai" href="#p-${p.id}"${h?' aria-hidden="true" tabindex="-1"':''}><div class="pair"><figure><img src="${I(p.b[0])}" alt="${esc(p.t)} 시공 전" loading="lazy"><span>before</span></figure><figure><img src="${I(p.cover)}" alt="${esc(p.t)} 시공 후" loading="lazy"><span class="a">after</span></figure></div><b>${esc(p.t)}</b><small>${esc(p.s)}</small></a>`;
+const BAP=P.filter(p=>p.b.length),batr=document.getElementById('batr');
+batr.innerHTML=BAP.map(p=>bai(p,0)).join('')+BAP.map(p=>bai(p,1)).join('');
+const baSp=()=>{batr.style.animationDuration=(BAP.length*(Math.min(innerWidth*.8,560)+18)/42)+'s'};baSp();addEventListener('resize',baSp);
 /* subway line: whole-page progress with a stop for each chapter */
-const SUBL={home:[['top','시작'],['hd-team','대표'],['hd-q','고민'],['anshim','고객 안심 서비스'],['hd-price','01 추가금 0원'],['hd-live','02 하루 3번 현장 공유'],['hd-boss','03 대표가 현장에 직접'],['hd-tile','04 타일 2년 보관'],['foot','상담 · 견적']],
+const SUBL={home:[['top','시작'],['hd-team','대표'],['hd-q','고민'],['anshim','고객 안심 서비스'],['hd-price','01 추가금 0원'],['hd-live','02 하루 3번 현장 공유'],['hd-boss','03 대표가 현장에 직접'],['hd-tile','04 타일 2년 보관'],['ba','시공 전후'],['foot','상담 · 견적']],
  about:[['top','시작'],...CH.map(c=>['ch-'+c.id,c.tag+' · '+c.short]),['foot','상담 · 견적']]};
 const sub=document.getElementById('sub');let SC=null,spos=[],scur=-1,lbT=0;
 const subEl=id=>id==='top'?document.querySelector('.view.cur'):id==='foot'?document.querySelector('footer'):document.getElementById(id);
