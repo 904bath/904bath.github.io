@@ -591,8 +591,7 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 <section style="padding-top:96px;padding-bottom:clamp(60px,8vw,100px)"><div class="w">
   <div class="qtop"><div><span class="crumb" style="color:var(--mute)"><a href="#home">홈</a> / 견적요청</span><h1>3D 견적요청서</h1><p>우리 집 욕실을 3D로 골라 보고, 예상 금액까지 바로 확인하세요. 대충 골라도 괜찮아요.</p></div>
   <div class="qalt"><a class="k" href="http://pf.kakao.com/_xlxeVxmX/chat">카톡으로 사진 보내기</a><a href="tel:050714209904">전화 0507-1420-9904</a></div></div>
-  <div class="qf"><iframe id="qframe" title="904 3D 견적요청서" data-src="quote/index.html?from=home"></iframe></div>
-  <p class="qn">보내 주시면 1시간 안에 연락드려요 → 1차 견적서 → 대표 현장 미팅 → 2차 견적서 금액 그대로 공사. 미리보기에서는 보내기 버튼이 실제로 전송되지 않아요.</p>
+  <p class="qn"><a class="btn k" href="quote/index.html?from=home">3D 견적요청서 열기</a></p>
 </div></section>
 </main>
 <main class="view" data-v="story" id="storyv"></main>
@@ -1158,7 +1157,7 @@ function route(){let h=location.hash.slice(1)||'home',v=h,m=h.match(/^p-(\w+)$/)
  menu.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+act)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  menu.classList.remove('op');mb.setAttribute('aria-expanded','false');
  if(LN)LN.scrollTo(0,{immediate:true,force:true});window.scrollTo(0,0);requestAnimationFrame(()=>{obs();onS();setRail(v);setSub(v)});
- if(v==='quote'){const fr=document.getElementById('qframe');if(!fr.getAttribute('src')){fr.onload=()=>{try{const doc=fr.contentDocument;const fit=()=>{fr.style.height=Math.max(900,doc.documentElement.scrollHeight)+'px'};fit();new ResizeObserver(fit).observe(doc.body);doc.querySelectorAll('a[href^="http"]').forEach(a=>a.target='_blank')}catch(e){}};fr.src=fr.dataset.src}}
+ if(v==='quote'){location.replace('quote/index.html?from=home');return}
  document.title=(v==='story'?ST[wm[1]].t+' · ':p?p.t+' 시공사례 · ':v==='home'?'':({about:'904 소개',works:'시공사례',craft:'공정',price:'금액',faq:'자주 묻는 질문',quote:'견적요청'}[v])+' · ')+'904BATH 욕실 리모델링';}
 addEventListener('hashchange',route);route();
 }
