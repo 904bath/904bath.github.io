@@ -240,6 +240,50 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
     <a href="#hd-tile" data-go="hd-tile"><small>04 · 시공 후</small><s>"같은 타일이 없어서 벽 전체를 다시?"</s><strong><i class="cn" data-n="2">2년</i></strong><b>남은 타일 2년 보관 + 무상 A/S 1년</b><p>보수할 땐 그 타일 그대로, 티 안 나게.</p></a>
   </div>
 </div></section>
+<style>
+/* 3D로 먼저 보기: 같은 각도의 3D와 실제 시공 사진 */
+.d3{background:var(--bg);color:var(--ink);padding:clamp(72px,9vw,130px) 0}
+.d3g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(30px,6vw,90px);align-items:center}
+.d3 h2{font-size:clamp(42px,5.4vw,76px);font-weight:900;letter-spacing:-.055em;line-height:1.06;margin:18px 0 20px}
+.d3 h2 em,.d3 h3 em{font-style:normal;background:linear-gradient(transparent 88%,var(--g) 88%)}
+.d3 .lead{margin:0;max-width:24em;color:var(--mute)}
+.d3t{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.d3t button{font:inherit;font-size:16px;font-weight:700;min-height:48px;padding:0 20px;border-radius:99px;border:1.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+.d3t button[aria-pressed=true]{background:var(--ink);color:#fff}
+.d3 small.cap3{display:block;margin-top:16px;font-size:14px;color:var(--mute)}
+.d3c{position:relative;aspect-ratio:3/4;border-radius:28px;overflow:hidden;background:#ddd;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize;--p:50%}
+.d3c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.d3c .r{clip-path:inset(0 0 0 var(--p))}
+.d3c i{position:absolute;top:0;bottom:0;left:var(--p);width:4px;margin-left:-2px;background:var(--g);box-shadow:0 0 22px 4px rgba(77,255,58,.55);pointer-events:none}
+.d3c i::after{content:"↔";position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:var(--g);color:#121212;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:22px}
+.d3c b{position:absolute;top:16px;font-size:15px;font-weight:800;padding:7px 14px;border-radius:99px;pointer-events:none}
+.d3c b.x{left:16px;background:#fff;color:#121212}.d3c b.y{right:16px;background:var(--g);color:#121212}
+.d3c input{position:absolute;left:0;bottom:0;width:100%;height:44px;opacity:0;margin:0;pointer-events:none}
+.d3c:has(input:focus-visible){outline:3px solid var(--g);outline-offset:4px}
+.d3b{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center;margin-top:clamp(64px,9vw,130px)}
+.d3b video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;background:#ddd}
+.d3b h3{font-size:clamp(34px,4.6vw,62px);font-weight:900;letter-spacing:-.05em;line-height:1.12;margin:0 0 26px}
+.d3b ul{list-style:none;margin:0 0 30px;padding:0}
+.d3b li{padding:18px 0;border-top:1.5px solid rgba(18,18,18,.14);font-size:17px;color:var(--mute);line-height:1.5}
+.d3b li b{display:block;font-size:22px;letter-spacing:-.03em;color:var(--ink);margin-bottom:2px}
+.d3 .btn.g{color:#121212}
+@media(max-width:860px){.d3g,.d3b{grid-template-columns:minmax(0,1fr)}.d3b video{max-width:none}.d3t button{font-size:15px;padding:0 16px}}
+</style>
+<section class="d3" id="hd-3d" aria-label="3D로 먼저 보는 욕실"><div class="w">
+  <div class="d3g">
+    <div><span class="chip rv">3D 욕실 견적</span><h2 class="rv d1">왼쪽은 3D,<br>오른쪽은 <em style="white-space:nowrap">실제 시공</em></h2>
+      <p class="lead rv d1">904가 시공한 욕실을 3D 견적 화면으로 그대로 옮겨 봤어요. 가운데 선을 밀어 보세요.</p>
+      <div class="d3t rv d2" role="group" aria-label="현장 고르기"><button type="button" data-n="1" aria-pressed="true">긴다리 세면대</button><button type="button" data-n="2" aria-pressed="false">욕조 있는 욕실</button><button type="button" data-n="3" aria-pressed="false">샴푸선반 욕실</button></div>
+      <small class="cap3 rv d2" id="d3n">상주 현장 · 300×600 타일</small></div>
+    <div class="d3c rv d1" id="d3c"><img class="l" src="img/real3d-1a.jpg" alt="3D 견적 화면으로 만든 욕실" width="900" height="1200" loading="lazy" decoding="async"><img class="r" src="img/real3d-1b.jpg" alt="904가 실제로 시공한 같은 욕실" width="900" height="1200" loading="lazy" decoding="async"><i></i><b class="x">3D</b><b class="y">실제 시공</b><input type="range" min="0" max="100" value="50" aria-label="3D와 실제 사진 비교 위치"></div>
+  </div>
+  <div class="d3b">
+    <video class="rv" src="img/q3d-new.mp4" poster="img/q3d-new-poster.jpg" muted loop playsinline preload="metadata" width="864" height="1080" aria-label="타일, 거울, 파티션, 욕조를 고를 때마다 바뀌는 3D 욕실"></video>
+    <div><h3 class="rv">우리 집 욕실도<br><em>눌러서 바꿔 보세요</em></h3>
+      <ul class="rv d1"><li><b>욕실을 보면서 금액까지</b>고르는 대로 3D와 예상 금액이 같이 바뀌어요. 로그인도 전화번호도 필요 없어요.</li><li><b>타일 · 거울 · 파티션 · 욕조까지</b>욕실 모양과 변기 · 세면대 위치도 우리 집처럼.</li><li><b>마음에 들면 그때 요청</b>1시간 안에 연락드리고, 대표가 직접 무료로 방문해요.</li></ul>
+      <div class="row rv d2"><a class="btn g" href="/904-request/customer/?from=home3d">3D로 우리 집 욕실 만들기</a></div></div>
+  </div>
+</div></section>
 <div id="hd"></div>
 
 
@@ -537,7 +581,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .pc.l .pr{border-color:rgba(0,0,0,.12)}
 .pr span{font-weight:600}
 .pr strong{font-size:clamp(22px,2.6vw,30px);font-weight:900;letter-spacing:-.04em;white-space:nowrap}
-.pr strong small{font-size:14px;font-weight:600;margin-left:2px}
+.pr span{word-break:keep-all}.pr strong{flex:none}.pr strong small{font-size:14px;font-weight:600;margin-left:2px}
 .pr.pl strong{color:var(--g)}.pc.l .pr.pl strong{color:var(--ink)}
 .ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .ops span{font-size:13px;font-weight:600;border:1.5px solid rgba(255,255,255,.3);border-radius:99px;padding:5px 12px}
@@ -548,7 +592,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 <main class="view" data-v="price">
 <header class="ph"><img src="img/sangju-27.jpg" alt="밝은 톤 타일과 간접조명으로 완성된 상주 현장 욕실"><div class="w"><span class="crumb"><a href="#home">홈</a> / 금액</span><h1><span><i>금액</i></span></h1><p>금액은 미리, 투명하게 공개합니다.</p></div></header>
 <section><div class="w">
-  <div class="pg"><div class="pc rv" id="pbath"><h3>욕실 리모델링</h3><p class="sub">욕실 한 칸 · 타일 + 기본 도기(양변기·세면대·수전) + 악세사리 포함</p></div><div class="pc l rv d1" id="pzone"><h3>베란다 · 현관 · 주방</h3><p class="sub">구역마다 · 타일값 별도, 시공비 기준</p></div></div>
+  <div class="pg"><div class="pc rv" id="pbath"><h3>욕실 리모델링</h3><p class="sub">욕실 한 칸 · 3D 견적 기본형과 같은 금액 · 부가세 별도<br>타일, 기본 도기, 악세사리, 젠다이, 돔천장, 폐기물까지 포함. 욕실 모양에 따라 범위 안에서 달라져요.</p></div><div class="pc l rv d1" id="pzone"><h3>베란다 · 현관 · 주방</h3><p class="sub">구역마다 · 타일값 별도, 시공비 기준</p></div></div>
   <p class="pn rv"><b>정찰제가 아니에요.</b> 고르시는 타일·세면대 같은 제품과 현장 상태에 따라 금액이 달라질 수 있어요. 대신 현장 미팅 후 드리는 <b>2차 견적서 금액 그대로</b> 진행합니다. 내 욕실 조건으로 예상 금액을 바로 보려면 <a href="#quote"><b>3D 견적요청서</b></a>를 써 보세요.</p>
 </div></section>
 <section style="padding-top:0"><div class="w" id="est2"></div></section>
@@ -911,7 +955,7 @@ footer .bg{font-size:clamp(44px,9vw,118px);font-weight:900;letter-spacing:-.065e
     <a href="https://blog.naver.com/904bath" target="_blank" rel="noopener"><i>b</i><span><b>네이버 블로그</b><small>현장마다 올리는 시공기</small></span><em>→</em></a>
   </div>
   <div class="fm"><a href="#home">홈</a><a href="#about">904 소개</a><a href="https://blog.naver.com/904bath" target="_blank" rel="noopener">시공사례</a><a href="#craft">공정</a><a href="#price">금액</a><a href="#faq">자주 묻는 질문</a><a href="#quote">견적요청</a></div>
-  <div class="biz"><span><b>90.4 BATH INTERIOR DESIGN WITH TILO X 楚越</b></span><span>상호 구공사(90.4BATH) · 공동사업자 · 대구</span><span>대구·경북 위주 · 먼 지역은 출장비 별도</span><span><a href="https://blog.naver.com/904bath">네이버 블로그</a> · <a href="https://m.place.naver.com/place/2018592692">네이버 플레이스</a></span></div>
+  <div class="biz"><span><b>90.4 BATH INTERIOR DESIGN WITH TILO X 楚越</b></span><span>상호 구공사(90.4BATH) · 사업자등록번호 198-02-04383 · 공동사업자 · 대구</span><span>대구·경북 위주 · 먼 지역은 출장비 별도</span><span><a href="https://blog.naver.com/904bath">네이버 블로그</a> · <a href="https://m.place.naver.com/place/2018592692">네이버 플레이스</a></span></div>
 </div></footer>
 <div class="fab"><a class="t" href="tel:050714209904" aria-label="전화 상담 0507-1420-9904">전화<br>상담</a><a class="k" href="http://pf.kakao.com/_xlxeVxmX/chat" aria-label="카카오톡 상담">카톡<br>문의</a></div>
 
@@ -984,7 +1028,7 @@ const case_=id=>{const p=P.find(x=>x.id===id);return p?`<a class="proof rv" href
 const pt=(n,k,h,l,li,img,alt)=>`<div class="pt2"><div><span class="no rv">${n}</span><h3 class="rv d1">${h}</h3><p class="lead rv d1">${l}</p><ul class="rv d2">${li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="btns rv d2"><a class="btn g" href="#why-${k}">자세히 보기 →</a></div></div><div class="vis rv d1${/^(card|live|q3d|tile|price|boss|why)/.test(img)?' nc':''}"><img src="${I(img)}" alt="${alt}" loading="lazy" decoding="async"></div></div>`;
 const SX={
  price:{no:'01',h:'금액이<br>처음부터 보여요',l:'공사 끝나고 금액이 늘어나는 게 제일 불안하죠. *904는 시작 전에 다 보여드려요.*',x:['견적 · 현장 방문 무료','요청 후 1시간 안에 연락','계약금 10%'],pf:'wolbae',s:[
-  ['계약 전에 폰으로 먼저 보세요','3D로 욕실을 고르면 철거 · 방수 · 자재까지 포함한 예상 금액과 기간이 바로 나와요.','price-05'],
+  ['계약 전에 폰으로 먼저 보세요','전화번호 없이, 3D로 욕실을 고르는 대로 예상 금액이 바로 나와요.','price-05'],
   ['견적서는 한 줄 한 줄','공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.','price-06'],
   ['현장 보고 정한 2차 견적 = 최종 금액*','대표가 현장에서 변수를 미리 확인하고, 2차 견적서 금액 그대로 공사해요.','price-07']]},
  boss:{no:'03',h:'상담한 대표가<br>직접 시공해요',l:'영업하는 사람 따로, 시공하는 사람 따로? *904는 상담한 대표가 현장까지 맡아요.*',x:['90년대생이 시공하는 요즘공사','30대 공동대표 3명'],pf:'',s:[
@@ -1047,7 +1091,7 @@ const BAP=P.filter(p=>p.b.length),batr=document.getElementById('batr');
 batr.innerHTML=BAP.map(p=>bai(p,0)).join('')+BAP.map(p=>bai(p,1)).join('');
 const baSp=()=>{batr.style.animationDuration=(BAP.length*(Math.min(innerWidth*.8,560)+18)/42)+'s'};baSp();addEventListener('resize',baSp);
 /* subway line: whole-page progress with a stop for each chapter */
-const SUBL={home:[['top','시작'],['hd-team','대표'],['hd-q','고민'],['anshim','고객 안심 서비스'],['hd-price','01 추가금 0원'],['hd-live','02 하루 3번 현장 공유'],['hd-boss','03 대표가 현장에 직접'],['hd-tile','04 타일 2년 보관'],['ba','시공 전후'],['foot','상담 · 견적']],
+const SUBL={home:[['top','시작'],['hd-team','대표'],['hd-q','고민'],['anshim','고객 안심 서비스'],['hd-3d','3D로 먼저 보기'],['hd-price','01 추가금 0원'],['hd-live','02 하루 3번 현장 공유'],['hd-boss','03 대표가 현장에 직접'],['hd-tile','04 타일 2년 보관'],['ba','시공 전후'],['foot','상담 · 견적']],
  about:[['top','시작'],...CH.map(c=>['ch-'+c.id,c.tag+' · '+c.short]),['foot','상담 · 견적']]};
 const sub=document.getElementById('sub');let SC=null,spos=[],scur=-1,lbT=0;
 const subEl=id=>id==='top'?document.querySelector('.view.cur'):id==='foot'?document.querySelector('footer'):document.getElementById(id);
@@ -1066,11 +1110,19 @@ addEventListener('resize',subPos);addEventListener('load',subPos);new ResizeObse
 
 /* videos play only while on screen */
 const ioV=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){const p=v.play();if(p&&p.catch)p.catch(()=>{})}else v.pause()}),{threshold:.15});
+/* 3D ↔ 실제 비교 */
+{const c=document.getElementById('d3c'),inp=c.querySelector('input'),v=document.querySelector('.d3b video'),N=['상주 현장 · 300×600 타일','대구 상인자이 외욕실 · 600각 타일','대구 상인자이 내욕실 · 600각 타일'];let on=0,touched=0;
+ const set=p=>{p=Math.max(0,Math.min(100,p));c.style.setProperty('--p',p+'%');inp.value=p},at=e=>{const b=c.getBoundingClientRect();set((e.clientX-b.left)/b.width*100)};
+ c.addEventListener('pointerdown',e=>{on=touched=1;try{c.setPointerCapture(e.pointerId)}catch(_){}at(e)});c.addEventListener('pointermove',e=>{if(on)at(e)});['pointerup','pointercancel','lostpointercapture'].forEach(t=>c.addEventListener(t,()=>on=0));inp.addEventListener('input',()=>{touched=1;set(+inp.value)});
+ const sway=()=>{if(RM)return;touched=0;const t0=performance.now();const f=t=>{if(touched)return;const u=(t-t0)/2600;if(u>=1)return set(50);set(50+34*Math.sin(u*Math.PI*2)*(1-u*.35));requestAnimationFrame(f)};requestAnimationFrame(f)};
+ new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();setTimeout(sway,350)}}),{threshold:.5}).observe(c);
+ document.querySelectorAll('.d3t button').forEach(b=>b.addEventListener('click',()=>{const n=b.dataset.n;document.querySelectorAll('.d3t button').forEach(x=>x.setAttribute('aria-pressed',x===b));c.querySelector('.l').src=`img/real3d-${n}a.jpg`;c.querySelector('.r').src=`img/real3d-${n}b.jpg`;document.getElementById('d3n').textContent=N[n-1];sway()}));
+ ioV.observe(v)}
 document.querySelectorAll('video').forEach(v=>{v.muted=true;ioV.observe(v)});
 const jump=id=>{const t=document.getElementById(id);if(!t)return;const y=t.getBoundingClientRect().top+scrollY-70;if(LN)LN.scrollTo(y,{duration:1.2});else scrollTo({top:y,behavior:RM?'auto':'smooth'})};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();jump(a.dataset.go)});
 /* chapter rail (right side on PC, bottom pill on phone) */
-const RL={home:[['hd-q','고민','이런 글, 오늘도'],['anshim','안심','고객 안심 서비스'],['hd-price','01','추가금 0원'],['hd-live','02','하루 3번 현장 공유'],['hd-boss','03','대표가 현장에 직접'],['hd-tile','04','타일 2년 보관'],['hd-basic','기본','기본은 당연히']],
+const RL={home:[['hd-q','고민','이런 글, 오늘도'],['anshim','안심','고객 안심 서비스'],['hd-3d','3D','3D로 먼저 보기'],['hd-price','01','추가금 0원'],['hd-live','02','하루 3번 현장 공유'],['hd-boss','03','대표가 현장에 직접'],['hd-tile','04','타일 2년 보관'],['hd-basic','기본','기본은 당연히']],
  about:CH.map(c=>['ch-'+c.id,c.tag,c.short])};
 const rail=document.getElementById('rail'),rlist=document.getElementById('rlist'),rpill=document.getElementById('rpill');
 let RC=null,rcur=-1;
@@ -1112,8 +1164,9 @@ const DU=[['덧방',[['도기 떼고 덧방 → 도기 재설치 · 3~5일',5,'g
 document.getElementById('dur').insertAdjacentHTML('beforeend',DU.map(([n,s])=>`<div class="bar"><b>${esc(n)}</b><div class="tr">${s.map(([t,w,c],i)=>`<div class="sg ${c}" style="flex:${w};transition-delay:${i*.12}s" title="${esc(t)}">${esc(t)}</div>`).join('')}</div></div>`).join(''));
 
 /* price */
-const PB=[['덧방 · 300×600 타일','250~300'],['덧방 · 600각 타일','400~450'],['덧방 · 600×1200 타일','450~530'],['철거 후 시공이면 (철거·폐기물·방수)','+130~190','pl']];
-const OP=['젠다이 +10','하프 파티션 +20~25','풀 파티션 +30~40','욕조 +20','돔천장 +20','케라폭시 +50','졸리컷 +10','사는 집 보양 +15~50'];
+/* 2026-12-23: 3D 견적요청서 기본형 금액과 같게 (샤워 칸 없는 욕실 ~ 욕조 욕실). 3D prices.json을 바꾸면 여기도 같이 */
+const PB=[['덧방 · 300×600 타일','275~325'],['덧방 · 600각 타일','335~385'],['덧방 · 600×1200 타일','360~415'],['철거 후 시공이면','+140~145','pl']];
+const OP=['하프 파티션 +20~25','풀 파티션 +30~40','유리 파티션 +20','케라폭시 +50','휴젠트 환풍기 +50','사는 집 보양 +15~50'];
 const PZ=[['현관','20~40'],['베란다 (칸마다)','20~40'],['주방 벽','30~50'],['세탁실','30~50'],['세탁기 자리 단 올림','+5','pl']];
 const row=([k,v,c])=>`<div class="pr${c?' '+c:''}"><span>${esc(k)}</span><strong>${esc(v)}<small>만원</small></strong></div>`;
 document.getElementById('pbath').insertAdjacentHTML('beforeend',PB.map(row).join('')+`<div class="ops">${OP.map(o=>`<span>${esc(o)}</span>`).join('')}</div>`);
