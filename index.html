@@ -942,7 +942,8 @@ footer .bg{font-size:clamp(44px,9vw,118px);font-weight:900;letter-spacing:-.065e
   </div>
   <div class="fm"><a href="#home">홈</a><a href="#about">904 소개</a><a href="https://blog.naver.com/904bath" target="_blank" rel="noopener">시공사례</a><a href="#craft">공정</a><a href="#price">금액</a><a href="#faq">자주 묻는 질문</a><a href="#quote">견적요청</a></div>
   <div class="biz"><span><b>90.4 BATH INTERIOR DESIGN WITH TILO X 楚越</b></span><span>상호 구공사(90.4BATH) · 사업자등록번호 198-02-04383 · 공동사업자 · 대구</span><span>대구·경북 위주 · 먼 지역은 출장비 별도</span><span><a href="https://blog.naver.com/904bath">네이버 블로그</a> · <a href="https://m.place.naver.com/place/2018592692">네이버 플레이스</a></span></div>
-</div></footer>
+</div>  <p style="max-width:1200px;margin:22px auto 0;padding:0 24px;font-size:13px;line-height:1.6;opacity:.62">방문 통계 · 네이버 애널리틱스로 본 페이지와 들어온 경로만 모아요 (이름·연락처는 모으지 않아요)</p>
+</footer>
 <div class="fab"><a class="t" href="tel:050714209904" aria-label="전화 상담 0507-1420-9904">전화<br>상담</a><a class="k" href="http://pf.kakao.com/_xlxeVxmX/chat" aria-label="카카오톡 상담">카톡<br>문의</a></div>
 
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
@@ -1192,6 +1193,16 @@ function route(){let h=location.hash.slice(1)||'home',v=h,m=h.match(/^p-(\w+)$/)
  document.title=(v==='story'?ST[wm[1]].t+' · ':p?p.t+' 시공사례 · ':v==='home'?'':({about:'904 소개',works:'시공사례',craft:'공정',price:'금액',faq:'자주 묻는 질문',quote:'견적요청'}[v])+' · ')+'904BATH 욕실 리모델링';}
 addEventListener('hashchange',route);route();
 }
+</script>
+<script>
+/* 방문 통계 (네이버 애널리틱스) · 주소에 ?team=1 을 붙여 한 번 열면 그 기기는 기록에서 빠짐, ?team=0 이면 다시 기록 */
+var wcs_add = {wa:"2064d801f635b60"};
+(function(){ var off = false, q = [], ready = false; try { var t = new URLSearchParams(location.search).get("team"); if (t === "1") localStorage.setItem("904-team", "1"); if (t === "0") localStorage.removeItem("904-team"); off = localStorage.getItem("904-team") === "1"; if (t !== null) addEventListener("load", function(){ var d = document.createElement("div"); d.textContent = off ? "이 기기는 이제 방문 기록에서 빠져요" : "이 기기도 방문 기록에 들어가요"; d.style.cssText = "position:fixed;left:50%;top:80px;transform:translateX(-50%);z-index:9999;background:#121212;color:#fff;padding:14px 20px;border-radius:99px;font:700 15px sans-serif;white-space:nowrap"; document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 4000); }); } catch(e){}
+  if (off || !/(^|\.)904bath\.com$/.test(location.hostname)){ window.nv9 = function(){}; return; }
+  var hit = function(){ try { if (window.wcs && window.wcs_do) wcs_do(); } catch(e){} }, last = "";
+  /* 견적 화면은 주소가 하나라서 단계마다 ?step= 을 바꿔 한 번씩만 기록 */
+  window.nv9 = function(step){ if (!step || step === last) return; last = step; if (!ready){ q.push(step); return; } try { history.replaceState(history.state, "", location.pathname + "?step=" + step + location.hash); } catch(e){} hit(); };
+  var s = document.createElement("script"); s.async = true; s.src = "https://wcs.pstatic.net/wcslog.js"; s.onload = function(){ ready = true; hit(); var a = q; q = []; last = ""; a.forEach(function(v){ window.nv9(v); }); }; document.head.appendChild(s); })();
 </script>
 </body>
 </html>
