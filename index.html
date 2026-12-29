@@ -80,9 +80,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 <div id="bar"></div>
 <nav id="nav"><div class="w">
   <a class="logo" href="#home">90.4 BATH<small>INTERIOR DESIGN</small></a>
-  <div class="m" id="menu"><a href="#about">904 소개</a><a href="https://blog.naver.com/904bath" target="_blank" rel="noopener">시공사례</a><a href="#craft">공정</a><a href="#price">금액</a><a href="#faq">자주 묻는 질문</a><a href="#quote">견적요청</a></div>
+  <div class="m" id="menu"><a href="#about">안심프로세스</a><a href="#our">904 이야기</a><a href="#how">3D 견적 안내</a><a href="https://blog.naver.com/904bath" target="_blank" rel="noopener">시공사례</a><a href="#faq">자주 묻는 질문</a></div>
   <button id="mb" aria-label="메뉴 열기" aria-expanded="false">☰</button>
-  <a class="btn g" href="#quote">무료 견적</a>
+  <a class="btn g b3" href="#quote" aria-label="3D 견적 보기"><span class="cb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>3D 견적</a>
 </div></nav>
 
 <style>
@@ -210,20 +210,32 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .ans a em{display:block;font-style:normal;color:var(--g);font-weight:700;font-size:14px;margin-top:12px}
 @media(max-width:860px){.ans .g{grid-template-columns:1fr 1fr}}
 </style>
-<header class="hero hb" aria-label="904BATH">
-  <img class="hbg" src="img/about-hero.jpg" alt="어두운 대형 타일 벽 위로 초록 레이저 기준선이 교차하고 90.4 글자가 새겨진 904 그래픽">
-  <div id="slides" hidden></div>
-  <div class="w">
-    <span class="chip">대구 욕실 리모델링 · 90년대생의 요즘 공사</span>
-    <h1><span><i>904BATH</i></span></h1>
-    <p>말이 통하는 젊은 시공팀. 상담하러 오는 대표가 직접 시공합니다.</p>
-    <div class="row"><a class="btn g" href="#quote">3D로 내 욕실 견적 보기</a><a class="btn" href="#anshim" data-go="anshim">904 고객 안심 서비스 보기 ↓</a></div>
-    <div class="dots" id="dots" style="display:none"></div>
+<header class="hs" aria-label="904BATH">
+  <a class="full" id="full" href="http://pf.kakao.com/_xlxeVxmX/chat"><b>2월 설날까지 시공 일정 마감</b><span>설 이후 일정 상담 중 →</span></a>
+  <div id="sp">
+    <h1>이런 욕실 업체, 처음 보실 겁니다</h1>
+    <div class="spl">
+      <a class="q1" href="#anshim" data-go="anshim"><b>904 안심프로세스</b><ul id="sq"><li><small>2차 견적 확정 후<br>추가금</small><strong class="n">0원</strong></li><li><small>카톡 말고<br>우리 집만의</small><strong>전용<br>페이지</strong></li><li><small>상담부터<br>현장까지</small><strong>대표가<br>직접</strong></li><li><small>공사 끝나도<br>책임지려고<br>남은 타일</small><strong>2년<br>보관</strong></li></ul><span class="qd" aria-hidden="true"><s></s><s></s><s></s><s></s></span><i>자세히 보기 →</i></a>
+      <a class="q2" href="#quote"><span class="qi" id="si"><img src="img/st-23.jpg" alt="" data-n="크림 베이지" data-p="331" class=on><img src="img/st-19.jpg" alt="" data-n="딥그린 쪽타일" data-p="389"><img src="img/st-20.jpg" alt="" data-n="아이보리 · 우드" data-p="414"><img src="img/st-22.jpg" alt="" data-n="흰 대리석" data-p="435"><img src="img/st-18.jpg" alt="" data-n="베이지 투톤" data-p="491"><em><small>크림 베이지</small><strong>약 331만원</strong></em></span><b>1차 견적,<br>지금 드립니다</b><p>3D로 고르면 예상 금액이 바로<u>덧방 기준 예시 · 부가세 별도</u></p><i>지금 받아보기 →</i></a>
+    </div>
+    <div id="in" aria-hidden="true"><b><span class="c1"><i style="--i:0">장</i><i style="--i:1">담</i><i style="--i:2">합</i><i style="--i:3">니</i><i style="--i:4">다</i><i style="--i:5">.</i></span><span class="c2">이런 욕실 업체,<br>처음 보실 겁니다</span></b></div>
   </div>
-  <div class="cap" id="cap" hidden></div>
 </header>
-<section class="tm" id="hd-team" aria-label="904 공동대표"><div class="imp" style="--hd:.35s"><img src="img/team-03.jpg" alt="90.4 작업복을 입은 904 공동대표 세 명이 장비 앞에서 팔짱을 끼고 선 사진"><div class="imp-t w"><span class="ib">904 · 90년대생 공동대표</span><h2><span class="ln"><span>상담하러 오는 대표가,</span></span><span class="ln"><span><em>현장도 직접</em> 맡습니다.</span></span></h2><p class="is"><span class="ln"><span>90년대생 공동대표 3명과 904 시공팀 · 하청 없이</span></span></p></div></div></section>
+<section class="hbr" id="hd-brand" aria-label="904 이름의 뜻"><div class="w">
+  <h2 class="rv">욕실에도 <br><span>브랜드</span>가 <br>필요해서</h2>
+  <div class="onm"><div class="nm rv"><b>90</b><p>년대생이<br>시공하는</p></div><div class="nm rv"><b>4</b><p>요즘 공사<br>(04)</p></div></div>
+  <a class="tml" href="#our">904 이야기 보기 →</a></div>
+</section>
+<section class="tm2" id="hd-team" aria-label="904 대표 세 명">
+  <div class="tmr"><img src="img/team-01.jpg" alt="완성된 욕실 안에서 90.4 작업복을 입고 함께 찍은 904 공동대표 세 명" width="1050" height="1400"></div>
+  <div class="tmt"><h2 class="rv">이름 걸고<br><span>얼굴 걸고</span></h2><p>타일 시공자 출신 대표 셋이 직접 갑니다.<br><b>하자 나면 이 얼굴 찾으세요.</b></p></div>
+  <div class="tm3"><div><small>현장경력</small><b>7년</b><strong>한성욱 대표</strong><span>전기 거쳐 타일</span></div><div><small>현장경력</small><b>8년</b><strong>김희태 대표</strong><span>타일 · 호주</span></div><div><small>현장경력</small><b>8년</b><strong>오동식 대표</strong><span>타일 · 호주</span></div></div>
+</section>
 
+<section id="ba" class="bax"><div class="w"><div class="wh"><div><span class="chip rv">before / after</span><h2 class="h2 rv d1" style="margin-top:14px">같은 욕실,<br>다른 공간</h2></div><p class="lead rv d1" style="margin:0">904가 시공한 현장의 시공 전과 후예요. 사진을 누르면 그 현장을 처음부터 끝까지 볼 수 있어요.</p></div></div>
+  <div class="batr" aria-label="시공 전후 사진, 옆으로 흘러가요"><div class="run" id="batr"></div></div>
+  <div class="w" style="margin-top:28px"><a class="btn" href="https://blog.naver.com/904bath" target="_blank" rel="noopener" style="color:#fff">시공사례 더보기 · 네이버 블로그 →</a></div>
+</section>
 <section class="h2o" id="hd-q" aria-label="인테리어 카페에 올라온 실제 고민 글">
   <div class="w">
     <div>
@@ -238,14 +250,14 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 </section>
 <section class="ans an" id="anshim"><div class="w">
   <div class="an-h">
-    <span class="stamp" aria-hidden="true"><b>904</b>고객 안심<br>서비스</span>
-    <div><h2><span class="ln"><span>그래서 904는,</span></span><span class="ln"><span>불안한 순간마다</span></span><span class="ln"><span><em>안심 장치</em>를 걸었어요.</span></span></h2>
-    <p class="ap">시공 전부터 시공 후까지, 고객이 제일 불안한 네 곳.</p></div>
+    <span class="stamp" aria-hidden="true"><b>904</b>안심<br>프로세스</span>
+    <div><h2><span class="ln"><span>숨길 게 없으니까</span></span><span class="ln"><span>처음부터 끝까지</span></span><span class="ln"><span><em>다 보여드려요.</em></span></span></h2>
+    <p class="ap">금액도, 과정도, 오는 사람도, 공사 끝난 뒤까지.</p></div>
   </div>
   <div class="g">
-    <a href="#hd-price" data-go="hd-price"><small>01 · 시공 전</small><s>"견적보다 300만 원 더 나왔어요"</s><strong><i class="cn" data-n="-3000000">0원</i></strong><b>2차 견적 확정 후 추가금 0원</b><p>예상 견적부터 먼저 보여드려요.</p></a>
-    <a href="#hd-live" data-go="hd-live"><small>02 · 시공 중</small><s>"업체랑 연락이 안 돼요"</s><strong><i class="cn" data-n="3">하루 3번</i></strong><b>아침 · 점심 · 저녁 현장 공유</b><p>진행 상황과 현장 사진을 폰으로.</p></a>
-    <a href="#hd-boss" data-go="hd-boss"><small>03 · 시공 중</small><s>"시공 당일에야 하청인 걸 알았어요"</s><strong><i class="cn" data-n="3">대표 3명</i></strong><b>대표가 현장에 직접 + 904 시공팀</b><p>하청 없이, 상담한 대표가 현장을 맡아요.</p></a>
+    <a href="#hd-price" data-go="hd-price"><small>01 · 시공 전</small><s>"견적보다 300만 원 더 나왔어요"</s><strong><i class="cn" data-n="-3000000">0원</i></strong><b>2차 견적 확정 후 추가금 0원</b><p>1차로 3D에서 디자인과 예상 금액을 다 보여드려요.</p></a>
+    <a href="#hd-live" data-go="hd-live"><small>02 · 시공 중</small><s>"업체랑 연락이 안 돼요"</s><strong class="sm"><i>전용 페이지</i></strong><b>우리 집 공사만 따로 관리해요</b><p>진행률 · 일정 · 아침 점심 저녁 사진까지 한곳에.</p></a>
+    <a href="#hd-boss" data-go="hd-boss"><small>03 · 시공 중</small><s>"시공 당일에야 하청인 걸 알았어요"</s><strong><i class="cn" data-n="3">대표 3명</i></strong><b>대표가 현장에 직접 + 904 시공팀</b><p>하청 없이, 904 직원과 협력팀만 가요.</p></a>
     <a href="#hd-tile" data-go="hd-tile"><small>04 · 시공 후</small><s>"같은 타일이 없어서 벽 전체를 다시?"</s><strong><i class="cn" data-n="2">2년</i></strong><b>남은 타일 2년 보관 + 무상 A/S 1년</b><p>보수할 땐 그 타일 그대로, 티 안 나게.</p></a>
   </div>
 </div></section>
@@ -261,16 +273,19 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .d3 .btn.g{color:#121212}
 @media(max-width:860px){.d3g{grid-template-columns:minmax(0,1fr)}}
 </style>
+
+<div id="hd"></div>
+
 <section class="d3" id="hd-3d" aria-label="3D로 먼저 보는 욕실"><div class="w">
   <div class="d3g">
     <div><span class="chip rv">3D 욕실 견적</span><h2 class="rv d1">3D로 먼저 보고,<br><em style="white-space:nowrap">그다음에 시공</em></h2>
       <p class="lead rv d1">돌려 보고, 눌러서 바꾸고, 예상 금액까지 바로 볼 수 있어요. 전화번호는 필요 없어요.</p>
-      <div class="row rv d2" style="margin-top:30px"><a class="btn g" href="/904-request/customer/?from=home3d">우리 집 욕실 만들어 보기</a></div>
+      <div class="row rv d2" style="margin-top:30px"><a class="btn g" href="/904-request/customer/?from=home3d">우리 집 욕실 만들어 보기</a><a class="btn" href="#how">어떻게 하는지 보기</a></div>
       <small class="cap3 rv d2">영상 속 욕실은 904가 시공한 상주 현장이에요.</small></div>
     <video class="d3v rv d1" src="img/q3d-turn.mp4" poster="img/q3d-turn.jpg" muted loop playsinline preload="metadata" width="864" height="1152" aria-label="3D로 만든 욕실이 천천히 돌다가 같은 자리의 실제 시공 사진으로 바뀌는 영상"></video>
   </div>
 </div></section>
-<div id="hd"></div>
+<section class="edf" id="full2"><div class="w"><small>2월 설날까지 시공 일정 마감</small><h2>설 이후 일정,<br>지금 상담 중입니다</h2><div class="row"><a class="btn k" href="http://pf.kakao.com/_xlxeVxmX/chat">카톡으로 날짜 물어보기</a></div></div></section>
 
 
 <style>
@@ -338,10 +353,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 
 
 
-<section id="ba" class="bax"><div class="w"><div class="wh"><div><span class="chip rv">before / after</span><h2 class="h2 rv d1" style="margin-top:14px">같은 욕실,<br>다른 공간</h2></div><p class="lead rv d1" style="margin:0">904가 시공한 현장의 시공 전과 후예요. 사진을 누르면 그 현장을 처음부터 끝까지 볼 수 있어요.</p></div></div>
-  <div class="batr" aria-label="시공 전후 사진, 옆으로 흘러가요"><div class="run" id="batr"></div></div>
-  <div class="w" style="margin-top:28px"><a class="btn" href="https://blog.naver.com/904bath" target="_blank" rel="noopener" style="color:#fff">시공사례 더보기 · 네이버 블로그 →</a></div>
-</section>
+
 </main>
 
 <!-- ============ ABOUT ============ -->
@@ -361,7 +373,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 @media(max-width:860px){.ab{grid-template-columns:1fr}}
 </style>
 <main class="view" data-v="about">
-<header class="ph"><img src="img/about-hero.jpg" alt="어두운 대형 타일 벽 위로 초록 레이저 기준선이 교차하고 90.4 글자가 새겨진 904 그래픽"><div class="w"><span class="crumb"><a href="#home">홈</a> / 904 소개</span><h1><span><i>904BATH</i></span></h1><p>90년대생이 시공하는 요즘 공사</p></div></header>
+<header class="ph"><img src="img/about-hero.jpg" alt="어두운 대형 타일 벽 위로 초록 레이저 기준선이 교차하고 90.4 글자가 새겨진 904 그래픽"><div class="w"><span class="crumb"><a href="#home">홈</a> / 안심프로세스</span><h1><span><i>904 안심프로세스</i></span></h1><p>숨길 게 없어서, 처음부터 끝까지 다 보여드려요.</p></div></header>
 <style>
 .wy-hook{background:#141414;color:#fff;text-align:center}
 .wy-hook .q{font-size:clamp(36px,6.4vw,80px);font-weight:900;letter-spacing:-.055em;line-height:1.12}
@@ -480,20 +492,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
   <p class="so rv">그래서 904는 <span class="u">처음부터 다르게</span> 합니다.</p>
 </div></section>
 <div id="jrny"></div>
-<section class="wy-pf"><div class="w">
-  <span class="chip rv" style="background:#111;color:var(--g)">그리고</span>
-  <h3 class="rv d1">인테리어 업체들도<br>타일은 904에 맡겨요</h3>
-  <p class="rv d1" style="font-size:18px;margin:0 auto 28px;max-width:30em">업체 현장에서 손이 검증된 시공팀이, 이제 고객님 집에 직접 갑니다.</p>
-  <div class="row rv d2" style="justify-content:center"><a class="btn k" href="https://blog.naver.com/904bath" target="_blank" rel="noopener">시공사례 더보기 · 블로그</a><a class="btn" href="#quote">3D로 견적 받기</a></div>
-</div></section>
-<section class="dark"><div class="w ab" style="align-items:center">
-  <div class="rv"><span class="chip">team 904</span><h2 class="h2" style="margin:14px 0 20px">상담하는 대표가<br>시공하는 대표</h2>
-    <p style="color:rgba(255,255,255,.7)">30대 공동대표 동식 · 희태 · 성욱. 상담 때 들은 이야기를 셋이 직접 시공합니다.</p>
-    <ul class="tl"><li>동식 · 희태 · 성욱<span>공동대표 3명</span></li><li>셋 다 현장 시공<span>상담 온 대표가 타일까지 직접</span></li><li>정해진 협력사<span>외주 공정도 손발 맞춘 팀만</span></li></ul>
-    <div class="pt"><b>타일은 실물 보고 고르세요.</b> 대구 중구 폴세라믹, 함께 가도 되고 가격 혜택도 있어요.</div>
-  </div>
-  <div class="pic rv d1" style="border-radius:24px;overflow:hidden;aspect-ratio:4/5"><img src="img/team-01.jpg" alt="904 공동대표 세 명이 완성된 욕실 안에서 함께 찍은 사진" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-</div></section>
+<section class="abx"><div class="w"><h2 class="rv">타일은 실물 보고<br><span>고르세요</span></h2><p class="rv">대구 중구 폴세라믹에서 직접 보고 고를 수 있어요. 함께 가도 되고, 904 고객은 가격 혜택도 있어요.</p><div class="row rv"><a class="btn k" href="#quote">3D로 1차 견적 받기</a><a class="btn" href="#craft">공정 사진으로 보기 →</a></div></div></section>
 </main>
 
 <!-- ============ WORKS ============ -->
@@ -503,8 +502,28 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.grid .card:nth-child(3n+2){margin-top:0}.grid .card:nth-child(2n){margin-top:50px}}
 @media(max-width:520px){.grid{grid-template-columns:1fr}.grid .card:nth-child(2n){margin-top:0}}
 </style>
+<main class="view" data-v="our">
+<section class="ost ofst"><div class="w"><h1><small>904 이야기</small>셋 다 <br><span>타일공</span>이었습니다</h1><p>오동식과 김희태는 어릴 때부터 친구입니다. 시기는 달랐지만 둘 다 호주에서 타일을 붙였고, 돌아와 각자 팀을 꾸렸습니다. 한성욱은 전기 일을 접고 "제일 힘든 일부터 해보자"며 타일을 잡았습니다. 셋은 같은 현장에서 만났습니다.</p></div>
+  <div class="ogl"><figure><img src="img/au-kim-hex.jpg" alt="모자이크 타일을 놓는 김희태 대표" loading="lazy"></figure><figure><img src="img/au-pool-curve.jpg" alt="곡선 수영장 테두리 타일" loading="lazy"></figure><figure><img src="img/au-stone-steps.jpg" alt="자연석 계단" loading="lazy"></figure></div><p class="ocap">김희태 대표의 호주 시절</p></section>
+<section class="ost gy"><div class="w"><h2><small>문제</small>"그건 저희 일이<br>아닌데요"</h2><p>현장에서 제일 많이 들은 말입니다. 철거, 설비, 방수, 타일, 도기. 작은 욕실 하나에 팀이 다섯, 여섯씩 들어옵니다.</p><p>물이 새면 서로를 가리킵니다. 그 사이에서 전화를 돌리는 건 늘 고객이었습니다.</p><p class="obig">솜씨가 아니라<br><span>구조가 문제였습니다.</span></p></div></section>
+<section class="ost"><div class="w"><h2><small>결심</small>그래서<br><span>욕실 하나만</span></h2><p>집 전체를 맡으면 우리도 결국 남에게 넘기게 됩니다. 그래서 넓히는 대신 좁혔습니다. 욕실 하나를, 철거부터 마지막 도기까지 904가 책임집니다.</p></div><img src="img/sangju-07.jpg" alt="욕실 벽에 방수 작업을 하는 904 팀원" loading="lazy"></section>
+<section class="ost"><div class="w"><h2><small>겪은 일</small>다 붙인 타일을<br>다시 뜯은 날</h2><p>타일이 끝난 뒤에 콘센트 달린 장으로 바뀐 현장이 있었습니다. 전기선이 없어 붙인 타일을 뜯고 선을 새로 내렸습니다. 미리 여쭤보지 못한 우리 몫이라, 우리 손으로 다시 했습니다.</p><p>욕조 자리에 배수구가 막혀 있던 날은 새벽까지 바닥을 다시 했습니다.</p>
+  <ul class="oru"><li><b>나중에 못 바꾸는 건 먼저 정한다</b><span>장, 콘센트, 조명 자리는 첫날 전에</span></li><li><b>빠듯한 일정은 받지 않는다</b><span>서두르면 마감에서 티가 납니다</span></li><li><b>모르는 팀은 부르지 않는다</b><span>904 직원과 손발 맞춘 협력팀만</span></li></ul></div></section>
+<section class="ost"><img src="img/dongil-13.jpg" alt="욕실 바닥에서 타일 기준을 맞추는 904 대표" loading="lazy"><div class="w" style="margin-top:34px"><h2><small>호칭</small>대표인데<br>서로 <span>팀장</span>입니다</h2><p>오팀장, 김팀장, 한팀장. 셋 다 대표지만 현장에선 이렇게 부릅니다. 대표가 되는 순간 현장에서 멀어지는 걸 많이 봤기 때문입니다. 우리는 오래도록 땀 흘리는 쪽에 있고 싶습니다.</p></div></section>
+<section class="opf"><div class="w"><h2><small>증명</small>인테리어 업체들도<br><span>타일은 904에</span> 맡깁니다</h2><p>업체 현장에서 손을 인정받은 팀이, 이제 고객님 집으로 직접 갑니다.</p></div></section>
+<section class="oen"><div class="w"><small>우리가 만들고 싶은 것</small><p>"다 사기꾼이야"<br>"부르는 게 값이야"</p><p>이런 말이 안 통하는 곳.</p><b>욕실 하면<br>떠오르는 <span>이름.</span></b><p class="onp">욕실 공사는 몇 년에 한 번입니다. 그래서 다시 볼 일 없는 손님처럼 대하기 쉽습니다. 이름을 걸면 그럴 수 없습니다. 그게 904입니다.</p><div class="row"><a class="btn k" href="#home" onclick="location.hash='home';setTimeout(()=>document.querySelector('.q1').click(),500);return false">그래서 만든 안심프로세스 보기</a><a class="btn" href="https://blog.naver.com/904bath" target="_blank" rel="noopener">더 긴 이야기는 블로그에서 →</a></div></div></section>
+</main>
+<main class="view" data-v="how">
+<section class="ost ofst hwh"><div class="w"><h1><small>3D 견적 안내</small>여섯 번만 <br><span>고르면 됩니다</span></h1><p>전화번호 없이 볼 수 있어요. 고르는 대로 내 욕실이 3D로 바뀌고, 예상 금액이 바로 나와요.</p><div class="row"><a class="btn k" href="#quote">바로 해보기 →</a></div></div></section>
+<section class="hw"><div class="w"><ol><li class="rv"><div class="hwt"><b>1</b><h2><small>공간</small>어디를 할지 골라요</h2><p>거실 화장실, 안방 화장실, 둘 다. 주방·현관·베란다 타일도 같이 고를 수 있어요.</p></div><img src="img/how-1.jpg" alt="3D 견적 공간 단계 화면" width="560" height="1091" loading="lazy"></li><li class="rv"><div class="hwt"><b>2</b><h2><small>공사</small>지금 욕실 상태를 골라요</h2><p>멀쩡하면 덧방, 물이 새거나 타일이 들뜨면 철거 후 시공. 모르겠으면 "잘 모르겠어요"를 누르면 돼요.</p></div><img src="img/how-2.jpg" alt="3D 견적 공사 단계 화면" width="560" height="1091" loading="lazy"></li><li class="rv"><div class="hwt"><b>3</b><h2><small>욕실 모양</small>우리 집과 비슷한 모양을 골라요</h2><p>욕조가 있는지, 샤워 자리가 어디인지만 보면 돼요.</p></div><img src="img/how-3.jpg" alt="3D 견적 욕실 모양 단계 화면" width="560" height="1091" loading="lazy"></li><li class="rv"><div class="hwt"><b>4</b><h2><small>스타일</small>마음에 드는 욕실을 골라요</h2><p>300·400·500만원대로 나뉘어 있어요. 그림마다 예상 금액이 바로 보여요.</p></div><img src="img/how-4.jpg" alt="3D 견적 스타일 단계 화면" width="560" height="1091" loading="lazy"></li><li class="rv"><div class="hwt"><b>5</b><h2><small>꾸미기</small>타일과 제품을 바꿔봐요</h2><p>누르는 대로 3D 욕실과 금액이 바로 바뀌어요. 안 바꾸고 넘어가도 괜찮아요.</p></div><img src="img/how-5.jpg" alt="3D 견적 꾸미기 단계 화면" width="560" height="1091" loading="lazy"></li><li class="rv"><div class="hwt"><b>6</b><h2><small>견적</small>우리 집 견적서가 나와요</h2><p>시공비와 자재비가 나뉘어 보여요. 가족에게 보내거나 이미지로 저장할 수 있어요.</p></div><img src="img/how-6.jpg" alt="3D 견적 견적 단계 화면" width="560" height="1091" loading="lazy"></li></ol></div></section>
+<section class="ost gy"><div class="w"><h2><small>그다음은</small>1차에서 <span>2차 견적</span>으로</h2>
+<ul class="oru"><li><b>1차 견적</b><span>3D에서 바로 보는 예상 금액이에요. 고르는 제품과 현장에 따라 달라질 수 있어요.</span></li><li><b>현장 방문</b><span>대표가 직접 가요. 상담과 방문은 무료예요.</span></li><li><b>2차 견적</b><span>현장을 보고 확정하는 금액이에요. 확정 후엔 추가금이 없어요. (특별한 경우 제외)</span></li></ul></div></section>
+<section class="ost hwq"><div class="w"><h2><small>자주 헷갈리는 것</small>이건 알아두세요</h2>
+<ul class="oru"><li><b>덧방이 뭔가요?</b><span>기존 타일 위에 새 타일을 붙이는 방식이에요. 보통 3~5일 걸려요.</span></li><li><b>철거 후 시공은요?</b><span>기존 타일을 걷어내고 방수부터 다시 해요. 보통 5~8일 걸려요.</span></li><li><b>금액에 뭐가 들어 있나요?</b><span>시공비, 타일, 도기, 수납장·거울, 악세사리, 폐기물까지 들어 있어요. 부가세는 별도예요.</span></li><li><b>잘못 골라도 되나요?</b><span>괜찮아요. 상담하고 현장을 보면서 다시 정해요.</span></li></ul>
+<div class="row" style="margin-top:28px"><a class="btn k" href="#quote">3D로 1차 견적 받기</a><a class="btn" href="http://pf.kakao.com/_xlxeVxmX/chat">어려우면 카톡으로</a></div></div></section>
+</main>
 <main class="view" data-v="works">
-<header class="ph"><img src="img/wolbae-16.jpg" alt="진한 그레이 타일로 완성된 월배아이파크 욕실"><div class="w"><span class="crumb"><a href="#home">홈</a> / 시공사례</span><h1><span><i>시공사례</i></span></h1><p>단지 이름 그대로, 직접 시공한 현장만 올립니다.</p></div></header>
+<header class="ph"><img src="img/sangju-27.jpg" alt="진한 그레이 타일로 완성된 월배아이파크 욕실"><div class="w"><span class="crumb"><a href="#home">홈</a> / 시공사례</span><h1><span><i>시공사례</i></span></h1><p>단지 이름 그대로, 직접 시공한 현장만 올립니다.</p></div></header>
 <section><div class="w">
   <div class="wh"><p class="sf ey rv" style="margin:0">all works ..</p><p class="rv" style="margin:0;color:var(--mute)" id="cnt"></p></div>
   <div class="grid" id="grid"></div>
@@ -543,7 +562,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 @media(max-width:520px){.fl{grid-template-columns:1fr}.bar{grid-template-columns:1fr;gap:6px}}
 </style>
 <main class="view" data-v="craft">
-<header class="ph"><img src="img/dongil-01.jpg" alt="도막 방수를 마친 파란 욕실 바닥과 벽"><div class="w"><span class="crumb"><a href="#home">홈</a> / 공정</span><h1><span><i>공정</i></span></h1><p>철거부터 마감까지, 여섯 단계를 직접 합니다.</p></div></header>
+<header class="ph"><img src="img/dongil-13.jpg" alt="도막 방수를 마친 파란 욕실 바닥과 벽"><div class="w"><span class="crumb"><a href="#home">홈</a> / 공정</span><h1><span><i>공정</i></span></h1><p>철거부터 마감까지, 여섯 단계를 직접 합니다.</p></div></header>
 <section><div class="w">
   <p class="sf ey rv">process ..</p>
   <div class="cr"><div class="stk" id="stk"><span class="n" id="stn">01</span></div><div class="steps" id="steps"></div></div>
@@ -597,7 +616,7 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 @media(max-width:860px){.fq{grid-template-columns:1fr}}
 </style>
 <main class="view" data-v="faq">
-<header class="ph"><img src="img/marble-13.jpg" alt="대리석 패턴 600각 타일로 완성된 욕실"><div class="w"><span class="crumb"><a href="#home">홈</a> / 자주 묻는 질문</span><h1><span><i>자주 묻는 질문</i></span></h1><p>상담 전에 많이 물어보시는 것들이에요.</p></div></header>
+<header class="ph"><img src="img/chilgok-01.jpg" alt="대리석 패턴 600각 타일로 완성된 욕실"><div class="w"><span class="crumb"><a href="#home">홈</a> / 자주 묻는 질문</span><h1><span><i>자주 묻는 질문</i></span></h1><p>상담 전에 많이 물어보시는 것들이에요.</p></div></header>
 <section><div class="w fq">
   <div><p class="sf ey rv">faq ..</p><p class="lead rv d1">여기 없는 건 카톡으로 편하게 물어보세요. 1시간 안에 답해 드려요.</p></div>
   <div id="faqL" class="rv d1"></div>
@@ -778,7 +797,7 @@ details p{margin:0 0 24px;color:var(--mute);font-size:17px}
 .ln>span{display:block;transform:translateY(105%);transition:transform .7s cubic-bezier(.2,.75,.15,1)}
 .in .ln>span{transform:none}
 .in .ln:nth-child(2)>span{transition-delay:.12s}.in .ln:nth-child(3)>span{transition-delay:.24s}
-/* 고객 안심 서비스 */
+/* 안심프로세스 */
 .an{background:#121212;color:#fff;position:relative;overflow:hidden;padding:clamp(70px,10vw,140px) 0}
 .an::before{content:"";position:absolute;inset:-30% -10% auto auto;width:70vw;height:70vw;background:radial-gradient(circle,rgba(61,255,141,.18),transparent 60%);pointer-events:none}
 .an-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-bottom:clamp(36px,5vw,64px)}
@@ -940,12 +959,473 @@ footer .bg{font-size:clamp(44px,9vw,118px);font-weight:900;letter-spacing:-.065e
     <a href="https://m.place.naver.com/place/2018592692" target="_blank" rel="noopener"><i>N</i><span><b>네이버 플레이스</b><small>리뷰 보기 · 방문 상담 예약</small></span><em>→</em></a>
     <a href="https://blog.naver.com/904bath" target="_blank" rel="noopener"><i>b</i><span><b>네이버 블로그</b><small>현장마다 올리는 시공기</small></span><em>→</em></a>
   </div>
-  <div class="fm"><a href="#home">홈</a><a href="#about">904 소개</a><a href="https://blog.naver.com/904bath" target="_blank" rel="noopener">시공사례</a><a href="#craft">공정</a><a href="#price">금액</a><a href="#faq">자주 묻는 질문</a><a href="#quote">견적요청</a></div>
+  <div class="fm"><a href="#home">홈</a><a href="#about">안심프로세스</a><a href="#our">904 이야기</a><a href="#how">3D 견적 안내</a><a href="https://blog.naver.com/904bath" target="_blank" rel="noopener">시공사례</a><a href="#faq">자주 묻는 질문</a><a href="#quote">3D 견적</a></div>
   <div class="biz"><span><b>90.4 BATH INTERIOR DESIGN WITH TILO X 楚越</b></span><span>상호 구공사(90.4BATH) · 사업자등록번호 198-02-04383 · 공동사업자 · 대구</span><span>대구·경북 위주 · 먼 지역은 출장비 별도</span><span><a href="https://blog.naver.com/904bath">네이버 블로그</a> · <a href="https://m.place.naver.com/place/2018592692">네이버 플레이스</a></span></div>
 </div>  <p style="max-width:1200px;margin:22px auto 0;padding:0 24px;font-size:13px;line-height:1.6;opacity:.62">방문 통계 · 네이버 애널리틱스로 본 페이지와 들어온 경로만 모아요 (이름·연락처는 모으지 않아요)</p>
 </footer>
 <div class="fab"><a class="t" href="tel:050714209904" aria-label="전화 상담 0507-1420-9904">전화<br>상담</a><a class="k" href="http://pf.kakao.com/_xlxeVxmX/chat" aria-label="카카오톡 상담">카톡<br>문의</a></div>
 
+<style>
+/* 밝은 톤: 흰 바탕 + 연한 회색 구간 + 검은 글자 */
+:root{--bg:#fff;--bg2:#eceeea;--ink:#151515;--mute:#4c4c48;--dk:#eceeea;--dk2:#fff}
+nav,nav.solid{background:#fff;color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.08)}
+nav .btn.g,.d3 .btn.g{background:var(--ink);border-color:var(--ink);color:#fff}
+/* 첫 화면 */
+.hs{padding-top:70px;background:#fff}
+.av{position:relative;display:block;height:min(43svh,390px);overflow:hidden;background:var(--g);container-type:size;color:#151515;text-decoration:none}
+.av .sc{position:absolute;inset:0;visibility:hidden;display:flex;flex-direction:column;justify-content:center;padding:0 7cqw;background:#fff;z-index:0}
+.av .sc.on{visibility:visible;z-index:2;animation:avin .5s cubic-bezier(.7,0,.2,1)}
+.av .sc.out{visibility:visible;z-index:1}
+.av i,.av em{font-style:normal}.av b{display:block;font-weight:900;letter-spacing:-.055em}
+.av em{align-self:flex-start;background:#151515;color:#fff;font-size:max(14px,3cqmin);font-weight:700;padding:.4em .95em;border-radius:99px}
+.av .t{font-size:11.6cqmin;line-height:1.14}
+@keyframes avin{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+@keyframes slam{0%{transform:scale(2.6);opacity:0}60%{transform:scale(.95);opacity:1}100%{transform:none}}
+@keyframes rise{from{transform:translateY(60%);opacity:0}to{transform:none;opacity:1}}
+.av .s0{background:var(--g);align-items:center;text-align:center}
+.s0 .n9{font-size:44cqmin;line-height:.86}.s0 .nm{font-size:17cqmin;line-height:1.15}.s0 i{font-size:max(15px,4.4cqmin);font-weight:700;margin-top:3cqmin}
+.on .n9{animation:slam .5s .1s both}.s0.on .nm{animation:slam .5s .45s both}.s0.on i{animation:rise .5s .95s both}
+.s1 .q{font-size:6.4cqmin;font-weight:700;color:#5f5f5a;margin:4cqmin 0 0}
+.s1 .cnum{font-size:15.6cqmin;line-height:1.3;color:#e0372b;font-variant-numeric:tabular-nums;white-space:nowrap;align-self:flex-start;transform-origin:0 50%}
+.s1 .cnum.zero{color:#151515;font-size:27cqmin;line-height:1;background:linear-gradient(transparent 72%,var(--g) 72%);animation:slam .45s both}
+.s1 .t{font-size:8.6cqmin;margin-top:3cqmin}.s1 small{font-size:max(13px,3cqmin);color:#5f5f5a;margin-top:2cqmin}
+.s1.on .q{animation:rise .4s .3s both}.s1.on .t,.s1.on small{animation:rise .5s 1.9s both}
+.av .s2{background:var(--bg2)}
+.ph3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4cqw;margin:4cqmin 0}
+.ph3>span{position:relative;height:38cqh;border-radius:14px;overflow:hidden}.ph3 img{width:100%;height:100%;object-fit:cover}
+.ph3 u{position:absolute;left:8px;bottom:8px;background:var(--g);text-decoration:none;font-weight:700;font-size:max(14px,3.4cqmin);padding:2px 10px;border-radius:99px}
+.s2.on .ph3>span{animation:slam .45s .35s both}.s2.on .ph3>span:nth-child(2){animation-delay:.75s}.s2.on .ph3>span:nth-child(3){animation-delay:1.15s}.s2.on .t{animation:rise .5s 1.5s both}
+.s2 .t{font-size:9.6cqmin}
+.av .s3{justify-content:flex-end;padding-bottom:6cqmin}
+.s3 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform-origin:50% 35%}.s3.on img{animation:avz 3.6s linear both}
+@keyframes avz{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+.s3 em{position:absolute;left:7cqw;top:6cqmin}
+.s3 .t{position:relative;font-size:11cqmin;line-height:1.34}.s3 .t span{background:var(--g);padding:.02em .22em .06em;display:inline-block}
+.s3.on .t span{animation:rise .45s .5s both}.s3.on .t span:last-child{animation-delay:.75s}
+.av .s4{flex-direction:row;padding:0;justify-content:stretch}
+.s4 em{position:absolute;left:7cqw;top:6cqmin;z-index:1}
+.hf{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:6cqmin;background:#fff}.hf.g{background:var(--g)}
+.hf b{font-size:28cqmin;line-height:1}.hf i{font-size:6cqmin;font-weight:700;margin-top:2cqmin;white-space:nowrap}
+.s4.on .hf b{animation:slam .45s .4s both}.s4.on .hf.g b{animation-delay:.9s}.s4.on .hf i{animation:rise .4s .7s both}.s4.on .hf.g i{animation-delay:1.2s}
+.s5 .t{font-size:11cqmin;align-self:flex-start;background:linear-gradient(transparent 76%,var(--g) 76%)}
+.ls{display:grid;gap:3cqmin;margin-top:6cqmin;font-size:6.2cqmin;font-weight:700;letter-spacing:-.03em}.ls>span{display:flex;gap:.6em;align-items:center}
+.ls em{padding:0;width:1.7em;height:1.7em;display:grid;place-items:center;flex:none;font-size:.8em;align-self:center}
+.s5.on .ls>span{animation:rise .4s .3s both}.s5.on .ls>span:nth-child(2){animation-delay:.5s}.s5.on .ls>span:nth-child(3){animation-delay:.7s}.s5.on .ls>span:nth-child(4){animation-delay:.9s}
+.fs{overflow:hidden;background:#fff;padding:6px 0 0}
+#fsr{display:flex;width:max-content;animation:mq 60s linear infinite}
+#fsr img{width:116px;height:92px;object-fit:cover;border-radius:10px;margin-right:6px;flex:none}
+.hsl{min-width:0}
+.hst{padding:22px 20px 44px}
+.hst h1{font-size:clamp(44px,12.4vw,54px);font-weight:900;letter-spacing:-.055em;line-height:1.12}
+.hst p{margin:16px 0 20px;font-size:18px;color:var(--mute)}
+.hst .btn{width:100%;min-height:56px;font-size:17px}
+@media(min-width:900px){.hs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);height:min(100svh,900px)}.hst{order:-1;align-self:center;padding:0 40px 0 max(40px,calc((100vw - 1200px)/2))}.hsl{height:100%;display:flex;flex-direction:column}.av{flex:1;height:auto}#fsr img{width:170px;height:124px}.hst h1{font-size:clamp(50px,5.6vw,84px)}.hst p{font-size:21px;margin:22px 0 30px}.hst .btn{width:auto}}
+/* 세 팀장 */
+.tm2{background:var(--g);color:#151515;padding:0;overflow:hidden}
+.tm2 h2{font-size:clamp(56px,16.6vw,76px);font-weight:900;letter-spacing:-.065em;line-height:1.04;padding:52px 20px 30px 36px}
+.tmr img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 46%}
+.tm3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#151515;color:#fff;text-align:center;padding:22px 8px 24px}
+.tm3 b{display:block;font-size:clamp(38px,11.4vw,60px);font-weight:900;letter-spacing:-.06em;line-height:1;color:var(--g)}
+.tm3 strong{display:block;font-size:16px;margin-top:10px;letter-spacing:-.03em}.tm3 span{font-size:14px;color:#cfcfca}
+@media(min-width:861px){.tm2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center}.tm2 h2{font-size:clamp(64px,8vw,124px);padding:0 20px 0 max(40px,calc((100vw - 1200px)/2))}.tmr img{aspect-ratio:1.15/1}}
+/* 고민 */
+.h2o{background:#fff;color:var(--ink)}
+.h2o .k{color:#666}.h2o .bs{border-color:#d9dbd6}.h2o .bs b{color:#e0372b}
+.h2o .bs p,.h2o p{color:var(--mute)}.h2o .bs p strong,.h2o .tl{color:var(--ink)}
+.h2o .tl em{color:var(--ink);background:linear-gradient(transparent 62%,var(--g) 62%)}
+.nt a{border:1px solid #dcdfd9;box-shadow:0 10px 26px rgba(0,0,0,.07)}.nt small{color:#666}
+/* 고객 안심 서비스 */
+.an{background:var(--bg2);color:var(--ink)}.an::before{display:none}
+.an h2 em,.imp h2 em{color:var(--ink);background:linear-gradient(transparent 80%,var(--g) 80%)}
+.an .ap{color:var(--mute)}
+.stamp{background:var(--g);color:#151515;border-color:#151515;box-shadow:inset 0 0 0 6px var(--g),inset 0 0 0 8px #151515}
+.an .g a{background:#fff;color:var(--ink);border-color:#d5d8d1}
+.an .g a small{color:#0a7d2c}.an .g a s,.an .g a p{color:#5f5f5a}.an .g a strong{color:var(--ink)}
+.an .g a.hot{background:#fff;border-color:#151515;box-shadow:0 14px 34px rgba(0,0,0,.1)}.an .g a.hot strong{color:var(--ink)}
+.cn.ct{color:#e0372b}
+/* 강점마다 나오는 큰 사진: 아래를 흰색으로 */
+.imp{background:#fff;color:var(--ink)}
+.imp::after{background:linear-gradient(180deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.93) 64%,#fff 88%)}
+.iq{color:#3f3f3b}.is{color:var(--mute)}
+.ch.dk,.ch{background:#fff;color:var(--ink)}
+.ch.dk .sxh .lead,.ch.dk .st p,.ch.dk .wxs .lead,.ch.dk .lead{color:var(--mute)}
+.ch.dk .wxs .lead .hl,.wxs .lead .hl{color:var(--ink);background-image:linear-gradient(transparent 58%,rgba(77,255,58,.7) 58%)}
+.wxs .no,.ch.dk .wxs .no{color:var(--ink)}
+.xs span,.ch.dk .xs span{background:var(--ink);color:#fff}
+.ch.dk .proof{background:var(--bg2)}.proof,.ch.dk .proof *{color:var(--ink)}
+.ch.dk .chs{border-color:#d5d8d1}.ch.dk .chs a{border-color:#e3e5e0;color:#5f5f5a}.ch.dk .chs a:hover,.ch.dk .chs a.on,.ch.dk .chs small b,.ch.dk .cnt b{color:var(--ink)}
+.ch.dk .chs small,.ch.dk .cnt{color:#5f5f5a}
+.wxr{background:#fff;border:1px solid #dcdfd9}.wxr video.wc,.sxv .fr,.pt2 .vis.nc,.st .th{background:#fff}
+/* 전후 비교 */
+#ba{background:var(--bg2);color:var(--ink)}#ba .lead,#ba .bai small{color:var(--mute)}#ba .btn{color:var(--ink)!important}
+/* 다른 메뉴 */
+.ph{background:#fff;color:var(--ink)}
+.ph::after{background:linear-gradient(180deg,rgba(255,255,255,.12) 20%,rgba(255,255,255,.9) 66%,#fff 94%)}
+.dark,.wy-hook,.wy-pain,.tk,.sv,.wy-r.dk{background:var(--bg2);color:var(--ink)}
+.wy-st div{border-color:#c9ccc5}.wy-st b,.tk .no,.big .sf{color:var(--ink)}.wy-st small,.wy-pain small{color:#5f5f5a}
+.tk .lead,.wy-r.dk .lead,.dark .lead{color:var(--mute)}.tk{border-color:#d5d8d1}
+.tl li{border-color:#c9ccc5}.pt{border-color:#c9ccc5}.pt b{color:var(--ink)}
+.wy-pain .pl p{background:#fff}.wy-pain .cafe{box-shadow:0 14px 34px rgba(0,0,0,.08)}
+.dark .btn:not(.g):not(.k){color:var(--ink)}
+.jn{background:#fff}
+/* 하단 */
+footer{background:var(--bg2);color:var(--ink)}
+#sub a.on span,#sub .pc{background:#151515;color:#fff}
+.fab .t{border:1px solid #d5d8d1}
+@media(max-width:899px){.hst .row{padding-right:70px}}
+.basic,.basic span,.basic b{color:var(--ink)!important}.basic a{color:#0a7d2c!important}
+.wy-hook .sf,.dark .sf,.ey{color:#0a7d2c!important}
+.dark .lead,.dark p[style*="255"]{color:var(--mute)!important}
+@media(min-width:900px){}
+.sv p,.sv .crumb,.sv .lead{color:var(--mute)!important}.sv .nx a,.sv .nx a *{color:#fff!important}.sv .nx a.g,.sv .nx a.g *{color:#111!important}
+.full{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 12px;min-height:48px;padding:8px 14px;background:#151515;color:#fff;text-decoration:none;font-size:clamp(14px,3.9vw,17px);line-height:1.4;letter-spacing:-.03em}
+.full b{font-weight:900;color:var(--g)}.full span{font-weight:700}
+@media(min-width:900px){.full{grid-column:1/-1}.hs{grid-template-rows:auto minmax(0,1fr)}.hst{order:1}.hsl{order:2;height:auto}.full{order:0}.s3 .t{font-size:9cqmin}}
+.tm3 small{display:block;font-size:13px;color:#cfcfca;margin-bottom:6px}
+.av .s2{flex-direction:row;align-items:center;justify-content:space-between;gap:3cqw;padding-right:5cqw}
+.s2 .lt{display:flex;flex-direction:column;flex:1}
+.s2 .q{font-size:max(15px,4.8cqmin);font-weight:700;color:#5f5f5a;margin:5cqmin 0 1cqmin;text-decoration:line-through;text-decoration-color:#e0372b;text-decoration-thickness:2px;white-space:nowrap}
+.av .s2 .t{font-size:15cqmin;line-height:1.06}.s2 .d{font-size:max(15px,4.4cqmin);font-weight:700;line-height:1.45;margin-top:4cqmin}
+.pn{flex:none;height:94cqh;margin-top:12cqh;width:45cqw;max-width:78cqh;border:7px solid #151515;border-bottom:0;border-radius:26px 26px 0 0;overflow:hidden;background:#fff;align-self:flex-end}
+.pn img{display:block;width:100%;height:auto}
+.s2.on .pn{animation:rise .55s .2s both}.s2.on .pn img{animation:pg 4.4s .9s cubic-bezier(.6,0,.3,1) both}
+@keyframes pg{0%,18%{transform:none}50%,62%{transform:translateY(-22%)}100%{transform:translateY(-40%)}}
+.s2.on .q{animation:rise .4s .35s both}.s2.on .t{animation:slam .45s .8s both}.s2.on .d{animation:rise .5s 1.3s both}
+.an .g a strong.sm{font-size:clamp(34px,3.1vw,44px)}
+@media(prefers-reduced-motion:reduce){.pn img{transform:none}}
+.tm2 h2 small{display:block;width:max-content;max-width:100%;font-size:.47em;line-height:1.2;letter-spacing:-.05em;background:#151515;color:#fff;padding:.22em .5em .26em;margin-bottom:.45em}
+.av .s3 .t{font-size:10cqmin}
+.s2 small{font-size:13px;color:#5f5f5a;margin-top:2cqmin}
+/* 영상: 걱정은 타이핑, 답은 한 번에 크게 */
+.av .qs{background:#151515;color:#fff}
+.av .sc.qs.on{animation-duration:.01s}
+.ty2{font-size:16.5cqmin;line-height:1.22}
+.ty2 span{display:inline-block}.qs.on .ty2 span{animation:tyc .01s calc(var(--i)*85ms + 150ms) both}
+.ty2 i{display:inline-block;width:.09em;height:.95em;margin-left:.08em;vertical-align:-.12em;background:var(--g)}.qs.on .ty2 i{animation:cr .7s steps(1) infinite}
+@keyframes tyc{from{opacity:0}to{opacity:1}}
+.av .s1{align-items:center;text-align:center;background:#fff}
+.s1 .cnum{align-self:center;font-size:24cqmin;line-height:1.1;transform-origin:50% 50%}.s1 .cnum.zero{font-size:50cqmin;line-height:.95}
+.av .s1 .t{font-size:15cqmin;margin-top:4cqmin}.s1 small{font-size:max(14px,3.4cqmin)}
+.s1.on .t{animation:slam .4s 1.45s both}.s1.on small{animation:rise .4s 1.8s both}
+.av .s2 .t{font-size:18cqmin}.s2.on .t{animation:slam .45s .3s both}
+.s2.on .pn img{animation:pg 4.2s .7s cubic-bezier(.6,0,.3,1) both}
+.av .s3 .t{font-size:16.5cqmin;letter-spacing:-.065em;white-space:nowrap}.s3.on .t span,.s3.on .t span:last-child{animation:slam .45s .45s both}
+.av .s3{padding:0 5cqw 6cqmin}
+.hf{padding-top:0}.hf b{font-size:34cqmin}.hf i{font-size:7cqmin}
+.ls{font-size:7.4cqmin}.s5 .t{font-size:12cqmin}
+.ty2{white-space:nowrap}.av .s2 .t{font-size:15.6cqmin;white-space:nowrap}
+.shl{position:absolute;inset:0;z-index:5;pointer-events:none}
+.shl svg{position:absolute;inset:0;width:100%;height:100%}.shl polygon{fill:none;stroke:#fff;stroke-width:2.5;vector-effect:non-scaling-stroke}
+.shd{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 7cqw;background:#2a2a28;color:#fff}.shd .ty2 i{opacity:0}
+.av.hit .sc.qs,.av.hit .shl{animation:shk .28s linear}
+@keyframes shk{0%{transform:scale(1.05)}25%{transform:translate(-9px,6px)}50%{transform:translate(8px,-6px)}75%{transform:translate(-5px,3px)}100%{transform:none}}
+.av .s1.on,.av .s2.on,.av .s3.on,.av .s4.on{animation:none}
+.s2.on .pn{animation:none}.s2.on .t{animation-delay:.15s}.s3.on .t span,.s3.on .t span:last-child{animation-delay:.3s}.s4.on .hf b{animation-delay:.15s}.s4.on .hf.g b{animation-delay:.5s}.s4.on .hf i{animation-delay:.5s}.s4.on .hf.g i{animation-delay:.85s}
+.av .s0 i{font-size:max(17px,6cqmin);margin:0 0 3cqmin}.s0.on i{animation:rise .4s .1s both}.s0.on .n9{animation-delay:.6s}.s0.on .nm{animation-delay:.95s}
+.s1 .cnum{color:#151515;font-size:50cqmin;line-height:.95}.s1.on .t{animation-delay:.7s}.s1.on small{animation-delay:1.1s}
+/* 짧은 버전: 깨기 없음 */
+.qs.on .ty2 span{animation-delay:calc(var(--i)*60ms + 80ms)}
+.s1 .cnum.zero{animation:slam .38s both}.s1.on .t{animation-delay:.3s}.s1.on small{animation-delay:.55s}
+.s2.on .t{animation-delay:.05s}.s2.on .pn img{animation:pg 2.6s .3s cubic-bezier(.6,0,.3,1) both}
+.s3.on .t span,.s3.on .t span:last-child{animation-delay:.1s}.s4.on .hf b{animation-delay:.05s}.s4.on .hf.g b{animation-delay:.3s}.s4.on .hf i{animation-delay:.25s}.s4.on .hf.g i{animation-delay:.5s}
+.s0.on i{animation-delay:.05s}.s0.on .n9{animation-delay:.2s}.s0.on .nm{animation-delay:.45s}
+.av .s3d{justify-content:flex-end;padding:0 5cqw 5cqmin;background:#ece7df}.av .s3d.on{animation:none}
+.s3d video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.s3d .t{position:relative;font-size:15.4cqmin;letter-spacing:-.065em;white-space:nowrap}.s3d .t span{display:inline-block;background:var(--g);padding:.02em .22em .07em}
+.s3d i{position:relative;align-self:flex-start;background:#151515;color:#fff;font-weight:700;font-size:max(15px,5cqmin);padding:.3em .7em .35em}
+.s3d.on .t span{animation:slam .4s .1s both}.s3d.on i{animation:rise .4s .5s both}
+nav .btn.b3{gap:11px;padding:0 17px 0 15px}
+.cb{position:relative;width:18px;height:18px;transform-style:preserve-3d;transform:rotateX(-26deg) rotateY(38deg);animation:cbr 7s linear infinite}
+.cb i{position:absolute;inset:0;border:1.5px solid #151515;background:var(--g)}
+.cb i:nth-child(1){transform:translateZ(9px)}.cb i:nth-child(2){transform:rotateY(180deg) translateZ(9px)}.cb i:nth-child(3){transform:rotateY(90deg) translateZ(9px);background:#2fc421}.cb i:nth-child(4){transform:rotateY(-90deg) translateZ(9px);background:#2fc421}.cb i:nth-child(5){transform:rotateX(90deg) translateZ(9px);background:#c4ffbd}.cb i:nth-child(6){transform:rotateX(-90deg) translateZ(9px)}
+@keyframes cbr{from{transform:rotateX(-26deg) rotateY(38deg)}to{transform:rotateX(-26deg) rotateY(398deg)}}
+.av .s4{flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--g)}
+.s4>i{font-weight:900;font-size:13cqmin;letter-spacing:-.05em}.s4>b{font-size:27cqmin;line-height:1.12;white-space:nowrap;letter-spacing:-.07em}.s4>small{margin-top:3.5cqmin;background:#151515;color:#fff;font-weight:700;font-size:max(15px,4.6cqmin);padding:.32em .85em}
+.s4.on>i{animation:rise .35s .05s both}.s4.on>b{animation:slam .4s .2s both}.s4.on>small{animation:rise .4s .6s both}
+.av .s3d em,.av .s1 em{font-size:max(16px,5.4cqmin);padding:.32em .85em}
+.av .s3d em{position:absolute;left:5cqw;top:5cqmin;z-index:1}.av .s1 em{align-self:center;margin-bottom:4cqmin}
+.s1 .cnum,.s1 .cnum.zero{font-size:44cqmin}.av .s1 .t{font-size:14cqmin;margin-top:3cqmin}.av .s3d .t{font-size:14.4cqmin}
+.s3d.on em,.s1.on em{animation:rise .35s .02s both}
+.av .s2 .d{align-self:flex-start;background:var(--g);font-size:max(16px,5.6cqmin);line-height:1.3;padding:.3em .6em .35em;margin-top:4cqmin;font-weight:900;letter-spacing:-.04em}.s2.on .d{animation:rise .4s .7s both}
+.s3 .d{position:relative;align-self:flex-start;background:#151515;color:#fff;font-weight:700;font-size:max(15px,5cqmin);padding:.32em .7em .38em}.s3.on .d{animation:rise .4s .55s both}.av .s3 .t{line-height:1.25}
+.av .s0 i{font-weight:900;font-size:max(20px,8cqmin);letter-spacing:-.05em}
+/* 한 장 요약: 영상의 첫 장면 */
+.av .k0{padding:0;justify-content:stretch;background:#151515}.av .k0.on{animation:none}
+.kt{flex:none;background:var(--g);padding:4.2cqh 5cqw 3.6cqh;font-size:min(14.6cqw,15.5cqh);line-height:1.06}
+.av .kt{letter-spacing:-.065em}
+.kg{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4px;padding-top:4px;min-height:0}
+.kg>span{position:relative;overflow:hidden;background:#eceeea}.kg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kg .kp img{height:auto;top:-52%;left:4%;width:92%;box-shadow:0 0 0 2px #151515}
+.kg u{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:.45em;background:#151515;color:#fff;text-decoration:none;font-weight:700;font-size:clamp(14px,4cqw,24px);letter-spacing:-.04em;padding:.3em .6em .34em 0;white-space:nowrap}
+.kg em{align-self:stretch;display:flex;align-items:center;background:var(--g);color:#151515;border-radius:0;font-size:1em;font-weight:900;padding:.3em .5em;margin:-.3em 0 -.34em}
+.k2{background:#fff!important;display:grid;place-items:center;padding-bottom:8cqh}.k2 b{font-size:min(20cqw,20cqh);line-height:1}
+.k0.on .kg>span{animation:rise .35s .25s both}.k0.on .kg>span:nth-child(2){animation-delay:.45s}.k0.on .kg>span:nth-child(3){animation-delay:.65s}.k0.on .kg>span:nth-child(4){animation-delay:.85s}
+.kt{font-size:min(14cqw,13.4cqh);padding:3.4cqh 5cqw 3cqh}
+.kg .kp img{top:0;transform:translateY(-29.6%)}
+.k2{padding-bottom:0!important;align-content:start;padding-top:2.2cqh}.k2 b{font-size:min(19cqw,17.5cqh)}
+
+/* 끌어당기는 첫 화면 한 장 */
+.hs,.hs *{word-break:keep-all}
+.kv{display:flex;flex-direction:column;height:calc(100svh - 118px);min-height:500px;max-height:860px;background:#fff;color:#151515;text-decoration:none}
+.kvt{padding:24px 20px 22px}
+.kv h1{font-size:min(13vw,8svh,64px);font-weight:900;letter-spacing:-.07em;line-height:1.16;margin:0;white-space:nowrap}
+.kv h1 small{display:block;width:max-content;font-size:min(5.8vw,26px);letter-spacing:-.05em;line-height:1.3;background:var(--g);padding:.12em .45em .18em;margin-bottom:.5em;font-weight:900}
+.kv p{margin:12px 0 0;font-size:min(5.2vw,24px);line-height:1.4;font-weight:700;letter-spacing:-.05em;color:#3f3f3b}.kv p b{color:#151515;font-weight:900}
+.kvp{position:relative;flex:1;min-height:0;overflow:hidden;background:#d9d6cf}
+.kvp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:kvi 17.5s calc(var(--n)*3.5s) infinite}
+.kvp img:first-child{animation-name:kvi1}
+@keyframes kvi{0%{opacity:0;transform:scale(1.07)}4%{opacity:1}20%{opacity:1}24%{opacity:0;transform:none}100%{opacity:0}}
+@keyframes kvi1{0%{opacity:1;transform:scale(1.07)}20%{opacity:1}24%{opacity:0;transform:none}96%{opacity:0;transform:scale(1.07)}100%{opacity:1;transform:scale(1.07)}}
+@media(min-width:900px){.hs{display:block;height:auto}.hsl{display:block}.kv{flex-direction:row;max-height:820px}.kvt{flex:0 0 52%;align-self:center;padding:0 30px 0 max(40px,calc((100vw - 1200px)/2))}.kv h1{font-size:min(6vw,84px)}.kv h1 small{font-size:28px}.kv p{font-size:26px;margin-top:22px}.av{height:min(66svh,600px)}}
+/* 대표 셋: 이 얼굴 찾으세요 */
+.tm2{display:block;position:relative;background:#151515;color:#fff}
+.tmr{position:relative}.tmr img{aspect-ratio:1/1.12;object-position:50% 30%}
+.tmr::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(21,21,21,0) 58%,#151515 98%)}
+.tmt{position:relative;padding:0 20px 28px;margin-top:-84px}
+.tm2 h2{padding:0;font-size:clamp(60px,17.4vw,84px);line-height:1.1}.tm2 h2 small{display:block;font-size:24px;letter-spacing:-.04em;line-height:1.4;color:#fff}
+.tm2 h2 span{display:inline-block;background:var(--g);color:#151515;padding:0 .13em .05em}
+.tmt p{font-size:19px;font-weight:700;line-height:1.5;margin-top:20px;color:#fff}
+.tm3{border-top:1px solid #3a3a37}
+@media(min-width:861px){.tm2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center}.tmr{grid-column:2;grid-row:1/3;height:100%}.tmr img{height:100%;aspect-ratio:1.1/1}.tmr::after{background:linear-gradient(90deg,#151515,rgba(21,21,21,0) 18%)}
+.tmt{grid-column:1;grid-row:1;margin:0;align-self:end;padding:40px 20px 34px max(40px,calc((100vw - 1200px)/2))}.tm2 h2{padding:0;font-size:clamp(64px,7.4vw,112px)}.tm3{grid-column:1;grid-row:2;align-self:start;margin-left:max(40px,calc((100vw - 1200px)/2));margin-right:30px;padding-left:0}}
+@media(prefers-reduced-motion:reduce){.kvp img{animation:none!important}.kvp img:first-child{opacity:1}}
+.tm2 h2 small{background:none;padding:0;margin:0 0 2px}
+@media(max-width:860px){.tmt{padding-left:38px}.tm3{padding-left:30px}}
+
+/* 한 번에 하나만 움직이게 */
+.kv.hold .kvp img{animation-play-state:paused}
+nav .cb{animation:none!important}
+
+/* 첫 화면 = 문구 + 질문 영상 */
+.hs{display:flex;flex-direction:column;height:100svh;min-height:600px;max-height:980px}
+.kv{height:auto;min-height:0;flex:none}.hsl{flex:1;min-height:0;display:block}.av{height:100%}
+@media(min-width:900px){.hs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto minmax(0,1fr);max-height:900px}.kv{order:1;align-self:center}.kvt{flex:1}.kv h1{font-size:min(5.6vw,80px)}.hsl{order:2;height:100%}.av{height:100%}}
+
+.fab{transition:opacity .25s}@media(max-width:899px){.onav .fab{opacity:0;pointer-events:none}}
+.av .s3d .t{font-size:12.4cqmin}.av .s3d video{object-position:50% 100%;transform:scale(1.07);transform-origin:50% 100%}
+.kv h1 small{background:none;padding:0 0 .1em;border-bottom:.2em solid var(--g);line-height:1.2;margin-bottom:.55em}
+
+/* 첫 화면 = 영상 하나 */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:900px){.hs{display:flex}.hsl{width:100%}}
+.av .sf0{padding:0 5cqw;background:#fff}.av .sf0.on{animation:none}
+.av .sf0 .t{font-size:min(23.4cqw,16.5cqh);letter-spacing:-.075em;line-height:1.08;white-space:nowrap}
+.sf0 .t span{display:block;width:max-content;transform-origin:0 60%}.sf0 .t br{display:none}
+.sf0 .t span:nth-of-type(3){box-shadow:inset 0 -.16em 0 var(--g)}
+.av .sf0 i{font-size:min(6.2cqw,5.4cqh);font-weight:700;letter-spacing:-.05em;color:#3f3f3b;margin-top:.9em}.sf0 u{text-decoration:none;font-weight:900;color:#151515}
+.sf0 strong{position:absolute;inset:0;background:#151515;color:#fff;display:flex;align-items:center;padding:0 5cqw;font-weight:900;font-size:min(36cqw,34cqh);line-height:1.04;letter-spacing:-.08em;visibility:hidden}
+.sf0 strong span{position:relative}.sf0 strong span::after{content:"";position:absolute;left:0;right:.1em;bottom:-.1em;height:.12em;background:var(--g);transform-origin:0 50%}
+.sf0.on strong{visibility:visible;animation:sfo .32s 1.15s cubic-bezier(.8,0,.2,1) forwards}
+.sf0.on strong span{animation:sfs .3s .05s cubic-bezier(.2,.9,.3,1) both}.sf0.on strong span::after{animation:sfl .3s .42s cubic-bezier(.7,0,.2,1) both}
+.sf0.on .t span{animation:sfs .28s 1.3s cubic-bezier(.2,.9,.3,1) both}.sf0.on .t span:nth-of-type(2){animation-delay:1.45s}.sf0.on .t span:nth-of-type(3){animation-delay:1.8s}.sf0.on .t span:nth-of-type(4){animation-delay:1.95s}
+.sf0.on i{animation:rise .35s 2.35s both}
+@keyframes sfs{from{transform:scale(1.7);opacity:0}}@keyframes sfo{to{transform:translateY(-101%)}}@keyframes sfl{from{transform:scaleX(0)}}
+@media(min-width:900px){.av .sf0,.sf0 strong{padding:0 max(40px,calc((100vw - 1200px)/2))}.av .sf0 .t{font-size:min(12.4cqw,24cqh);line-height:1.14}.sf0 .t span{display:inline-block}.sf0 .t br{display:inline}.sf0 strong br{display:none}.sf0 strong{font-size:min(20cqw,40cqh)}}
+/* 질문은 답 화면 위에 같이 */
+.av q{quotes:none;position:absolute;left:5cqw;top:5cqmin;z-index:3;background:#151515;color:#fff;font-weight:700;font-size:min(5.9cqw,34px);letter-spacing:-.045em;line-height:1.3;padding:.36em .7em .42em}
+.on q{animation:rise .3s .02s both}.av .s3d em{border-radius:0;font-size:min(5.9cqw,34px);line-height:1.3;padding:.36em .7em .42em}
+@media(min-width:900px){.av q,.av .s3d em{left:max(40px,calc((100vw - 1200px)/2));top:36px}}
+@media(prefers-reduced-motion:reduce){.sf0 *,.sf0 *::after{animation:none!important}.sf0 strong{visibility:hidden!important}}
+@media(max-width:899px){.av .s2 .pn{position:relative!important;height:auto!important;max-height:78cqh;aspect-ratio:9/17.5;align-self:center!important;margin:0!important;top:auto!important;bottom:auto!important;border-width:6px!important;border-bottom:6px solid #151515!important;border-radius:26px!important}}
+@media(min-width:900px){.av .s3d video{left:auto;right:8cqw;width:auto;height:100%;object-fit:contain;transform:none;clip-path:inset(10% 0 0 0)}}
+@media(max-width:899px){.av .sf0 .t{font-size:min(21cqw,16.5cqh)}}
+@media(min-width:900px){.av .s2 .lt{padding-top:9cqh}.av .s2 .t{font-size:12.6cqmin}}
+
+/* 짧은 인트로 → 세 칸 */
+.hs{min-height:560px}
+#sp{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;background:#fff;overflow:hidden;container-type:size}
+#sp h1{flex:none;margin:0;padding:15px 20px 14px;font-size:min(6.1vw,30px);font-weight:900;letter-spacing:-.06em;line-height:1.25;white-space:nowrap}
+.spg{flex:1;min-height:0;display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:4px}
+.spg a{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 64px 16px 20px;color:#151515;text-decoration:none;background:#e9e3da}
+.spg small{position:relative;z-index:2;font-size:15px;font-weight:700;letter-spacing:-.04em}
+.spg b{position:relative;z-index:2;font-size:min(8.6vw,38px);font-weight:900;letter-spacing:-.065em;line-height:1.2}
+.spg i{position:relative;z-index:2;font-style:normal;font-size:15px;font-weight:500;letter-spacing:-.04em;margin-top:3px}
+.spg a::after{content:"→";position:absolute;z-index:2;right:18px;bottom:18px;width:38px;height:38px;border-radius:50%;background:#151515;color:#fff;display:grid;place-items:center;font-size:19px;font-weight:700}
+.spg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.spg .p1{background:var(--g)}
+.spg .p2 img{left:auto;right:-4%;width:62%;object-position:50% 58%}.spg .p2::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#ece7df 40%,rgba(236,231,223,0) 74%)}.spg .p2{background:#ece7df}
+.spg .p3{color:#fff;background:#151515}.spg .p3 img{object-position:50% 33%}.spg .p3::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(17,17,17,0) 28%,rgba(17,17,17,.88) 82%)}.spg .p3::after{background:var(--g);color:#151515}
+#in{position:absolute;inset:0;z-index:5;animation:inx .5s 3.05s cubic-bezier(.75,0,.2,1) forwards}
+@keyframes inx{to{transform:translateY(-101%)}}
+#in b{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 24px;font-weight:900;letter-spacing:-.065em;line-height:1.18;white-space:nowrap}
+#in .i1{background:#151515;color:#fff;z-index:2;font-size:min(16.5vw,100px);animation:inx .32s 1.05s cubic-bezier(.8,0,.2,1) forwards}
+#in .i1 span{position:relative;width:max-content;animation:sfs .28s .1s cubic-bezier(.2,.9,.3,1) both}#in .i1 span::after{content:"";position:absolute;left:0;right:.12em;bottom:-.08em;height:.1em;background:var(--g);transform-origin:0 50%;animation:sfl .3s .42s cubic-bezier(.7,0,.2,1) both}
+#in .i2{background:#fff;color:#151515;font-size:min(13vw,84px)}#in .i2 span{transform-origin:0 60%;animation:sfs .28s 1.25s cubic-bezier(.2,.9,.3,1) both}#in .i2 span+span{animation-delay:1.6s}#in u{text-decoration:none;box-shadow:inset 0 -.14em 0 var(--g)}
+@media(min-width:900px){#sp h1{padding:26px max(40px,calc((100vw - 1200px)/2)) 22px;font-size:40px}.spg{grid-template-rows:1fr;grid-template-columns:repeat(3,minmax(0,1fr))}.spg a{padding:0 84px 34px 34px}.spg b{font-size:min(3.4vw,48px)}.spg small,.spg i{font-size:17px}.spg a::after{right:30px;bottom:34px;width:46px;height:46px}.spg .p2 img{inset:0;width:100%;height:78%;object-position:50% 100%}.spg .p2::before{background:linear-gradient(rgba(236,231,223,0) 50%,#ece7df 76%)}.spg a:hover b{text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.14em}#in b{padding:0 max(40px,calc((100vw - 1200px)/2))}}
+@media(max-width:860px){.tmr img{aspect-ratio:3/3.6;object-position:50% 40%}.tmt{margin-top:-40px}.tmr::after{background:linear-gradient(rgba(21,21,21,0) 76%,#151515 99%)}}
+
+.onav .fab{opacity:0;pointer-events:none}
+.spg .z{position:absolute;right:18px;top:12px;text-align:right}.spg .z em{display:block;font-style:normal;font-size:13px;font-weight:700;letter-spacing:-.04em}.spg .z strong{display:block;font-size:min(17vw,70px);font-weight:900;letter-spacing:-.07em;line-height:1.05}
+@media(max-width:899px) and (max-height:760px){.spg .z{top:6px}.spg .z em{display:none}.spg .z strong{font-size:44px}}
+@media(min-width:900px){.spg .z{left:34px;right:auto;top:34px;text-align:left}.spg .z em{font-size:18px}.spg .z strong{font-size:min(11vw,170px)}}
+@media(max-width:899px) and (max-height:760px){.spg .z{display:none}}
+
+/* 세로로 긴 두 칸 */
+.spg.two{grid-template-rows:1fr;grid-template-columns:1fr 1fr;gap:4px}
+.two a{justify-content:flex-start;padding:20px 14px 16px 16px}.two a::after{display:none}
+.two b{font-size:min(9.6vw,42px);line-height:1.1}
+.two p{position:relative;z-index:2;margin:10px 0 0;font-size:16px;font-weight:700;line-height:1.35;letter-spacing:-.045em}
+.two ul{position:relative;z-index:2;list-style:none;margin:auto 0 16px;padding:0}
+.two li{padding:9px 0;border-top:1.5px solid rgba(21,21,21,.85)}.two li strong{display:block;font-size:min(5.2vw,22px);font-weight:900;letter-spacing:-.06em;line-height:1.25}.two li span{display:block;font-size:14px;font-weight:500;letter-spacing:-.045em}
+.two a i{align-self:stretch;background:#151515;color:#fff;font-size:16px;font-weight:700;text-align:center;padding:13px 4px;margin:0}
+.two .p2 img{top:auto;bottom:0;left:0;right:0;width:100%;height:auto;top:22%;object-fit:contain;transform:scale(1.18);transform-origin:50% 0}
+.two .p2::before{background:linear-gradient(rgba(236,231,223,0) 46%,#ece7df 64%)}
+@media(max-width:899px) and (max-height:760px){.two a{padding:14px 12px 12px 14px}.two b{font-size:30px}.two p{display:none}.two li{padding:5px 0}.two li strong{font-size:17px}.two li span{font-size:13px}.two ul{margin-bottom:10px}.two a i{padding:10px 4px}.two .p2 img{transform:none;top:20%}}
+@media(min-width:900px){.two a{padding:34px max(34px,4vw) 30px}.two .p1{padding-left:max(40px,calc((100vw - 1200px)/2))}.two b{font-size:min(4.6vw,64px)}.two .p1 b br:nth-of-type(2),.two p br{display:none}.two p{font-size:20px}.two ul{width:100%;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;margin-bottom:22px}.two li strong{font-size:24px}.two li span{font-size:16px}.two a i{align-self:flex-start;padding:15px 34px;font-size:18px}.two .p2 img{left:auto;right:2%;top:0;width:auto;height:74%;transform:none}.two .p2::before{background:linear-gradient(rgba(236,231,223,0) 52%,#ece7df 72%)}.two a:hover b{text-decoration:none}}
+/* 인트로: 장담합니다. 한 글자씩 → 한 줄 → 가운데서 열림 */
+#in{animation:none;overflow:hidden}
+#in b{background:#151515;color:#fff;padding:0 20px 6cqh}
+#in .c1{position:relative;width:max-content;font-size:min(21vw,150px);line-height:1.1;letter-spacing:-.07em}
+#in .c1 i{display:inline-block;font-style:normal;animation:kc .16s calc(.25s + var(--i)*.2s) cubic-bezier(.3,0,.3,1) both}
+#in .c1::after{content:"";position:absolute;left:0;right:.12em;bottom:-.1em;height:.09em;background:var(--g);transform-origin:0 50%;animation:sfl .4s 1.65s cubic-bezier(.7,0,.2,1) both}
+#in .c2{font-size:min(9vw,60px);line-height:1.28;letter-spacing:-.06em;margin-top:.95em;animation:kf .5s 2.15s both}
+#in .l{clip-path:inset(0 49.9% 0 0);animation:kl .7s 4s cubic-bezier(.75,0,.15,1) forwards}
+#in .r{clip-path:inset(0 0 0 50%);animation:kr .7s 4s cubic-bezier(.75,0,.15,1) forwards}
+@keyframes kc{from{opacity:0;transform:scale(1.45)}}@keyframes kf{from{opacity:0;transform:translateY(12px)}}
+@keyframes kl{to{transform:translateX(-51%)}}@keyframes kr{to{transform:translateX(51%)}}
+@media(min-width:900px){#in b{padding:0 max(40px,calc((100vw - 1200px)/2)) 5cqh}}
+@media(max-width:899px){.two .p2 img{transform:none;width:112%;max-width:none;left:-4%}}
+
+/* 낮은 첫 화면: 검은 왼쪽(약속) + 바뀌는 3D 욕실 오른쪽 */
+.hs{height:auto;min-height:0;max-height:none}
+#sp{--h:58px;flex:none;height:486px;background:#151515}
+#sp h1{height:var(--h);padding:0 20px;display:flex;align-items:center;color:#fff;font-size:min(6.1vw,30px)}
+.spl{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr}
+.spl a{display:flex;flex-direction:column;min-width:0;text-decoration:none;letter-spacing:-.05em}
+.spl a>i{font-style:normal;font-size:16px;font-weight:700;text-align:center;padding:12px 4px}
+.q1{background:#151515;color:#fff;padding:14px 12px 14px 20px}
+.q1 b{font-size:min(4.5vw,24px);font-weight:900;color:var(--g);white-space:nowrap}
+.q1 ul{list-style:none;margin:auto 0;padding:0}
+.q1 li{font-size:min(7.3vw,40px);font-weight:900;letter-spacing:-.075em;line-height:1.25;padding:.24em 0;white-space:nowrap;color:#fff;transition:color .5s}
+.q1 li.on{color:var(--g)}
+.q1>i{border:1.5px solid #fff}
+.q2{background:#fff;color:#151515;padding:0 14px 14px}
+.qi{position:relative;flex:1;min-height:0;margin:0 -14px 12px;overflow:hidden;background:#ddd8d0}
+.qi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%;opacity:0}
+.qi img.pv{opacity:1;z-index:1}.qi img.on{opacity:1;z-index:2;transition:opacity .9s}
+.qi em{position:absolute;z-index:3;left:10px;bottom:10px;font-style:normal;font-size:14px;font-weight:700;background:#fff;color:#151515;padding:3px 9px 4px}
+.q2 b{font-size:min(6vw,32px);font-weight:900;letter-spacing:-.07em;line-height:1.2;white-space:nowrap}
+.q2 p{margin:4px 0 12px;font-size:14px;font-weight:500;color:#3f3f3b;white-space:nowrap}
+.q2>i{background:var(--g);color:#151515}
+#sp:not(.rdyx) .spl>*>*,#sp:not(.rdyx) h1{opacity:0}#sp:not(.rdyx) .qi{opacity:1}
+.rdyx h1,.rdyx .q1>*,.rdyx .q2>:not(.qi){animation:kf .5s both}.rdyx .q1 ul{animation-delay:.12s}.rdyx .q1>i,.rdyx .q2 p,.rdyx .q2>i{animation-delay:.24s}
+#in{animation:inl .9s 3.9s cubic-bezier(.7,0,.15,1) both;clip-path:polygon(0 0,100% 0,100% 100%,50% 100%,50% 100%,0 100%);background:#151515}
+@keyframes inl{to{clip-path:polygon(0 0,100% 0,100% var(--h),50% var(--h),50% 100%,0 100%)}}
+#in b{animation:ino .35s 3.65s both;padding-bottom:0}@keyframes ino{to{opacity:0}}
+@media(min-width:900px){#sp{--h:92px;height:min(600px,calc(100svh - 150px))}#sp h1{font-size:38px;padding:0 max(40px,calc((100vw - 1200px)/2))}.q1{padding:16px 40px 34px max(40px,calc((100vw - 1200px)/2))}.q1 li{font-size:min(4vw,50px);padding:.14em 0}.spl a>i{align-self:flex-start;padding:14px 34px;font-size:18px}.q2{padding:0 34px 34px}.qi{margin:0 -34px 18px}.q2 p{font-size:18px}.qi em{font-size:16px;left:20px;bottom:18px}}
+@media(prefers-reduced-motion:reduce){.rdyx *{animation:none!important}}
+@media(min-height:761px){.onav .fab{opacity:1;pointer-events:auto}}
+@media(max-width:899px){.q1 li{font-size:min(8.3vw,40px)}.q1 b{font-size:min(4.8vw,24px)}.q1{padding-right:10px}}
+
+/* 왼쪽은 한 번에 하나만 크게 */
+.spl{grid-template-columns:1.12fr 1fr}
+#in{animation-name:inl2}@keyframes inl2{to{clip-path:polygon(0 0,100% 0,100% var(--h),52.83% var(--h),52.83% 100%,0 100%)}}
+.q1 ul{position:relative;flex:1;width:100%;margin:0}
+.q1 li,.q1 li.on{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0;color:#fff;opacity:0;font-size:inherit;letter-spacing:0;transition:none}
+.q1 li.on{opacity:1}.rdyx .q1 li.on{animation:kf .4s both}
+.q1 li small{font-size:min(4.7vw,26px);font-weight:700;letter-spacing:-.05em;line-height:1.3}
+.q1 li strong{font-size:min(15.4vw,96px);font-weight:900;letter-spacing:-.08em;line-height:1.06;margin-top:.12em;color:var(--g)}
+.q1 li strong.n{font-size:min(23vw,150px)}
+.qd{display:flex;gap:5px;margin:0 0 14px}.qd s{flex:1;max-width:60px;height:4px;background:#4a4a47}.qd s.on{background:var(--g)}
+@media(min-width:900px){.spl{grid-template-columns:1fr 1fr}#in{animation-name:inl}.qd{width:300px}}
+/* 다시 밝게: 흰 바탕 + 검은 글자 + 초록 밑줄 */
+#sp,#in,#in b{background:#fff;color:#151515}#sp h1{color:#151515}
+.q1{background:#fff;color:#151515}.q1 b{color:#151515;align-self:flex-start;background:var(--g);padding:.12em .45em .2em}
+.q1 li,.q1 li.on{color:#151515}.q1 li small{color:#3f3f3b}
+.q1 li strong{color:#151515;width:max-content;background:linear-gradient(var(--g),var(--g)) 0 94%/100% .13em no-repeat;padding-bottom:.06em}
+.qd s{background:#d9dbd6}.qd s.on{background:#151515}
+.q1>i{border-color:#151515}
+.q2{background:var(--bg2)}.q2>i{background:#151515;color:#fff}
+.tm2,.tm3{background:var(--bg2);color:#151515}.tm3{border-top-color:#c9ccc5}.tm2 h2 small,.tmt p{color:#151515}
+.tm3 b{color:#151515}.tm3 span,.tm3 small{color:#4c4c48}
+@media(max-width:860px){.tmr::after{background:none}.tmt{margin-top:0;padding-top:26px}}
+@media(min-width:861px){.tmr::after{background:none}}
+
+/* 904 이야기 페이지 */
+[data-v="our"],[data-v="our"] *{word-break:keep-all}[data-v="our"]{background:#fff;color:#151515}
+.ohd{padding:70px 0 0;position:relative}.ohd img{display:block;width:100%;height:auto;aspect-ratio:1/1.08;object-fit:cover;object-position:60% 40%}
+.ohd-t{padding:28px 20px 0}.ohd-t small{font-size:19px;font-weight:700;letter-spacing:-.04em}
+.ohd h1{font-size:clamp(60px,17vw,130px);font-weight:900;letter-spacing:-.075em;line-height:1.1;margin:8px 0 0}
+.ohd h1 span,.ost h2 span{background:linear-gradient(var(--g),var(--g)) 0 92%/100% .13em no-repeat}
+.oau,.ost{padding:64px 0 0}.ost.gy{background:var(--bg2);padding:56px 0 60px;margin-top:64px}
+.oau h2,.ost h2{font-size:clamp(38px,10.6vw,76px);font-weight:900;letter-spacing:-.07em;line-height:1.18;margin:0}
+.oau h2 small,.ost h2 small{display:block;font-size:18px;letter-spacing:0;margin-bottom:8px}
+.oau p,.ost p{font-size:18px;line-height:1.65;letter-spacing:-.03em;color:#3f3f3b;margin:16px 0 0;max-width:34em}
+.ost>img{display:block;width:100%;height:auto;aspect-ratio:1.1/1;object-fit:cover;object-position:50% 34%;margin-top:28px}
+.ogl{display:grid;grid-template-columns:1fr 1fr;gap:20px 6px;margin-top:30px}
+.ogl figure{margin:0}.ogl .w{grid-column:1/-1;padding:0;margin:0;max-width:none;width:auto}
+.ogl img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}.ogl .w img{aspect-ratio:4/3;object-position:50% 70%}
+.ogl figcaption{font-size:15px;font-weight:700;letter-spacing:-.045em;line-height:1.35;padding:8px 12px 0}
+.oen{padding:72px 0 84px}.oen p{font-size:clamp(27px,7.4vw,50px);font-weight:700;letter-spacing:-.055em;line-height:1.35;margin:0}.oen em{font-style:normal;font-weight:900;background:var(--g);padding:0 .1em}
+.oen b{display:block;font-size:clamp(40px,11.2vw,84px);font-weight:900;letter-spacing:-.075em;line-height:1.2;margin:8px 0 28px}
+.tml{display:inline-block;margin-top:16px;font-size:17px;font-weight:700;color:#151515;text-decoration:none;border-bottom:2px solid #151515;padding-bottom:3px}
+@media(min-width:900px){.stx{padding:120px 0}.stx .w{display:grid;grid-template-columns:1fr 1.1fr;column-gap:70px;align-items:start}.stx h2{grid-column:1/-1}.stp{grid-row:2/5;aspect-ratio:.86/1;object-position:50% 40%}.stx ol{margin-top:-24px}.ste,.stx .btn{grid-column:2}.stx .btn{justify-self:start}}
+
+@media(min-width:900px){.ohd{display:grid;grid-template-columns:1fr 1fr;align-items:end;height:min(100svh,860px)}.ohd img{order:2;height:100%;aspect-ratio:auto;min-height:0}.ohd-t{padding:0 30px 70px max(40px,calc((100vw - 1200px)/2))}.ogl{grid-template-columns:repeat(4,1fr);gap:28px 8px;margin-top:44px}.ogl .w{grid-column:span 2}.ogl .w img,.ogl img{aspect-ratio:auto;height:420px}.oau,.ost{padding-top:110px}.ost>img{aspect-ratio:auto;height:600px;margin-top:44px}.ost.gy{margin-top:110px;padding:90px 0}.oen{padding:120px 0}}
+@media(max-width:899px){.q2 b{font-size:min(6.6vw,30px)}.q2 p{font-size:min(3.5vw,14px)}#sp{height:506px}}
+
+/* 904 이야기: 브랜드 중심 */
+.ohd img{object-position:50% 30%}
+.onm{padding:60px 0 0}.nm{display:flex;align-items:center;gap:18px;border-bottom:2px solid #151515;padding:6px 0 10px}
+.nm b{font-size:clamp(110px,34vw,260px);font-weight:900;letter-spacing:-.08em;line-height:1;min-width:1.24em}.nm p{margin:0;font-size:clamp(25px,7vw,52px);font-weight:900;letter-spacing:-.065em;line-height:1.25}
+.onp{font-size:19px;line-height:1.6;font-weight:500;letter-spacing:-.035em;margin:22px 0 0;max-width:32em}
+.ogl{grid-template-columns:repeat(3,1fr);gap:4px}.ogl img{aspect-ratio:3/4}.ocap{font-size:14px;color:#5f5f5a;margin:8px 20px 0!important}
+.obig{font-size:clamp(31px,8.6vw,60px)!important;font-weight:900;letter-spacing:-.07em!important;line-height:1.25!important;color:#151515!important;margin-top:28px!important}.obig span,.oen b span{background:linear-gradient(var(--g),var(--g)) 0 92%/100% .13em no-repeat}
+.oru{list-style:none;margin:30px 0 0;padding:0;border-top:2px solid #151515}.oru li{padding:16px 0;border-bottom:1px solid #d5d8d1}.oru b{display:block;font-size:clamp(21px,5.7vw,30px);font-weight:900;letter-spacing:-.06em;line-height:1.3}.oru span{display:block;font-size:16px;color:#4c4c48;margin-top:3px;letter-spacing:-.03em}
+.ost h2 small{font-size:17px;font-weight:700;letter-spacing:-.03em}
+.oen{background:var(--g);margin-top:72px}.oen small{display:block;font-size:17px;font-weight:700;margin-bottom:14px}.oen p{margin-bottom:10px}.oen b{font-size:clamp(50px,14vw,120px);margin:22px 0 0}.oen b span{background:none}.oen .onp{font-size:19px;font-weight:500;line-height:1.6;margin:22px 0 28px}
+@media(min-width:900px){.ogl img{height:480px}.onm .w{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.onm .onp{grid-column:1/-1}.ocap{margin-left:max(40px,calc((100vw - 1200px)/2))!important}}
+
+.qi em{left:0;right:0;bottom:0;padding:7px 14px 9px;background:rgba(255,255,255,.94);display:block}.qi em small{display:block;font-size:14px;font-weight:700;letter-spacing:-.04em}.qi em strong{display:block;font-size:min(6.9vw,40px);font-weight:900;letter-spacing:-.065em;line-height:1.15;white-space:nowrap}
+.q2 p u{display:block;text-decoration:none;font-size:12px;color:#5f5f5a;margin-top:2px}
+@media(max-width:899px){#sp{height:530px}}@media(min-width:900px){.qi em{right:auto;padding:12px 26px 14px 34px}.qi em small{font-size:18px}.q2 p u{font-size:14px}}
+[data-v="our"] img[src*="sangju-07"]{object-position:50% 96%}[data-v="our"] img[src*="dongil-13"]{object-position:50% 88%}
+/* 금액은 오른쪽 아래 작게 */
+.qi em,.qi em:not(.x){left:auto;right:8px;bottom:8px;padding:3px 8px 4px;background:rgba(255,255,255,.92)}
+.qi em small{display:none}.qi em strong,.qi em:not(.x) strong{font-size:14px;font-weight:700;letter-spacing:-.04em;line-height:1.3}
+@media(max-width:899px){#sp{height:520px}}@media(min-width:900px){.qi em:not(.x){right:18px;bottom:16px;padding:5px 12px 6px}.qi em:not(.x) strong{font-size:18px}}
+
+.ohd{display:block;height:auto;padding-top:70px}.ohd-t{padding:44px 20px 0}.onm{padding-top:44px}
+@media(min-width:900px){.ohd{display:block;height:auto}.ohd-t{padding:90px max(40px,calc((100vw - 1200px)/2)) 0}.ohd h1 br:first-of-type{display:none}.onm{padding-top:60px}}
+.qi em:not(.x){background:none;padding:0;right:12px;bottom:9px}.qi em:not(.x) strong{font-size:16px;font-weight:900;color:#151515;text-shadow:0 0 6px rgba(255,255,255,.75)}
+@media(min-width:900px){.qi em:not(.x){right:22px;bottom:16px;padding:0}.qi em:not(.x) strong{font-size:21px}}
+
+/* 홈 두 번째 화면: 904의 뜻 */
+.hbr{background:#fff;color:#151515;padding:58px 0 60px}.hbr *{word-break:keep-all}.hbr .w{padding-left:38px}
+.hbr h2{font-size:clamp(54px,15.4vw,110px);font-weight:900;letter-spacing:-.075em;line-height:1.12;margin:0}.hbr h2 span,.ofst h1 span{background:linear-gradient(var(--g),var(--g)) 0 92%/100% .13em no-repeat}
+.hbr .onm{padding:26px 0 0}.hbr .nm b{font-size:clamp(100px,30vw,230px)}.hbr .tml{margin-top:26px}
+.ofst{padding-top:112px}.ofst h1{font-size:clamp(48px,13.4vw,110px);font-weight:900;letter-spacing:-.075em;line-height:1.14;margin:0}.ofst h1 small{display:block;font-size:18px;font-weight:700;letter-spacing:-.04em;margin-bottom:8px}
+@media(min-width:900px){.hbr{padding:110px 0}.hbr .w{padding-left:max(40px,calc((100vw - 1200px)/2));max-width:none}.hbr h2 br:first-of-type{display:none}.hbr .onm{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;max-width:1200px}.ofst{padding-top:170px}.ofst h1 br{display:none}}
+#sub a[data-i="1"] span,#sub a[data-i="2"] span{display:none}
+/* 폰: 대표 사진·문구·경력이 한 화면에 */
+@media(max-width:860px){.tmr img{aspect-ratio:auto;height:clamp(290px,40svh,330px);object-position:50% 50%}
+.tmt{padding-top:16px;padding-bottom:16px}.tm2 h2{font-size:clamp(48px,13.6vw,60px)}.tm2 h2 small{font-size:20px}.tmt p{font-size:17px;margin-top:12px}
+.tm3{padding-top:14px;padding-bottom:18px}.tm3 b{font-size:clamp(32px,9.4vw,44px)}.tm3 strong{margin-top:5px}}
+
+.tmt p b{font-weight:900}@media(max-width:860px){.tm2 h2{font-size:clamp(54px,15.4vw,68px)}.tmt{padding-top:20px}.tmt p{white-space:nowrap;font-size:min(4.4vw,18px)}}
+
+/* 홈은 짧게: 강점마다 큰 장면만, 카드 묶음은 904 소개에서 */
+#hd .wxr{display:none}.hmr{background:#fff;text-align:center;padding:6px 20px 56px}
+#ba{background:#fff}
+@media(max-width:860px){.an .g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.an .g a{padding:14px 14px 16px;margin:0}.an .g a s,.an .g a p{display:none}}
+
+.edf{background:var(--g);color:#151515;padding:54px 0 58px}.edf small{font-size:17px;font-weight:700;letter-spacing:-.04em}.edf h2{font-size:clamp(38px,10.6vw,84px);font-weight:900;letter-spacing:-.07em;line-height:1.18;margin:8px 0 24px}
+.abx,.opf{background:#fff;padding:64px 0 70px}.abx h2,.opf h2{font-size:clamp(38px,10.6vw,76px);font-weight:900;letter-spacing:-.07em;line-height:1.18;margin:0}.abx h2 span,.opf h2 span{background:linear-gradient(var(--g),var(--g)) 0 92%/100% .13em no-repeat}
+.opf h2 small{display:block;font-size:17px;font-weight:700;letter-spacing:-.03em;margin-bottom:8px}.abx p,.opf p{font-size:18px;line-height:1.65;color:#3f3f3b;letter-spacing:-.03em;margin:16px 0 0;max-width:34em}.abx .row{margin-top:24px}
+.opf{padding-bottom:0}.edf *,.abx *,.opf *{word-break:keep-all}
+@media(min-width:900px){.edf{padding:90px 0}.abx,.opf{padding-top:110px}.abx{padding-bottom:110px}}
+
+.hdm{margin:22px 0 0}#hd>section{padding-bottom:44px}
+/* 3D 견적 안내 */
+[data-v="how"],[data-v="how"] *{word-break:keep-all}[data-v="how"]{background:#fff;color:#151515}.hwh .row{margin-top:22px}
+.hw ol{list-style:none;margin:0;padding:50px 0 0}.hw li{padding:0 0 60px}
+.hwt{position:relative;padding-left:66px;min-height:64px}.hwt>b{position:absolute;left:0;top:0;font-size:78px;font-weight:900;letter-spacing:-.07em;line-height:.86}
+.hwt h2{font-size:clamp(25px,6.9vw,44px);font-weight:900;letter-spacing:-.065em;line-height:1.24;margin:0}.hwt h2 small{display:block;font-size:16px;font-weight:700;letter-spacing:-.03em;margin-bottom:2px}.hwt p{font-size:17px;line-height:1.6;color:#3f3f3b;letter-spacing:-.03em;margin:8px 0 0}
+.hw li img{display:block;width:78%;max-width:320px;height:auto;margin:20px auto 0;border:7px solid #151515;border-radius:28px}
+.hwq{padding-bottom:70px}
+@media(min-width:900px){.hw ol{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 50px;padding-top:80px}.hwt{min-height:230px}.hw li img{margin-left:0;width:100%}}
+#hd .chs,#hd .cnt{display:none}
+</style>
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
 <div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
 
@@ -975,14 +1455,17 @@ const P=[
 ];
 const card=p=>`<a class="card" href="#p-${p.id}"><div class="im"><img src="${I(p.cover)}" alt="${esc(p.t)} 완성 사진" loading="lazy" decoding="async"><div class="tg">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div><h3>${esc(p.t)}</h3><p>${esc(p.s)}</p></a>`;
 
-/* hero */
-const H=[['chilgok-01','칠곡 부영E그린타운'],['wolbae-16','대구 월배아이파크'],['marble-13','대구 아파트 마블 욕실'],['sangju-27','상주 냉림동']];
-const sl=document.getElementById('slides'),dots=document.getElementById('dots'),cap=document.getElementById('cap');
-sl.innerHTML=H.map(([f,n],i)=>`<div class="sl${i?'':' on'}"><img src="${I(f)}" alt="${esc(n)} 완성 욕실" ${i?'loading="lazy"':''}></div>`).join('');
-dots.innerHTML=H.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
-let hi=0;const setH=i=>{[...sl.children].forEach((e,j)=>e.classList.toggle('on',j===i));[...dots.children].forEach((e,j)=>e.classList.toggle('on',j===i));cap.innerHTML=`<span class="sf">after ..</span><b>${esc(H[i][1])}</b>`};
-setH(0);
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{hi=(hi+1)%H.length;setH(hi)},5200);
+/* 설 연휴가 끝나면(2027-02-10) 마감 안내는 저절로 사라짐 */
+if(Date.now()>=Date.parse('2027-02-10T00:00:00+09:00'))['full','full2'].forEach(k=>document.getElementById(k).remove());
+/* hero: 안심프로세스 영상 + 작게 흘러가는 완성 사진 */
+{const sp=document.getElementById('sp'),it=document.getElementById('in'),im=[...document.querySelectorAll('#si img')],lb=document.querySelector('#si em'),li=[...document.querySelectorAll('#sq li')];let k=0,T=0,vis=false;
+ const ds=[...document.querySelectorAll('.qd s')];let t=0,q=0;
+ const L=()=>{q=(q+1)%li.length;[li,ds].forEach(a=>a.forEach((e,i)=>e.classList.toggle('on',i===q)))},R=()=>{const p=im[k%im.length];k++;const n=im[k%im.length];im.forEach(e=>e.classList.remove('pv'));p.classList.replace('on','pv');n.classList.add('on');lb.innerHTML=`<small>${n.dataset.n}</small><strong>약 ${n.dataset.p}만원</strong>`},step=()=>{t++%2?L():R()};
+ ds[0].classList.add('on');
+ li[0].classList.add('on');
+ const run=()=>{clearInterval(T);if(vis&&!it.isConnected&&!RM)T=setInterval(step,1600)},end=()=>{it.remove();sp.classList.add('rdyx');run()};
+ if(RM||scrollY>200)end();else{it.addEventListener('click',end);it.addEventListener('animationend',e=>{if(e.animationName.startsWith('inl'))end()})}
+ new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;document.body.classList.toggle('onav',vis);run()},{threshold:.3}).observe(sp)}
 
 /* hero cafe notifications */
 const NT=[['자유수다방 · 2026.11.30','셀인에서 유명한 목수 조심하세요!','가견적보다 <mark>300만 원 추가</mark> 청구',1819315],
@@ -1006,7 +1489,7 @@ const keep=`<p class="sf ey rv">after service ..</p><h2 class="h2 rv d1" style="
 const N2=n=>String(n).padStart(2,'0');
 const ST={
  price:{t:'금액이 처음부터 보여요',s:'3D 견적요청서 · 꼼꼼한 견적서 · 2차 견적 확정',cards:[1,2,3,4,5,6,7,8].map(i=>'price-'+N2(i))},
- boss:{t:'상담한 대표가 직접 시공해요',s:'영업 따로, 시공 따로가 아니에요',cards:[1,2,3,4,5,6,7].map(i=>'boss-'+N2(i))},
+ boss:{t:'상담한 대표가 현장까지 책임져요',s:'영업 따로, 시공 따로가 아니에요',cards:[1,2,3,4,5,6,7].map(i=>'boss-'+N2(i))},
  live:{t:'공사 중에도 폰으로 다 보여요',s:'공사 현황 실시간 공유 링크',cards:[1,3,4,5,6,7,8,10,11].map(i=>'livec-'+N2(i))},
  basic:{t:'기본은 당연히 지켜요',s:'방수 세 번 · 레이저 기준선 · 졸리컷',cards:['why-10','why-11']},
  tile:{t:'끝나도 책임져요',s:'남은 새 타일 2년 보관 · 1년 A/S',cards:[1,2,3,4,5,6,7,8].map(i=>'tile-keep-'+N2(i))}};
@@ -1018,11 +1501,11 @@ const SX={
   ['계약 전에 폰으로 먼저 보세요','전화번호 없이, 3D로 욕실을 고르는 대로 예상 금액이 바로 나와요.','price-05'],
   ['견적서는 한 줄 한 줄','공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.','price-06'],
   ['현장 보고 정한 2차 견적 = 최종 금액*','대표가 현장에서 변수를 미리 확인하고, 2차 견적서 금액 그대로 공사해요.','price-07']]},
- boss:{no:'03',h:'상담한 대표가<br>직접 시공해요',l:'영업하는 사람 따로, 시공하는 사람 따로? *904는 상담한 대표가 현장까지 맡아요.*',x:['90년대생이 시공하는 요즘공사','30대 공동대표 3명'],pf:'',s:[
-  ['상담 온 대표가 직접 붙여요','동식 · 희태 · 성욱, 공동대표 셋이 지금도 현장에서 직접 시공해요.','boss-04'],
-  ['대부분 공정은 저희가 직접','철거 · 방수 · 타일은 직접 하고, 나머지도 오래 손발 맞춘 협력사만 들어와요.','boss-05'],
+ boss:{no:'03',h:'상담한 대표가<br>현장까지 책임져요',l:'영업하는 사람 따로, 시공하는 사람 따로? *904는 상담한 대표가 현장까지 맡아요.*',x:['90년대생이 시공하는 요즘공사','30대 공동대표 3명'],pf:'',s:[
+  ['상담 온 대표가 현장까지 책임져요','동식 · 희태 · 성욱, 공동대표 셋이 지금도 현장에서 직접 시공해요.','boss-04'],
+  ['대부분 공정은 저희가 직접','철거 · 방수 · 타일은 직접 하고, 나머지도 오래 손발 맞춘 협력팀만 들어와요.','boss-05'],
   ['인테리어 업체들도 타일은 904에','업체 현장에서 손이 검증된 팀이 이제 고객님 집에 직접 가요.','boss-06']]},
- live:{no:'02',h:'공사 중에도<br>폰으로 다 보여요',l:'"오늘 작업은 했나?" 물어볼 필요 없어요. *카톡으로 받은 링크 하나면 돼요.*',x:['앱 설치 · 회원가입 없음'],pf:'browndot',s:[
+ live:{no:'02',h:'공사 중에도<br>폰으로 다 보여요',l:'카톡 사진 몇 장으로 끝내지 않아요. *우리 집 전용 페이지에 처음부터 끝까지 남겨요.*',x:['진행률 · 일정 · 사진 · 자재','앱 설치 · 회원가입 없음'],pf:'browndot',s:[
   ['지금 몇 % 왔는지 색으로 한눈에','시작은 주황, 본 공사는 파랑, 마무리는 초록. 끝나면 공사 완료로 바뀌어요.','livec-04'],
   ['작업하는 날마다 아침 · 점심 · 저녁 사진','시간대별로 정리돼서, 멀리 계셔도 현장에 와 있는 것처럼 보여요.','livec-07'],
   ['무슨 자재가 몇 개 들어갔는지까지','타일 박스 수, 접착제, 배수구까지 실제로 쓴 내역을 그대로 보여드려요.','livec-08']]},
@@ -1030,7 +1513,7 @@ const SX={
   ['남은 새 타일, 2년 동안 보관해요','공사 끝나고 남은 새 타일을 버리지 않고, 우리 집 이름표를 붙여 904 창고에 보관해요.','tile-keep-06'],
   ['문제가 생기면 그 타일로 고쳐요','카톡에 사진 한 장 보내면, 보관한 그 타일을 꺼내 와서 티 안 나게 보수해요.','tile-keep-07'],
   ['품번 · 로트 · 줄눈 색까지 기록','방수 사진까지 남겨 두니, 시간이 지나도 같은 자재로 맞출 수 있어요.','card-03']]}};
-const CHL=[['price','01','추가금 0원'],['live','02','하루 3번 현장 공유'],['boss','03','대표가 현장에 직접'],['tile','04','타일 2년 보관']];
+const CHL=[['price','01','추가금 0원'],['live','02','우리 집 전용 페이지'],['boss','03','대표가 현장에 직접'],['tile','04','타일 2년 보관']];
 const QC=[];const CTA=['price-08','boss-07','tile-keep-08'];
 const TEAM={boss:{3:[['team-card-01','동식 · 희태 · 성욱, 904 공동대표 셋이 직접 갑니다'],['team-card-02','904 공동대표들이 현장마다 싣고 다니는 장비',1000]]}};
 const wordz=t=>{let n=0;const ch=x=>x.split('<br>').map(l=>[...l].map(c=>`<span class="tc" style="--i:${n++}">${c}</span>`).join('')).join('<br>');
@@ -1047,13 +1530,13 @@ const CH=[
  {id:'during',dk:1,tag:'공사 중',short:'대표가 오고, 폰으로',h:'대표가 오고, 폰으로 보여요',body:sx('live')+sx('boss')+basicL},
  {id:'after',dk:0,tag:'공사 후',short:'끝나도 904는 남아요',h:'끝나도 904는 남아요',body:sx('tile')}];
 document.getElementById('jrny').innerHTML=CH.map(c=>`<section class="ch${c.dk?' dk':''}" id="ch-${c.id}"><div class="w"><div class="chh"><small class="rv">${c.tag}</small><h2 class="rv d1">${c.h}</h2></div>${c.body}</div></section>`).join('')+'<p class="w" style="font-size:13px;color:var(--mute);padding-top:14px;padding-bottom:14px;margin:0 auto">* 현장에서 특별한 변수가 생긴 경우는 예외</p>';
-const HD=[['price',1,'고객 안심 01 · 시공 전'],['live',1,'고객 안심 02 · 시공 중'],['boss',1,'고객 안심 03 · 시공 중'],['tile',1,'고객 안심 04 · 시공 후']];
-const IMP={price:['wolbae-16','시공 전','"견적보다 300만 원<br>더 나왔다고요?"','904는 추가금','0원','예상 견적부터 보여드리고, 2차 견적 확정 후엔 추가금이 없어요.','-3000000'],
- live:['dongil-13','시공 중','"오늘 작업은 했나,<br>전화해야 알 수 있나요?"','현장 사진은','하루 3번','아침 · 점심 · 저녁, 현장 사진이 먼저 갑니다.','3'],
- boss:['team-02','시공 중','"계약은 사장님,<br>시공은 처음 보는 사람?"','904 현장엔','대표가 직접','상담한 대표 3명이 현장을 직접 맡고, 904 시공팀이 함께 붙입니다. 하청 없이요.',''],
+const HD=[['price',1,'안심프로세스 01 · 시공 전'],['live',1,'안심프로세스 02 · 시공 중'],['boss',1,'안심프로세스 03 · 시공 중'],['tile',1,'안심프로세스 04 · 시공 후']];
+const IMP={price:['chilgok-16','시공 전','"견적보다 300만 원<br>더 나왔다고요?"','904는 추가금','0원','1차는 3D로 디자인과 예상 금액을 다 보여드리고, 2차 견적 확정 후엔 추가금이 없어요.','-3000000'],
+ live:['dongil-13','시공 중','"카톡 사진 몇 장이<br>공사 보고 전부예요?"','904는 우리 집','전용 페이지','진행률 · 일정 · 아침 점심 저녁 사진까지, 한 페이지로 철저하게 관리해요.',''],
+ boss:['team-02','시공 중','"계약은 사장님,<br>시공은 처음 보는 사람?"','904 현장엔','대표가 직접','상담한 대표 3명이 현장을 직접 맡고, 하청 없이 904 직원과 손발 맞춘 협력팀만 갑니다.',''],
  tile:['sangju-27','시공 후','"같은 타일이 없어서<br>벽 전체를 다시?"','남은 타일은','2년 보관','무상 A/S는 1년, 남은 타일은 904 창고에 2년. 보수할 땐 그 타일 그대로 씁니다.','2']};
 const VID={};
-const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;const qn=[...q.replace(/<br>/g,'')].length;return `<div class="imp" data-k="${k}" style="--hd:${(250+qn*38+150)}ms">${VID[k]?`<video src="img/${VID[k]}.mp4" poster="img/${VID[k]}-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>`:`<img src="${I(im)}" alt="" loading="lazy" decoding="async">`}<div class="imp-t w"><span class="ib">904 고객 안심 서비스 ${N2(no)} · ${ph}</span><p class="iq ty">${wordz(q)}</p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
+const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;const qn=[...q.replace(/<br>/g,'')].length;return `<div class="imp" data-k="${k}" style="--hd:${(250+qn*38+150)}ms">${VID[k]?`<video src="img/${VID[k]}.mp4" poster="img/${VID[k]}-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>`:`<img src="${I(im)}" alt="" loading="lazy" decoding="async">`}<div class="imp-t w"><span class="ib">904 안심프로세스 ${N2(no)} · ${ph}</span><p class="iq ty">${wordz(q)}</p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
 document.getElementById('hd').innerHTML=HD.map(([k,dk,tag])=>`<section class="ch${dk?' dk':''}" id="hd-${k}">${imp(k)}<div class="w">${sx(k)}</div></section>`).join('')+`<section id="hd-basic" style="padding:clamp(40px,6vw,70px) 0"><div class="w">${basicL.replace('class="basic rv"','class="basic rv lt"')}<p style="font-size:13px;color:var(--mute);margin:14px 0 0">* 현장에서 특별한 변수가 생긴 경우는 예외</p></div></section>`;
 
 
@@ -1078,7 +1561,7 @@ const BAP=P.filter(p=>p.b.length),batr=document.getElementById('batr');
 batr.innerHTML=BAP.map(p=>bai(p,0)).join('')+BAP.map(p=>bai(p,1)).join('');
 const baSp=()=>{batr.style.animationDuration=(BAP.length*(Math.min(innerWidth*.8,560)+18)/42)+'s'};baSp();addEventListener('resize',baSp);
 /* subway line: whole-page progress with a stop for each chapter */
-const SUBL={home:[['top','시작'],['hd-team','대표'],['hd-q','고민'],['anshim','고객 안심 서비스'],['hd-3d','3D로 먼저 보기'],['hd-price','01 추가금 0원'],['hd-live','02 하루 3번 현장 공유'],['hd-boss','03 대표가 현장에 직접'],['hd-tile','04 타일 2년 보관'],['ba','시공 전후'],['foot','상담 · 견적']],
+const SUBL={home:[['top','시작'],['hd-brand','904의 뜻'],['hd-team','대표 셋'],['ba','시공 전후'],['hd-q','고민'],['anshim','안심프로세스'],['hd-price','01 추가금 0원'],['hd-live','02 우리 집 전용 페이지'],['hd-boss','03 대표가 현장에 직접'],['hd-tile','04 타일 2년 보관'],['hd-3d','1차 견적'],['foot','상담 · 견적']],
  about:[['top','시작'],...CH.map(c=>['ch-'+c.id,c.tag+' · '+c.short]),['foot','상담 · 견적']]};
 const sub=document.getElementById('sub');let SC=null,spos=[],scur=-1,lbT=0;
 const subEl=id=>id==='top'?document.querySelector('.view.cur'):id==='foot'?document.querySelector('footer'):document.getElementById(id);
@@ -1101,7 +1584,7 @@ document.querySelectorAll('video').forEach(v=>{v.muted=true;ioV.observe(v)});
 const jump=id=>{const t=document.getElementById(id);if(!t)return;const y=t.getBoundingClientRect().top+scrollY-70;if(LN)LN.scrollTo(y,{duration:1.2});else scrollTo({top:y,behavior:RM?'auto':'smooth'})};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();jump(a.dataset.go)});
 /* chapter rail (right side on PC, bottom pill on phone) */
-const RL={home:[['hd-q','고민','이런 글, 오늘도'],['anshim','안심','고객 안심 서비스'],['hd-3d','3D','3D로 먼저 보기'],['hd-price','01','추가금 0원'],['hd-live','02','하루 3번 현장 공유'],['hd-boss','03','대표가 현장에 직접'],['hd-tile','04','타일 2년 보관'],['hd-basic','기본','기본은 당연히']],
+const RL={home:[['hd-q','고민','이런 글, 오늘도'],['anshim','안심','안심프로세스'],['hd-3d','3D','3D로 먼저 보기'],['hd-price','01','추가금 0원'],['hd-live','02','우리 집 전용 페이지'],['hd-boss','03','대표가 현장에 직접'],['hd-tile','04','타일 2년 보관'],['hd-basic','기본','기본은 당연히']],
  about:CH.map(c=>['ch-'+c.id,c.tag,c.short])};
 const rail=document.getElementById('rail'),rlist=document.getElementById('rlist'),rpill=document.getElementById('rpill');
 let RC=null,rcur=-1;
@@ -1120,7 +1603,7 @@ addEventListener('resize',railS);
 document.addEventListener('click',e=>{const a=e.target.closest('.chs a');if(!a)return;e.preventDefault();const t=document.querySelector(`.view.cur .wx[data-k="${a.dataset.k}"]`);if(!t)return;const y=t.getBoundingClientRect().top+scrollY-90;if(LN)LN.scrollTo(y,{duration:1.2});else scrollTo({top:y,behavior:RM?'auto':'smooth'})});
 rlist.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();rail.classList.remove('op');rpill.setAttribute('aria-expanded','false');jump(a.getAttribute('href').slice(1))});
 rpill.addEventListener('click',()=>{const o=rail.classList.toggle('op');rpill.setAttribute('aria-expanded',o)});
-const drawStory=k=>{const st=ST[k],i=ORD.indexOf(k),nk=ORD[(i+1)%ORD.length],n=ST[nk];document.getElementById('storyv').innerHTML=`<div class="sv"><div class="svh"><span class="crumb"><a href="#home">홈</a> / <a href="#about">904 소개</a> / ${st.t}</span><h1>${st.t}</h1><p>${st.s}</p></div><div class="list">${st.cards.map((f,j)=>`<img class="rv" src="${I(f)}" alt="${st.t} 카드 ${j+1}/${st.cards.length}" loading="lazy" decoding="async">`).join('')}</div><div class="nx"><a class="g" href="#quote"><span>3D로 견적 받아 보기<small>예상 금액 바로 확인</small></span>→</a><a href="#why-${nk}"><span><small>다음 이유</small>${n.t}</span>→</a><a href="#about"><span><small>처음으로</small>904 소개로 돌아가기</span>↩</a></div></div>`};
+const drawStory=k=>{const st=ST[k],i=ORD.indexOf(k),nk=ORD[(i+1)%ORD.length],n=ST[nk];document.getElementById('storyv').innerHTML=`<div class="sv"><div class="svh"><span class="crumb"><a href="#home">홈</a> / <a href="#about">안심프로세스</a> / ${st.t}</span><h1>${st.t}</h1><p>${st.s}</p></div><div class="list">${st.cards.map((f,j)=>`<img class="rv" src="${I(f)}" alt="${st.t} 카드 ${j+1}/${st.cards.length}" loading="lazy" decoding="async">`).join('')}</div><div class="nx"><a class="g" href="#quote"><span>3D로 견적 받아 보기<small>예상 금액 바로 확인</small></span>→</a><a href="#why-${nk}"><span><small>다음 이유</small>${n.t}</span>→</a><a href="#about"><span><small>처음으로</small>904 소개로 돌아가기</span>↩</a></div></div>`};
 const est=`<div class="es"><img class="rv" src="img/card-06.jpg" alt="공정별·욕실마다 따로 정리한 904 견적서 카드" loading="lazy" decoding="async"><div class="rv d1"><span class="chip">꼼꼼한 견적서</span><h2>견적서는<br><span class="u">한 줄 한 줄</span></h2><p class="lead">공정별 · 욕실마다 따로, 추가 항목도 한 줄씩. 빠진 항목이 없어야 추가금도 없어요.</p></div></div>`;
 ['est2'].forEach(k=>document.getElementById(k).innerHTML=est);
 /* works grid */
@@ -1130,7 +1613,7 @@ document.getElementById('cnt').textContent='현장이 끝날 때마다 계속 �
 
 
 /* craft */
-const C=[['철거','gyeongju-04','기존 타일과 바닥을 걷어내고 바탕·배관 상태를 직접 확인해요. 철거는 직접 하거나 손발 맞춘 협력사만 들어옵니다.','덧방이면 철거 없이 3~5일'],['방수','dongil-01','액방 → 도막 1차 → 도막 2차. 한 단계씩 굳힌 뒤 넘어가고, 물 닿는 벽 아래쪽까지 올려 바릅니다.','타일 붙이면 다시는 못 보는 곳'],['기준선','dongil-07','타일 붙이기 전 레이저로 수평·수직선을 먼저 잡아요. 수전 위치와 타일 나누는 자리도 이때 맞춰 둡니다.','줄눈이 끝까지 맞는 이유'],['타일','dongil-13','600각 이상 큰 타일은 에폭시로 단단히 붙이고, 모든 이음새에 평탄클립을 끼워 단차를 없애요.','600×1200은 줄눈이 덜 보이게 가로로'],['젠다이 · 파티션','dongil-18','블록을 쌓아 젠다이와 파티션을 만들고, 모서리는 졸리컷으로 칼같이 마감합니다. 600각 이상이면 졸리컷이 기본이에요.','줄눈 라인은 젠다이 윗면 기준'],['도기 · 마감','chilgok-16','돔천장 · 도기 · 수전 · 악세사리까지 달고, 줄눈과 실리콘으로 마무리해요. 사람이 사는 집이면 보양부터 꼼꼼히.','샤워 선반 빼고 악세사리 기본 포함']];
+const C=[['철거','gyeongju-04','기존 타일과 바닥을 걷어내고 바탕·배관 상태를 직접 확인해요. 철거는 직접 하거나 손발 맞춘 협력팀만 들어옵니다.','덧방이면 철거 없이 3~5일'],['방수','dongil-01','액방 → 도막 1차 → 도막 2차. 한 단계씩 굳힌 뒤 넘어가고, 물 닿는 벽 아래쪽까지 올려 바릅니다.','타일 붙이면 다시는 못 보는 곳'],['기준선','dongil-07','타일 붙이기 전 레이저로 수평·수직선을 먼저 잡아요. 수전 위치와 타일 나누는 자리도 이때 맞춰 둡니다.','줄눈이 끝까지 맞는 이유'],['타일','dongil-13','600각 이상 큰 타일은 에폭시로 단단히 붙이고, 모든 이음새에 평탄클립을 끼워 단차를 없애요.','600×1200은 줄눈이 덜 보이게 가로로'],['젠다이 · 파티션','dongil-18','블록을 쌓아 젠다이와 파티션을 만들고, 모서리는 졸리컷으로 칼같이 마감합니다. 600각 이상이면 졸리컷이 기본이에요.','줄눈 라인은 젠다이 윗면 기준'],['도기 · 마감','chilgok-16','돔천장 · 도기 · 수전 · 악세사리까지 달고, 줄눈과 실리콘으로 마무리해요. 사람이 사는 집이면 보양부터 꼼꼼히.','샤워 선반 빼고 악세사리 기본 포함']];
 const stk=document.getElementById('stk'),stn=document.getElementById('stn'),steps=document.getElementById('steps');
 stk.insertAdjacentHTML('afterbegin',C.map(([t,f],i)=>`<img src="${I(f)}" alt="${esc(t)} 공정 사진" class="${i?'':'on'}" loading="lazy" decoding="async">`).join(''));
 steps.innerHTML=C.map(([t,,d,g],i)=>`<div class="sp${i?'':' on'}" data-i="${i}"><small class="sf">step ${String(i+1).padStart(2,'0')} ..</small><h3>${esc(t)}</h3><p>${esc(d)}</p><span class="tg">${esc(g)}</span></div>`).join('');
@@ -1181,16 +1664,17 @@ const drawDet=p=>{const k=P.indexOf(p),pv=P[(k+P.length-1)%P.length],nx=P[(k+1)%
  det.innerHTML=`<header class="ph" style="height:72svh"><img src="${I(p.cover)}" alt="${esc(p.t)} 대표 사진"><div class="w"><span class="crumb"><a href="#home">홈</a> / <a href="#works">시공사례</a> / ${esc(p.t)}</span><h1><span><i>${esc(p.t)}</i></span></h1><p>${esc(p.s)}</p></div></header><div class="w"><div class="inf rv">${p.info.map(([k,v])=>`<div><small>${esc(k)}</small><b>${esc(v)}</b></div>`).join('')}</div><p class="ovd rv">${esc(p.d)}</p>${gal('before ..',p.b)}${gal('process ..',p.p)}${gal('after ..',p.a)}<div class="ovc rv"><b>이런 욕실, 우리 집에도 가능할까요?</b><a class="btn g" href="#quote">3D로 견적 보기</a></div><div class="pn2"><a class="btn" href="#p-${pv.id}">← ${esc(pv.t)}</a><a class="btn k" href="#p-${nx.id}">${esc(nx.t)} →</a></div></div>`};
 
 /* router */
-const V=['home','about','works','craft','price','faq','quote'];
-function route(){let h=location.hash.slice(1)||'home',v=h,m=h.match(/^p-(\w+)$/),p=m&&P.find(x=>x.id===m[1]),wm=h.match(/^why-(\w+)$/);
+const V=['home','about','our','how','works','craft','price','faq','quote'];
+function route(){let h=location.hash.slice(1).replace(/^price$/,'quote')||'home',v=h,m=h.match(/^p-(\w+)$/),p=m&&P.find(x=>x.id===m[1]),wm=h.match(/^why-(\w+)$/);
  if(p){v='detail';drawDet(p)}else if(wm&&ST[wm[1]]){v='story';drawStory(wm[1])}else if(!V.includes(h))v='home';
  document.querySelectorAll('.view').forEach(e=>e.classList.toggle('cur',e.dataset.v===v));
- const act=p?'works':v==='story'?'about':v;
+ const act=p?'works':v==='story'||v==='craft'?'about':v;
  menu.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+act)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  menu.classList.remove('op');mb.setAttribute('aria-expanded','false');
  if(LN)LN.scrollTo(0,{immediate:true,force:true});window.scrollTo(0,0);requestAnimationFrame(()=>{obs();onS();setRail(v);setSub(v)});
  if(v==='quote'){location.replace('/904-request/customer/?from=home');return}
- document.title=(v==='story'?ST[wm[1]].t+' · ':p?p.t+' 시공사례 · ':v==='home'?'':({about:'904 소개',works:'시공사례',craft:'공정',price:'금액',faq:'자주 묻는 질문',quote:'견적요청'}[v])+' · ')+'904BATH 욕실 리모델링';}
+ document.title=(v==='story'?ST[wm[1]].t+' · ':p?p.t+' 시공사례 · ':v==='home'?'':({about:'904 안심프로세스',our:'904 이야기',how:'3D 견적 안내',works:'시공사례',craft:'공정',price:'금액',faq:'자주 묻는 질문',quote:'견적요청'}[v])+' · ')+'904BATH 욕실 리모델링';}
+document.querySelectorAll('#hd>section').forEach((e,i)=>{if(i>3)return;const a=document.createElement('a');a.className='btn hdm';a.href='#about';a.textContent='자세히 보기 →';a.onclick=v=>{v.preventDefault();location.hash='about';setTimeout(()=>{const t=document.querySelectorAll('#jrny .wxs')[i];if(!t)return;const y=t.getBoundingClientRect().top+scrollY-90;LN?LN.scrollTo(y,{immediate:true,force:true}):scrollTo(0,y)},500)};(e.querySelector(':scope>.w')||e).appendChild(a)});
 addEventListener('hashchange',route);route();
 }
 </script>
