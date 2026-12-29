@@ -218,7 +218,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
       <a class="q1" href="#anshim" data-go="anshim"><b>904 안심프로세스</b><ul id="sq"><li><small>2차 견적 확정 후<br>추가금</small><strong class="n">0원</strong></li><li><small>카톡 말고<br>우리 집만의</small><strong>전용<br>페이지</strong></li><li><small>상담부터<br>현장까지</small><strong>대표가<br>직접</strong></li><li><small>공사 끝나도<br>책임지려고<br>남은 타일</small><strong>2년<br>보관</strong></li></ul><span class="qd" aria-hidden="true"><s></s><s></s><s></s><s></s></span><i>자세히 보기 →</i></a>
       <a class="q2" href="#quote"><span class="qi" id="si"><img src="img/st-23.jpg" alt="" data-n="크림 베이지" data-p="331" class=on><img src="img/st-19.jpg" alt="" data-n="딥그린 쪽타일" data-p="389"><img src="img/st-20.jpg" alt="" data-n="아이보리 · 우드" data-p="414"><img src="img/st-22.jpg" alt="" data-n="흰 대리석" data-p="435"><img src="img/st-18.jpg" alt="" data-n="베이지 투톤" data-p="491"><em><small>크림 베이지</small><strong>약 331만원</strong></em></span><b>1차 견적,<br>직접 뽑아보세요</b><p>3D로 고르면 예상 금액이 바로<u>덧방 기준 예시 · 부가세 별도</u></p><i>지금 뽑아보기 →</i></a>
     </div>
-    <div id="in" aria-hidden="true"><b><span class="c1"><i style="--i:0">장</i><i style="--i:1">담</i><i style="--i:2">합</i><i style="--i:3">니</i><i style="--i:4">다</i><i style="--i:5">.</i></span><span class="c2"><span>이런 욕실 업체,</span><span><u>처음</u> 보실 겁니다</span></span></b></div>
+    <div id="in" aria-hidden="true"><b><span class="c1"><i style="--i:0">장</i><i style="--i:1">담</i><i style="--i:2">합</i><i style="--i:3">니</i><i style="--i:4">다</i><i style="--i:5">.</i></span><span class="c2"><span><i style="--n:0">이</i><i style="--n:1">런</i> <i style="--n:3">욕</i><i style="--n:4">실</i> <i style="--n:6">업</i><i style="--n:7">체</i><i style="--n:8">,</i></span><span><u><i style="--n:11">처</i><i style="--n:12">음</i></u> <i style="--n:14">보</i><i style="--n:15">실</i> <i style="--n:17">겁</i><i style="--n:18">니</i><i style="--n:19">다</i></span></span></b></div>
   </div>
 </header>
 <section class="hbr" id="hd-brand" aria-label="904 이름의 뜻"><div class="w">
@@ -1508,6 +1508,15 @@ body.q9o{overflow:hidden}
 #in .c2>span{animation-delay:2.05s}#in .c2>span+span{animation-delay:2.45s}#in u{animation-delay:2.9s}
 #in.mv .c1{visibility:visible;animation:c1o .28s cubic-bezier(.4,0,.8,.6) forwards}
 @media(min-width:900px){#in>b{padding:0 max(40px,calc((100vw - 1200px)/2)) 4cqh}#in .c1,#in .c2{left:auto}}
+
+/* 밑 두 줄은 타이핑 */
+#in .c2>span,#in .c2>span+span{animation:none}
+#in .c2 i{font-style:normal;animation:ty9 .1s calc(1.95s + var(--n)*.085s) linear both}@keyframes ty9{0%{opacity:0;box-shadow:.09em 0 0 0 var(--g)}1%,99%{opacity:1;box-shadow:.09em 0 0 0 var(--g)}100%{opacity:1;box-shadow:.09em 0 0 0 transparent}}
+#in u{animation-delay:3.75s}
+#in u{background-image:linear-gradient(var(--g),var(--g))!important;background-repeat:no-repeat;animation:u9t .35s 3.85s cubic-bezier(.2,.8,.2,1) both!important}
+@keyframes u9t{from{background-size:0 .13em}to{background-size:100% .13em}}
+#in u{background-position:0 96%}
+#in u{box-shadow:none!important}#in.mv .c2 i,#in.mv u{animation:none!important}
 </style>
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
 <div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
@@ -1550,7 +1559,7 @@ if(Date.now()>=Date.parse('2027-02-10T00:00:00+09:00'))['full','full2'].forEach(
  const run=()=>{clearInterval(T);if(vis&&!it.isConnected&&!RM)T=setInterval(step,1600)},end=()=>{it.remove();sp.classList.add('rdyx','fst');run()};
  if(RM||scrollY>200)end();else{it.addEventListener('click',end);const fin=()=>{sp.classList.remove('mvd');end()};
  setTimeout(()=>{if(!it.isConnected)return;const H=[...sp.querySelectorAll('h1>span')],Z=[...it.querySelectorAll('.c2>span')];sp.classList.add('nh','mvd','rdyx','fst');it.classList.add('mv');let last;
-  Z.forEach((z,n)=>{const p=z.getBoundingClientRect(),q=H[n].getBoundingClientRect();z.style.animation='none';const X=q.left-p.left,Y=q.top-p.top,s=q.width/p.width,E=`translate(${X}px,${Y}px) scale(${s})`,ez='cubic-bezier(.6,0,.2,1)';last=z.animate(n?[{transform:'none',easing:ez},{transform:`translate(${X}px,${Y+q.height*1.25}px) scale(${s})`,offset:.62,easing:'cubic-bezier(.3,0,.2,1)'},{transform:E}]:[{transform:'none',easing:ez},{transform:E,offset:.55},{transform:E}],{duration:950,fill:'forwards'})});last.onfinish=fin},4400)}
+  Z.forEach((z,n)=>{const p=z.getBoundingClientRect(),q=H[n].getBoundingClientRect();z.style.animation='none';const X=q.left-p.left,Y=q.top-p.top,s=q.width/p.width,E=`translate(${X}px,${Y}px) scale(${s})`,ez='cubic-bezier(.6,0,.2,1)';last=z.animate(n?[{transform:'none',easing:ez},{transform:`translate(${X}px,${Y+q.height*1.25}px) scale(${s})`,offset:.62,easing:'cubic-bezier(.3,0,.2,1)'},{transform:E}]:[{transform:'none',easing:ez},{transform:E,offset:.55},{transform:E}],{duration:950,fill:'forwards'})});last.onfinish=fin},4900)}
  new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;document.body.classList.toggle('onav',vis);run()},{threshold:.3}).observe(sp)}
 
 /* hero cafe notifications */
