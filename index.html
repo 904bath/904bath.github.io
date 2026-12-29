@@ -1425,6 +1425,13 @@ nav .cb{animation:none!important}
 .hwq{padding-bottom:70px}
 @media(min-width:900px){.hw ol{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 50px;padding-top:80px}.hwt{min-height:230px}.hw li img{margin-left:0;width:100%}}
 #hd .chs,#hd .cnt{display:none}
+
+/* 막대 누르기 쉽게 */
+.qd{margin:0;padding:18px 0;cursor:pointer;touch-action:manipulation}.qd s{height:6px}
+/* 구간 사이 여백 고르게 */
+#hd-q{padding:0}#hd-q>.w{padding-top:clamp(20px,5vw,70px);padding-bottom:clamp(52px,7vw,100px)}
+#ba{padding-top:clamp(56px,7vw,110px);padding-bottom:clamp(34px,4vw,60px)}
+@media(max-width:860px){#anshim{padding-top:56px;padding-bottom:56px}#hd-basic{padding-top:10px!important;padding-bottom:20px!important}#hd-3d{padding-top:44px;padding-bottom:52px}}
 </style>
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
 <div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
@@ -1459,9 +1466,10 @@ const card=p=>`<a class="card" href="#p-${p.id}"><div class="im"><img src="${I(p
 if(Date.now()>=Date.parse('2027-02-10T00:00:00+09:00'))['full','full2'].forEach(k=>document.getElementById(k).remove());
 /* hero: 안심프로세스 영상 + 작게 흘러가는 완성 사진 */
 {const sp=document.getElementById('sp'),it=document.getElementById('in'),im=[...document.querySelectorAll('#si img')],lb=document.querySelector('#si em'),li=[...document.querySelectorAll('#sq li')];let k=0,T=0,vis=false;
- const ds=[...document.querySelectorAll('.qd s')];let t=0,q=0;
+ const ds=[...document.querySelectorAll('.qd s')];let t=0,q=0,hold=0;
  const L=()=>{q=(q+1)%li.length;[li,ds].forEach(a=>a.forEach((e,i)=>e.classList.toggle('on',i===q)))},R=()=>{const p=im[k%im.length];k++;const n=im[k%im.length];im.forEach(e=>e.classList.remove('pv'));p.classList.replace('on','pv');n.classList.add('on');lb.innerHTML=`<small>${n.dataset.n}</small><strong>약 ${n.dataset.p}만원</strong>`},step=()=>{t++%2?L():R()};
  ds[0].classList.add('on');
+ const qd=document.querySelector('.qd');qd.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const b=qd.getBoundingClientRect(),n=Math.max(0,Math.min(li.length-1,Math.floor((e.clientX-b.left)/b.width*li.length)));q=(n+li.length-1)%li.length;L();t=0;clearInterval(T);clearTimeout(hold);hold=setTimeout(()=>run(),6000)});
  li[0].classList.add('on');
  const run=()=>{clearInterval(T);if(vis&&!it.isConnected&&!RM)T=setInterval(step,1600)},end=()=>{it.remove();sp.classList.add('rdyx');run()};
  if(RM||scrollY>200)end();else{it.addEventListener('click',end);it.addEventListener('animationend',e=>{if(e.animationName.startsWith('inl'))end()})}
