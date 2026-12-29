@@ -1501,6 +1501,13 @@ body.q9o{overflow:hidden}
 @media(min-width:900px){#in .c1,#in .c2{left:max(40px,calc((100vw - 1200px)/2))}}
 #sp.nh.fst .q2{animation-delay:.5s}#sp.nh.fst .q1>b{animation-delay:.75s}#sp.nh.fst:not(.cy) .q1 li.on small{animation-delay:1.05s}#sp.nh.fst:not(.cy) .q1 li.on strong{animation-delay:1.3s,1.65s}#sp.nh.fst .qd,#sp.nh.fst .q1>i{animation-delay:1.95s}
 #in .c1{animation-delay:3.15s}#in .c2>span{animation-delay:3.45s}#in .c2>span+span{animation-delay:3.8s}#in u{animation-delay:4.2s}
+/* 장담합니다 유지 → 밑에 이어서 적힘 → 올라갈 때 지워짐 */
+#in>b{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 20px 5cqh}
+#in .c1,#in .c2{position:relative;left:auto;top:auto;translate:none}
+#in .c1{animation:none;font-size:min(21vw,150px,26cqh)}#in .c2{margin-top:.62em;font-size:min(13.6vw,92px,16cqh)}
+#in .c2>span{animation-delay:2.05s}#in .c2>span+span{animation-delay:2.45s}#in u{animation-delay:2.9s}
+#in.mv .c1{visibility:visible;animation:c1o .28s cubic-bezier(.4,0,.8,.6) forwards}
+@media(min-width:900px){#in>b{padding:0 max(40px,calc((100vw - 1200px)/2)) 4cqh}#in .c1,#in .c2{left:auto}}
 </style>
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
 <div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
@@ -1543,7 +1550,7 @@ if(Date.now()>=Date.parse('2027-02-10T00:00:00+09:00'))['full','full2'].forEach(
  const run=()=>{clearInterval(T);if(vis&&!it.isConnected&&!RM)T=setInterval(step,1600)},end=()=>{it.remove();sp.classList.add('rdyx','fst');run()};
  if(RM||scrollY>200)end();else{it.addEventListener('click',end);const fin=()=>{sp.classList.remove('mvd');end()};
  setTimeout(()=>{if(!it.isConnected)return;const H=[...sp.querySelectorAll('h1>span')],Z=[...it.querySelectorAll('.c2>span')];sp.classList.add('nh','mvd','rdyx','fst');it.classList.add('mv');let last;
-  Z.forEach((z,n)=>{const p=z.getBoundingClientRect(),q=H[n].getBoundingClientRect();z.style.animation='none';const X=q.left-p.left,Y=q.top-p.top,s=q.width/p.width,E=`translate(${X}px,${Y}px) scale(${s})`,ez='cubic-bezier(.6,0,.2,1)';last=z.animate(n?[{transform:'none',easing:ez},{transform:`translate(${X}px,${Y+q.height*1.25}px) scale(${s})`,offset:.62,easing:'cubic-bezier(.3,0,.2,1)'},{transform:E}]:[{transform:'none',easing:ez},{transform:E,offset:.55},{transform:E}],{duration:950,fill:'forwards'})});last.onfinish=fin},5100)}
+  Z.forEach((z,n)=>{const p=z.getBoundingClientRect(),q=H[n].getBoundingClientRect();z.style.animation='none';const X=q.left-p.left,Y=q.top-p.top,s=q.width/p.width,E=`translate(${X}px,${Y}px) scale(${s})`,ez='cubic-bezier(.6,0,.2,1)';last=z.animate(n?[{transform:'none',easing:ez},{transform:`translate(${X}px,${Y+q.height*1.25}px) scale(${s})`,offset:.62,easing:'cubic-bezier(.3,0,.2,1)'},{transform:E}]:[{transform:'none',easing:ez},{transform:E,offset:.55},{transform:E}],{duration:950,fill:'forwards'})});last.onfinish=fin},4400)}
  new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;document.body.classList.toggle('onav',vis);run()},{threshold:.3}).observe(sp)}
 
 /* hero cafe notifications */
