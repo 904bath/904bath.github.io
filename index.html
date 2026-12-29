@@ -215,7 +215,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
   <div id="sp">
     <h1><span>이런 욕실 업체,</span> <span><u>처음</u> 보실 겁니다</span></h1>
     <div class="spl">
-      <a class="q1" href="#anshim" data-go="anshim"><b>904 안심프로세스</b><ul id="sq"><li><small>2차 견적 확정 후<br>추가금</small><strong class="n">0원</strong></li><li><small>카톡 말고<br>우리 집만의</small><strong>전용<br>페이지</strong></li><li><small>상담부터<br>현장까지</small><strong>대표가<br>직접</strong></li><li><small>공사 끝나도<br>책임지려고<br>남은 타일</small><strong>2년<br>보관</strong></li></ul><span class="qd" aria-hidden="true"><s></s><s></s><s></s><s></s></span><i>자세히 보기 →</i></a>
+      <a class="q1" href="#anshim" data-go="anshim"><b>904 안심프로세스</b><ul id="sq"><li><small>2차 견적 확정 후<br>추가금</small><strong class="n">0원</strong></li><li><small>카톡 말고<br>우리 집만의</small><strong>전용<br>페이지</strong></li><li><small>상담부터<br>현장까지</small><strong class="t3">대표 3명<br>직접</strong></li><li><small>공사 끝나도<br>책임지려고<br>남은 타일</small><strong>2년<br>보관</strong></li></ul><span class="qd" aria-hidden="true"><s></s><s></s><s></s><s></s></span><i>자세히 보기 →</i></a>
       <a class="q2" href="#quote"><span class="qi" id="si"><img src="img/st-23.jpg" alt="" data-n="크림 베이지" data-p="331" class=on><img src="img/st-19.jpg" alt="" data-n="딥그린 쪽타일" data-p="389"><img src="img/st-20.jpg" alt="" data-n="아이보리 · 우드" data-p="414"><img src="img/st-22.jpg" alt="" data-n="흰 대리석" data-p="435"><img src="img/st-18.jpg" alt="" data-n="베이지 투톤" data-p="491"><em><small>크림 베이지</small><strong>약 331만원</strong></em></span><b>1차 견적,<br>직접 뽑아보세요</b><p>3D로 고르면 예상 금액이 바로<u>덧방 기준 예시 · 부가세 별도</u></p><i>지금 뽑아보기 →</i></a>
     </div>
     <div id="in" aria-hidden="true"><b><span class="c1"><i style="--i:0">장</i><i style="--i:1">담</i><i style="--i:2">합</i><i style="--i:3">니</i><i style="--i:4">다</i><i style="--i:5">.</i></span><span class="c2"><span><i style="--n:0">이</i><i style="--n:1">런</i> <i style="--n:3">욕</i><i style="--n:4">실</i> <i style="--n:6">업</i><i style="--n:7">체</i><i style="--n:8">,</i></span><span><u><i style="--n:11">처</i><i style="--n:12">음</i></u> <i style="--n:14">보</i><i style="--n:15">실</i> <i style="--n:17">겁</i><i style="--n:18">니</i><i style="--n:19">다</i></span></span></b></div>
@@ -1543,6 +1543,9 @@ nav .b3{white-space:nowrap;flex:none}@media(max-width:374px){nav .b3{padding-lef
 /* 폰에서 진행 표시줄이 글자를 덮지 않게 */
 @media(max-width:900px){#sub .pc,#sub a span{display:none}}
 .hxh span{padding-bottom:.03em;background-position:0 100%!important;background-size:100% .09em!important}
+@media(max-width:899px){.q1 li strong.t3{font-size:min(11.6vw,58px)}}
+@media(max-width:899px){#anshim strong{white-space:nowrap;letter-spacing:-.07em}#anshim strong.sm{font-size:min(7vw,30px)!important;line-height:1.5}}
+@media(max-width:899px){#anshim .g a:nth-child(3) strong{font-size:min(8.8vw,38px);line-height:1.2}}
 </style>
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
 <div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
@@ -1640,7 +1643,7 @@ const TEAM={boss:{3:[['team-card-01','동식 · 희태 · 성욱, 904 공동대�
 const wordz=t=>{let n=0;const ch=x=>x.split('<br>').map(l=>[...l].map(c=>`<span class="tc" style="--i:${n++}">${c}</span>`).join('')).join('<br>');
  const out=t.split('*').map((part,k)=>{if(k%2){const a=n,body=ch(part);return `<span class="hl" style="--e:${n}">${body}</span>`}return ch(part)}).join('');
  return out+`<span class="cr" style="--i:${n}"></span>`};
-const MQ={price:['추가금 0원','2차 견적 = 최종 금액'],live:['아침 · 점심 · 저녁','폰으로 다 보여요'],boss:['대표가 직접','하청 없이'],tile:['남은 타일 2년 보관','무상 A/S 1년']};
+const MQ={price:['추가금 0원','2차 견적 = 최종 금액'],live:['아침 · 점심 · 저녁','폰으로 다 보여요'],boss:['대표 3명 직접','하청 없이'],tile:['남은 타일 2년 보관','무상 A/S 1년']};
 const mq=k=>{const [a,b]=MQ[k],r=t=>Array(6).fill(`<span>${t}</span><i>✦</i>`).join('');return `<div class="mq" aria-hidden="true"><div class="mr" data-d="-1">${r(a)}</div><div class="mr o" data-d="1">${r(b)}</div></div>`};
 const sx=k=>{const d=SX[k],cs=ST[k].cards.filter(c=>!CTA.includes(c)),ex=TEAM[k]||{};let items=[];const CV={'price-05':'폰으로 3D 견적요청서를 쓰는 화면','livec-01':'폰으로 공사 진행 현황 링크를 내려 보는 화면'};
  cs.forEach((c,i)=>{if(CV[c]){items.push(`<video class="rv wc" src="img/${c}.mp4" poster="img/${c}-poster.jpg" muted loop playsinline preload="metadata" width="1080" height="1350" aria-label="${CV[c]}"></video>`);return}const im=`<img src="${I(c)}" alt="${ST[k].t} 카드 ${i+1}" width="1080" height="1350" loading="lazy" decoding="async">`;items.push(QC.includes(c)?`<a class="rv wc ql" href="#quote" aria-label="3D 견적요청서 열기">${im}<span>3D 견적요청서 열기 →</span></a>`:im.replace('<img ','<img class="rv wc" '));if(ex[i])ex[i].forEach(t=>items.push(`<img class="rv wc" src="${I(t[0])}" alt="${t[1]}" width="1080" height="${t[2]||1350}" loading="lazy" decoding="async">`))});
@@ -1654,7 +1657,7 @@ document.getElementById('jrny').innerHTML=CH.map(c=>`<section class="ch${c.dk?' 
 const HD=[['price',1,'안심프로세스 01 · 시공 전'],['live',1,'안심프로세스 02 · 시공 중'],['boss',1,'안심프로세스 03 · 시공 중'],['tile',1,'안심프로세스 04 · 시공 후']];
 const IMP={price:['chilgok-16','시공 전','"견적보다 300만 원<br>더 나왔다고요?"','904는 추가금','0원','1차는 3D로 디자인과 예상 금액을 다 보여드리고, 2차 견적 확정 후엔 추가금이 없어요.','-3000000'],
  live:['dongil-13','시공 중','"카톡 사진 몇 장이<br>공사 보고 전부예요?"','904는 우리 집','전용 페이지','진행률 · 일정 · 아침 점심 저녁 사진까지, 한 페이지로 철저하게 관리해요.',''],
- boss:['team-02','시공 중','"계약은 사장님,<br>시공은 처음 보는 사람?"','904 현장엔','대표가 직접','상담한 대표 3명이 현장을 직접 맡고, 하청 없이 904 직원과 손발 맞춘 협력팀만 갑니다.',''],
+ boss:['team-02','시공 중','"계약은 사장님,<br>시공은 처음 보는 사람?"','904 현장엔','대표 3명 직접','상담한 대표 3명이 현장을 직접 맡고, 하청 없이 904 직원과 손발 맞춘 협력팀만 갑니다.',''],
  tile:['sangju-27','시공 후','"같은 타일이 없어서<br>벽 전체를 다시?"','남은 타일은','2년 보관','무상 A/S는 1년, 남은 타일은 904 창고에 2년. 보수할 땐 그 타일 그대로 씁니다.','2']};
 const VID={};
 const imp=k=>{const [im,ph,q,lb,big,sub,n]=IMP[k],no=CHL.findIndex(c=>c[0]===k)+1;const qn=[...q.replace(/<br>/g,'')].length;return `<div class="imp" data-k="${k}" style="--hd:${(250+qn*38+150)}ms">${VID[k]?`<video src="img/${VID[k]}.mp4" poster="img/${VID[k]}-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>`:`<img src="${I(im)}" alt="" loading="lazy" decoding="async">`}<div class="imp-t w"><span class="ib">904 안심프로세스 ${N2(no)} · ${ph}</span><p class="iq ty">${wordz(q)}</p><h2><span class="ln"><span>${lb}</span></span><span class="ln"><span><em${n?` class="cn" data-n="${n}"`:''}>${big}</em></span></span></h2><p class="is"><span class="ln"><span>${sub}</span></span></p></div></div>`};
