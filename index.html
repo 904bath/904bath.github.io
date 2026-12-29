@@ -213,12 +213,12 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 <header class="hs" aria-label="904BATH">
   <a class="full" id="full" href="http://pf.kakao.com/_xlxeVxmX/chat"><b>2월 설날까지 시공 일정 마감</b><span>설 이후 일정 상담 중 →</span></a>
   <div id="sp">
-    <h1>이런 욕실 업체, 처음 보실 겁니다</h1>
+    <h1><span>이런 욕실 업체,</span> <span><u>처음</u> 보실 겁니다</span></h1>
     <div class="spl">
       <a class="q1" href="#anshim" data-go="anshim"><b>904 안심프로세스</b><ul id="sq"><li><small>2차 견적 확정 후<br>추가금</small><strong class="n">0원</strong></li><li><small>카톡 말고<br>우리 집만의</small><strong>전용<br>페이지</strong></li><li><small>상담부터<br>현장까지</small><strong>대표가<br>직접</strong></li><li><small>공사 끝나도<br>책임지려고<br>남은 타일</small><strong>2년<br>보관</strong></li></ul><span class="qd" aria-hidden="true"><s></s><s></s><s></s><s></s></span><i>자세히 보기 →</i></a>
       <a class="q2" href="#quote"><span class="qi" id="si"><img src="img/st-23.jpg" alt="" data-n="크림 베이지" data-p="331" class=on><img src="img/st-19.jpg" alt="" data-n="딥그린 쪽타일" data-p="389"><img src="img/st-20.jpg" alt="" data-n="아이보리 · 우드" data-p="414"><img src="img/st-22.jpg" alt="" data-n="흰 대리석" data-p="435"><img src="img/st-18.jpg" alt="" data-n="베이지 투톤" data-p="491"><em><small>크림 베이지</small><strong>약 331만원</strong></em></span><b>1차 견적,<br>직접 뽑아보세요</b><p>3D로 고르면 예상 금액이 바로<u>덧방 기준 예시 · 부가세 별도</u></p><i>지금 뽑아보기 →</i></a>
     </div>
-    <div id="in" aria-hidden="true"><b><span class="c1"><i style="--i:0">장</i><i style="--i:1">담</i><i style="--i:2">합</i><i style="--i:3">니</i><i style="--i:4">다</i><i style="--i:5">.</i></span><span class="c2">이런 욕실 업체,<br>처음 보실 겁니다</span></b><i class="gw"></i></div>
+    <div id="in" aria-hidden="true"><b><span class="c1"><i style="--i:0">장</i><i style="--i:1">담</i><i style="--i:2">합</i><i style="--i:3">니</i><i style="--i:4">다</i><i style="--i:5">.</i></span><span class="c2"><span>이런 욕실 업체,</span><span><u>처음</u> 보실 겁니다</span></span></b></div>
   </div>
 </header>
 <section class="hbr" id="hd-brand" aria-label="904 이름의 뜻"><div class="w">
@@ -1485,14 +1485,21 @@ body.q9o{overflow:hidden}
 #sp.fst:not(.cy) .q1 li.on strong{transform-origin:0 70%;animation:st9 .34s .8s cubic-bezier(.3,0,.2,1) both,ul9 .5s 1.18s cubic-bezier(.7,0,.2,1) both}@keyframes st9{from{opacity:0;transform:scale(1.7)}60%{opacity:1}to{opacity:1;transform:none}}
 #sp.fst .qd,#sp.fst .q1>i{animation:kf .4s 1.6s both}
 
-/* 인트로 → 첫 화면: 밑줄이 커져 덮고, 이름표로 빨려 들어감 */
-#in{animation:none!important;clip-path:none}#in>b{animation:none}
-.gw{position:absolute;inset:0;z-index:3;background:var(--g);clip-path:var(--a);visibility:hidden}
-.g1 .gw{visibility:visible;animation:gw1 .5s cubic-bezier(.75,0,.2,1) both}@keyframes gw1{from{clip-path:var(--a)}to{clip-path:inset(0px 0px 0px 0px)}}
-#in.g2{background:transparent}#in.g2>b{visibility:hidden}
-.g1.g2 .gw{animation:gw2 .75s .1s cubic-bezier(.75,0,.15,1) both}@keyframes gw2{from{clip-path:inset(0px 0px 0px 0px);opacity:1}88%{clip-path:var(--b);opacity:1}to{clip-path:var(--b);opacity:0}}
-#sp.fst.gwd .q1>b{animation:none}
-#sp.fst.gwd:not(.cy) .q1 li.on small{animation-delay:.75s}#sp.fst.gwd:not(.cy) .q1 li.on strong{animation-delay:1s,1.36s}#sp.fst.gwd .qd,#sp.fst.gwd .q1>i{animation-delay:1.7s}
+/* 인트로: 장담합니다 → 이런 욕실 업체(크게) → 그대로 올라가 제목이 됨 */
+#in{animation:none!important;clip-path:none}#in>b{animation:none;display:block;padding:0}
+#in .c1,#in .c2{position:absolute;left:20px;top:46%;translate:0 -50%;margin:0;width:max-content}
+#in .c1 i{animation-delay:calc(.2s + var(--i)*.17s)}#in .c1::after{animation-delay:1.35s}
+#in .c1{animation:c1o .35s 2.25s cubic-bezier(.6,0,.9,.4) forwards}@keyframes c1o{to{opacity:0;transform:translateY(-34px)}}
+#in .c2{animation:none;font-size:min(14.2vw,96px);line-height:1.2;letter-spacing:-.06em}
+#in .c2>span{display:block;width:max-content;transform-origin:0 0;animation:c2i .42s 2.6s cubic-bezier(.2,.8,.2,1) both}#in .c2>span+span{animation-delay:2.95s}@keyframes c2i{from{opacity:0;transform:translateY(26px)}}
+#in u,#sp h1 u{text-decoration:none;background:linear-gradient(var(--g),var(--g)) 0 94%/100% .14em no-repeat}#in u{animation:u9i .4s 3.35s cubic-bezier(.7,0,.2,1) both}@keyframes u9i{from{background-size:0 .14em}to{background-size:100% .14em}}
+#in.mv{background:none;pointer-events:none}#in.mv>b{background:none}#in.mv .c1{visibility:hidden}
+#sp h1{white-space:nowrap}#sp h1>span{display:inline-block;white-space:nowrap}#sp h1>span+span{margin-left:.24em}
+#sp.nh h1{animation:none}#sp.mvd h1{opacity:0}
+#sp.nh.fst .q2{animation:q2r .75s .3s cubic-bezier(.7,0,.15,1) both}@keyframes q2r{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}#sp.nh.fst .q2>*{animation:none}
+#sp.nh.fst .q1>b{animation-delay:.55s}#sp.nh.fst:not(.cy) .q1 li.on small{animation-delay:.9s}#sp.nh.fst:not(.cy) .q1 li.on strong{animation-delay:1.15s,1.5s}#sp.nh.fst .qd,#sp.nh.fst .q1>i{animation-delay:1.8s}
+@media(min-width:900px){#in .c1,#in .c2{left:max(40px,calc((100vw - 1200px)/2))}}
+#sp.nh.fst .q2{animation-delay:.5s}#sp.nh.fst .q1>b{animation-delay:.75s}#sp.nh.fst:not(.cy) .q1 li.on small{animation-delay:1.05s}#sp.nh.fst:not(.cy) .q1 li.on strong{animation-delay:1.3s,1.65s}#sp.nh.fst .qd,#sp.nh.fst .q1>i{animation-delay:1.95s}
 </style>
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
 <div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
@@ -1533,9 +1540,9 @@ if(Date.now()>=Date.parse('2027-02-10T00:00:00+09:00'))['full','full2'].forEach(
  const qd=document.querySelector('.qd');qd.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const b=qd.getBoundingClientRect(),n=Math.max(0,Math.min(li.length-1,Math.floor((e.clientX-b.left)/b.width*li.length)));q=(n+li.length-1)%li.length;L();t=0;clearInterval(T);clearTimeout(hold);hold=setTimeout(()=>run(),6000)});
  li[0].classList.add('on');
  const run=()=>{clearInterval(T);if(vis&&!it.isConnected&&!RM)T=setInterval(step,1600)},end=()=>{it.remove();sp.classList.add('rdyx','fst');run()};
- if(RM||scrollY>200)end();else{it.addEventListener('click',end);const R0=(e,t=0,r=0,m=0,l=0)=>{const p=it.getBoundingClientRect(),q=e.getBoundingClientRect();return `inset(${Math.max(0,q.top-p.top+t)}px ${Math.max(0,p.right-q.right+r)}px ${Math.max(0,p.bottom-q.bottom+m)}px ${Math.max(0,q.left-p.left+l)}px)`},g=it.querySelector('.gw');
- setTimeout(()=>{if(!it.isConnected)return;const c=it.querySelector('.c1'),f=parseFloat(getComputedStyle(c).fontSize);it.style.setProperty('--a',R0(c,c.offsetHeight+f*.01,f*.12,-f*.1));it.style.setProperty('--b',R0(sp.querySelector('.q1>b')));it.classList.add('g1')},3500);
- g.addEventListener('animationend',e=>{if(e.animationName==='gw1'){it.classList.add('g2');sp.classList.add('rdyx','fst','gwd')}else if(e.animationName==='gw2')end()})}
+ if(RM||scrollY>200)end();else{it.addEventListener('click',end);const fin=()=>{sp.classList.remove('mvd');end()};
+ setTimeout(()=>{if(!it.isConnected)return;const H=[...sp.querySelectorAll('h1>span')],Z=[...it.querySelectorAll('.c2>span')];sp.classList.add('nh','mvd','rdyx','fst');it.classList.add('mv');let last;
+  Z.forEach((z,n)=>{const p=z.getBoundingClientRect(),q=H[n].getBoundingClientRect();z.style.animation='none';const X=q.left-p.left,Y=q.top-p.top,s=q.width/p.width,E=`translate(${X}px,${Y}px) scale(${s})`,ez='cubic-bezier(.6,0,.2,1)';last=z.animate(n?[{transform:'none',easing:ez},{transform:`translate(${X}px,${Y+q.height*1.25}px) scale(${s})`,offset:.62,easing:'cubic-bezier(.3,0,.2,1)'},{transform:E}]:[{transform:'none',easing:ez},{transform:E,offset:.55},{transform:E}],{duration:950,fill:'forwards'})});last.onfinish=fin},4300)}
  new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;document.body.classList.toggle('onav',vis);run()},{threshold:.3}).observe(sp)}
 
 /* hero cafe notifications */
