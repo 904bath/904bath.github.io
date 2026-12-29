@@ -1476,6 +1476,14 @@ body.q9o{overflow:hidden}
 .dn9{position:fixed;z-index:40;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:46px;height:46px;margin-left:-23px;border-radius:50%;background:#fff;color:#151515;border:1.5px solid #151515;display:grid;place-items:center;font-size:22px;font-weight:700;line-height:1;text-decoration:none;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .4s,transform .4s,visibility .4s}
 .dn9.on{opacity:1;visibility:visible;transform:none;animation:dn9 1.1s .5s ease-in-out 3}@keyframes dn9{50%{transform:translateY(7px)}}
 @media(prefers-reduced-motion:reduce){.dn9{animation:none!important}}
+
+/* 왼쪽 등장: 이름표 펼침 → 글자 쿵 → 밑줄 */
+.rdyx .q1 li.on strong{animation:ul9 .45s .15s cubic-bezier(.7,0,.2,1) both}@keyframes ul9{from{background-size:0 .13em}to{background-size:100% .13em}}
+#sp.fst .q1 ul,#sp.fst:not(.cy) .q1 li.on{animation:none}
+#sp.fst .q1>b{animation:wp9 .5s .05s cubic-bezier(.7,0,.2,1) both}@keyframes wp9{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+#sp.fst:not(.cy) .q1 li.on small{animation:kf .35s .5s both}
+#sp.fst:not(.cy) .q1 li.on strong{transform-origin:0 70%;animation:st9 .34s .8s cubic-bezier(.3,0,.2,1) both,ul9 .5s 1.18s cubic-bezier(.7,0,.2,1) both}@keyframes st9{from{opacity:0;transform:scale(1.7)}60%{opacity:1}to{opacity:1;transform:none}}
+#sp.fst .qd,#sp.fst .q1>i{animation:kf .4s 1.6s both}
 </style>
 <div id="sub" role="navigation" aria-label="페이지에서 지금 위치"><i class="tr"></i><i class="fl"></i><b class="pc">0%</b></div>
 <div id="rail" role="navigation" aria-label="지금 보고 있는 챕터"><div id="rlist"></div><button id="rpill" type="button" aria-expanded="false" aria-controls="rlist"><span></span><i><b></b></i></button></div>
@@ -1511,11 +1519,11 @@ if(Date.now()>=Date.parse('2027-02-10T00:00:00+09:00'))['full','full2'].forEach(
 /* hero: 안심프로세스 영상 + 작게 흘러가는 완성 사진 */
 {const sp=document.getElementById('sp'),it=document.getElementById('in'),im=[...document.querySelectorAll('#si img')],lb=document.querySelector('#si em'),li=[...document.querySelectorAll('#sq li')];let k=0,T=0,vis=false;
  const ds=[...document.querySelectorAll('.qd s')];let t=0,q=0,hold=0;
- const L=()=>{q=(q+1)%li.length;[li,ds].forEach(a=>a.forEach((e,i)=>e.classList.toggle('on',i===q)))},R=()=>{const p=im[k%im.length];k++;const n=im[k%im.length];im.forEach(e=>e.classList.remove('pv'));p.classList.replace('on','pv');n.classList.add('on');lb.innerHTML=`<small>${n.dataset.n}</small><strong>약 ${n.dataset.p}만원</strong>`},step=()=>{t++%2?L():R()};
+ const L=()=>{sp.classList.add('cy');q=(q+1)%li.length;[li,ds].forEach(a=>a.forEach((e,i)=>e.classList.toggle('on',i===q)))},R=()=>{const p=im[k%im.length];k++;const n=im[k%im.length];im.forEach(e=>e.classList.remove('pv'));p.classList.replace('on','pv');n.classList.add('on');lb.innerHTML=`<small>${n.dataset.n}</small><strong>약 ${n.dataset.p}만원</strong>`},step=()=>{t++%2?L():R()};
  ds[0].classList.add('on');
  const qd=document.querySelector('.qd');qd.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const b=qd.getBoundingClientRect(),n=Math.max(0,Math.min(li.length-1,Math.floor((e.clientX-b.left)/b.width*li.length)));q=(n+li.length-1)%li.length;L();t=0;clearInterval(T);clearTimeout(hold);hold=setTimeout(()=>run(),6000)});
  li[0].classList.add('on');
- const run=()=>{clearInterval(T);if(vis&&!it.isConnected&&!RM)T=setInterval(step,1600)},end=()=>{it.remove();sp.classList.add('rdyx');run()};
+ const run=()=>{clearInterval(T);if(vis&&!it.isConnected&&!RM)T=setInterval(step,1600)},end=()=>{it.remove();sp.classList.add('rdyx','fst');run()};
  if(RM||scrollY>200)end();else{it.addEventListener('click',end);it.addEventListener('animationend',e=>{if(e.animationName.startsWith('inl'))end()})}
  new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;document.body.classList.toggle('onav',vis);run()},{threshold:.3}).observe(sp)}
 
